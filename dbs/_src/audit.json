@@ -448,12 +448,11 @@
    "result": "ok"
   },
   "章:inappropriate": {
-   "checked": "",
-   "note": "11/01 照合でGL図表2の引用の文言を原文（誤解を受けるような仕方で）に合わせた",
-   "result": "fixed"
+   "checked": "2026-11-29",
+   "result": "ok"
   },
   "章:incident": {
-   "checked": "",
+   "checked": "2026-11-29",
    "result": "ok"
   },
   "章:info": {
@@ -486,9 +485,8 @@
    "result": "ok"
   },
   "章:safety": {
-   "checked": "",
-   "note": "10/31 照合でGL図表110の引用語句と図表27の注（地方公共団体の障害者福祉課等）を直した（冒頭の「義務は5つ」は候補）",
-   "result": "fixed"
+   "checked": "2026-11-29",
+   "result": "ok"
   },
   "章:schedule": {
    "checked": "2026-10-29",
@@ -514,9 +512,8 @@
    "result": "fixed"
   },
   "章:timing": {
-   "checked": "",
-   "note": "10/31 照合でGL p.175-176に合わせ一対一の場面の了解・完了報告・事前の記録を直した",
-   "result": "fixed"
+   "checked": "2026-11-29",
+   "result": "ok"
   },
   "章:tools": {
    "checked": "2026-10-30",
