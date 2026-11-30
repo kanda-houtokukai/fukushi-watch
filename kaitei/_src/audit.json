@@ -216,14 +216,12 @@
    "result": "fixed"
   },
   "論点:gh-01": {
-   "checked": "2026-10-31",
-   "note": "10/31 第67回の資料で新規",
-   "result": "fixed"
+   "checked": "2026-12-01",
+   "result": "ok"
   },
   "論点:gh-02": {
-   "checked": "2026-10-31",
-   "note": "10/31 第67回の資料で新規",
-   "result": "fixed"
+   "checked": "2026-12-01",
+   "result": "ok"
   },
   "論点:gh-03": {
    "checked": "2026-11-01",
@@ -290,14 +288,12 @@
    "result": "ok"
   },
   "論点:kyodo-01": {
-   "checked": "2026-10-31",
-   "note": "10/31 第67回の資料で新規",
-   "result": "fixed"
+   "checked": "2026-12-01",
+   "result": "ok"
   },
   "論点:kyodo-02": {
-   "checked": "2026-10-31",
-   "note": "10/31 第67回の資料で新規",
-   "result": "fixed"
+   "checked": "2026-12-01",
+   "result": "ok"
   },
   "論点:kyodo-03": {
    "checked": "2026-10-31",
