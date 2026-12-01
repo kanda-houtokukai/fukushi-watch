@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T23:15:38.952Z",
+ "updatedAt": "2026-12-01T07:56:39.568Z",
  "items": [
   {
    "hash": "17458d9f96371c24",
@@ -314,6 +314,57 @@
    "amount": "1団体あたり100万円/年を上限とする助成金"
   },
   {
+   "hash": "e1c1c8eda19a2e41",
+   "source": "全社協 福祉の助成情報",
+   "sourceKind": "org",
+   "funder": "日本フィランソロピック財団",
+   "title": "LIFULL HOME'S基金（シェルター・一時的な住まい）",
+   "url": "https://www.shakyo.or.jp/guide/sponsor/p/261130jpf.html",
+   "postedAt": "2026-11-30",
+   "deadline": "2027-01-07",
+   "deadlineType": "date",
+   "deadlineRaw": "2027年1月7日",
+   "summary": "DV被害者や困窮者等を対象にシェルターや一時的な住まいの提供事業を行う非営利法人を対象とした助成です。",
+   "fields": [
+    "共通"
+   ],
+   "uses": [
+    "事業・活動"
+   ],
+   "applicants": [
+    "社会福祉法人",
+    "NPO・公益法人"
+   ],
+   "amount": "1件あたりの上限:110万円",
+   "conditions": [
+    {
+     "axis": "事業の実施地",
+     "quote": "国内で命を守るためのシェルター・一時的な住まいの提供を行う事業。"
+    },
+    {
+     "axis": "設立・活動年数",
+     "quote": "活動実績2年以上"
+    },
+    {
+     "axis": "主体の付帯条件",
+     "quote": "応募は電子申請システムでの提出によります。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "DV被害者や家族に頼れない子ども・若者、日本に逃れてきた難民、経済困窮しているひとり親家庭、ホームレスなど生活困窮者等の人びとを対象に、国内で命を守るためのシェルター・一時的な住まいの提供を行う事業。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "社会福祉法人など、法人税法上の要件に該当する非営利法人で、民間シェルターを運営している"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "※ 任意団体や営利を目的とした組織は対象外"
+    }
+   ],
+   "conditionsUrl": "https://www.shakyo.or.jp/guide/sponsor/p/261130jpf.html"
+  },
+  {
    "hash": "e480bc04e09cdaa2",
    "source": "助成財団センター 助成金募集ニュース",
    "sourceKind": "org",
@@ -457,42 +508,6 @@
     }
    ],
    "conditionsUrl": "https://www.shakyo.or.jp/guide/sponsor/p/261116jpf.html"
-  },
-  {
-   "hash": "6a834dc2ce1c979e",
-   "source": "助成財団センター 助成金募集ニュース",
-   "sourceKind": "org",
-   "funder": "",
-   "title": "大洋基金 ハラスメント研究助成",
-   "url": "https://www.jfc.or.jp/news_subsidy/%e5%a4%a7%e6%b4%8b%e5%9f%ba%e9%87%91-%e3%83%8f%e3%83%a9%e3%82%b9%e3%83%a1%e3%83%b3%e3%83%88%e7%a0%94%e7%a9%b6%e5%8a%a9%e6%88%90-2/",
-   "postedAt": "2026-11-06",
-   "deadline": "2027-01-08",
-   "deadlineType": "date",
-   "deadlineRaw": "2027/01/08 募集要項 https://kosuikyo.com/wp-content/t",
-   "openFrom": "2026-11-04",
-   "conditionsUrl": "https://kosuikyo.com/%e5%8a%a9%e6%88%90%e9%87%91-2",
-   "summary": "組織におけるハラスメントの実態調査や要因分析、予防策の開発などの研究費用を助成するもので、研究機関所属の研究者やe-Rad研究者番号を持つ個人・グループが応募できます。",
-   "fields": [
-    "共通"
-   ],
-   "uses": [
-    "研究・調査"
-   ],
-   "applicants": [
-    "個人",
-    "研究者・大学"
-   ],
-   "amount": "500千円~600千円/1件",
-   "conditions": [
-    {
-     "axis": "主体の付帯条件",
-     "quote": "※応募フォームに必要書類を添付し、ご応募ください。"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "対象 ハラスメントに関する研究"
-    }
-   ]
   },
   {
    "hash": "8b11c5a7a91a6fbf",
@@ -991,5 +1006,5 @@
    "conditionsUrl": "https://www.jra-umanushi-hukushi.or.jp/reiwa-8"
   }
  ],
- "lastFetchDate": "2026-11-30"
+ "lastFetchDate": "2026-12-01"
 }

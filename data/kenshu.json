@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T23:17:17.560Z",
+ "updatedAt": "2026-12-01T07:58:22.315Z",
  "items": [
   {
    "hash": "86d7735043e6b458",
@@ -20,55 +20,6 @@
    ],
    "kind": "テーマ別",
    "expireOn": "2027-02-13"
-  },
-  {
-   "hash": "08c77a08100dc191",
-   "source": "福岡県介護福祉士会",
-   "sourceKind": "org",
-   "via": "fkaigo",
-   "title": "介護福祉士実習指導者講習会(2回目)",
-   "url": "https://www.f-kaigo.jp/training/detail_489.php",
-   "deadline": "2026-11-30",
-   "deadlineType": "date",
-   "deadlineRaw": "開催要綱PDFより 令和8年11月30日",
-   "heldDates": [
-    "2027-01-25",
-    "2027-02-03"
-   ],
-   "expireOn": "2027-02-03",
-   "openFrom": null,
-   "fields": [
-    "高齢"
-   ],
-   "kind": "資格要件",
-   "outline": [
-    {
-     "name": "日時",
-     "value": "記載なし"
-    },
-    {
-     "name": "会場",
-     "value": "クローバープラザ(春日市原町3-1-7)"
-    },
-    {
-     "name": "講師",
-     "value": "記載なし"
-    },
-    {
-     "name": "参加費",
-     "value": "(公社)福岡県介護福祉士会会員・・・20,000円(テキスト代含む)非会員・・・31,000円(テキスト代含む)"
-    },
-    {
-     "name": "定員",
-     "value": "各回60名程度"
-    },
-    {
-     "name": "ポイント",
-     "value": "記載なし"
-    }
-   ],
-   "outlineUrl": "https://www.f-kaigo.jp/upimg/p69eef6037b29e.pdf",
-   "keepUntilHeld": true
   },
   {
    "hash": "f80c9d7fdca0d8bf",
@@ -142,24 +93,75 @@
    "expireOn": "2027-03-24"
   },
   {
-   "hash": "8601c55bc3f31a2c",
-   "source": "福祉・介護研修センター 新着",
+   "hash": "b3abfb21a2014ae2",
+   "source": "福祉・介護研修センター 年間予定表",
    "sourceKind": "org",
-   "via": "info",
+   "via": "schedule",
+   "title": "小規模多機能型サービス等計画作成担当者研修 2回目",
+   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/【計画作成②】開催要綱.pdf",
+   "deadline": "2026-12-24",
+   "deadlineType": "date",
+   "deadlineRaw": "一覧の申込終了日より 市町村介護保険担当課への締切 12月24日",
+   "openFrom": "2026-12-01",
+   "fields": [
+    "高齢"
+   ],
+   "kind": "資格要件",
+   "expireOn": "2027-03-24"
+  },
+  {
+   "hash": "3e2b75a846a6a71a",
+   "source": "福祉・介護研修センター 年間予定表",
+   "sourceKind": "org",
+   "via": "schedule",
    "title": "接遇マナー向上研修",
    "url": "https://fuku-shakyo-kenshu.jp/info/%e6%8e%a5%e9%81%87%e3%83%9e%e3%83%8a%e3%83%bc%e5%90%91%e4%b8%8a%e7%a0%94%e4%bf%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
    "deadline": "2026-12-24",
    "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 申込締切 2026-12-24",
-   "heldDates": [
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "openFrom": null,
+   "deadlineRaw": "一覧の申込終了日より 12月24日",
+   "openFrom": "2026-11-01",
    "fields": [
     "共通"
    ],
    "kind": "テーマ別",
+   "expireOn": "2027-03-24",
+   "heldDates": [
+    "2027-01-27",
+    "2027-01-28"
+   ]
+  },
+  {
+   "hash": "3507ed337152b26f",
+   "source": "福祉・介護研修センター 年間予定表",
+   "sourceKind": "org",
+   "via": "schedule",
+   "title": "認知症対応型サービス事業管理者研修 2回目",
+   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/【管理者②】開催要綱.pdf",
+   "deadline": "2026-12-24",
+   "deadlineType": "date",
+   "deadlineRaw": "一覧の申込終了日より 市町村介護保険担当課への締切 12月24日",
+   "openFrom": "2026-12-01",
+   "fields": [
+    "高齢"
+   ],
+   "kind": "資格要件",
+   "expireOn": "2027-03-24"
+  },
+  {
+   "hash": "96b81545c17707d3",
+   "source": "福祉・介護研修センター 年間予定表",
+   "sourceKind": "org",
+   "via": "schedule",
+   "title": "認知症対応型サービス事業開設者研修 2回目",
+   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/【開設者②】開催要綱.pdf",
+   "deadline": "2026-12-24",
+   "deadlineType": "date",
+   "deadlineRaw": "一覧の申込終了日より 市町村介護保険担当課への締切 12月24日",
+   "openFrom": "2026-12-01",
+   "fields": [
+    "高齢"
+   ],
+   "kind": "資格要件",
    "expireOn": "2027-03-24"
   },
   {
@@ -828,6 +830,55 @@
    "outlineUrl": "https://www.f-kaigo.jp/upimg/e6a7c1b01753d9.pdf"
   },
   {
+   "hash": "08c77a08100dc191",
+   "source": "福岡県介護福祉士会",
+   "sourceKind": "org",
+   "via": "fkaigo",
+   "title": "介護福祉士実習指導者講習会(2回目)",
+   "url": "https://www.f-kaigo.jp/training/detail_489.php",
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineRaw": "開催要綱PDFより 令和8年11月30日（締切後も受け付けることがあります）",
+   "heldDates": [
+    "2027-01-25",
+    "2027-02-03"
+   ],
+   "expireOn": "2027-02-03",
+   "openFrom": null,
+   "fields": [
+    "高齢"
+   ],
+   "kind": "資格要件",
+   "outline": [
+    {
+     "name": "日時",
+     "value": "記載なし"
+    },
+    {
+     "name": "会場",
+     "value": "クローバープラザ(春日市原町3-1-7)"
+    },
+    {
+     "name": "講師",
+     "value": "記載なし"
+    },
+    {
+     "name": "参加費",
+     "value": "(公社)福岡県介護福祉士会会員・・・20,000円(テキスト代含む)非会員・・・31,000円(テキスト代含む)"
+    },
+    {
+     "name": "定員",
+     "value": "各回60名程度"
+    },
+    {
+     "name": "ポイント",
+     "value": "記載なし"
+    }
+   ],
+   "outlineUrl": "https://www.f-kaigo.jp/upimg/p69eef6037b29e.pdf",
+   "keepUntilHeld": true
+  },
+  {
    "hash": "acf3ae02a6e8da89",
    "source": "福岡県介護福祉士会",
    "sourceKind": "org",
@@ -877,25 +928,6 @@
    "outlineUrl": "https://www.f-kaigo.jp/upimg/z6a69888d4cdc8.pdf"
   },
   {
-   "hash": "4ca66de797327208",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "小規模多機能型サービス等計画作成担当者研修 2回目",
-   "url": "https://fuku-shakyo-kenshu.jp/schedule-r8/#link4",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "2月16日・17日予定",
-   "openFrom": null,
-   "fields": [
-    "高齢"
-   ],
-   "kind": "資格要件",
-   "preOpenNote": "2月予定",
-   "preOpenSort": "2027-02",
-   "expireOn": "2027-03-31"
-  },
-  {
    "hash": "62ed1896626b44dd",
    "source": "福祉・介護研修センター 年間予定表",
    "sourceKind": "org",
@@ -934,44 +966,6 @@
    "expireOn": "2027-03-31"
   },
   {
-   "hash": "7a81b45bfa9da99c",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "認知症対応型サービス事業管理者研修 2回目",
-   "url": "https://fuku-shakyo-kenshu.jp/schedule-r8/#link4",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "2月9日・10日予定",
-   "openFrom": null,
-   "fields": [
-    "高齢"
-   ],
-   "kind": "資格要件",
-   "preOpenNote": "2月予定",
-   "preOpenSort": "2027-02",
-   "expireOn": "2027-03-31"
-  },
-  {
-   "hash": "3f802bfa217291ad",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "認知症対応型サービス事業開設者研修 2回目",
-   "url": "https://fuku-shakyo-kenshu.jp/schedule-r8/#link4",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "2月2日・3日予定",
-   "openFrom": null,
-   "fields": [
-    "高齢"
-   ],
-   "kind": "資格要件",
-   "preOpenNote": "2月予定",
-   "preOpenSort": "2027-02",
-   "expireOn": "2027-03-31"
-  },
-  {
    "hash": "55c4d22a96cb92c9",
    "source": "福岡県介護支援専門員協会 トップ",
    "sourceKind": "org",
@@ -1002,7 +996,23 @@
     "高齢"
    ],
    "kind": "テーマ別"
+  },
+  {
+   "hash": "6708e6c0887ae3ed",
+   "source": "福祉・介護研修センター 新着",
+   "sourceKind": "org",
+   "via": "info",
+   "title": "認知症介護研修(第2回)",
+   "url": "https://fuku-shakyo-kenshu.jp/info/%e8%aa%8d%e7%9f%a5%e7%97%87%e4%bb%8b%e8%ad%b7%e7%a0%94%e4%bf%ae%ef%bc%88%e7%ac%ac%ef%bc%92%e5%9b%9e%ef%bc%89%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineRaw": "締切の記載なし",
+   "openFrom": null,
+   "fields": [
+    "高齢"
+   ],
+   "kind": "テーマ別"
   }
  ],
- "lastFetchDate": "2026-11-30"
+ "lastFetchDate": "2026-12-01"
 }

@@ -1,6 +1,404 @@
 {
-  "generatedAt": "2026-11-30T04:19:29.820Z",
-  "newItems": [],
-  "newPress": [],
+  "generatedAt": "2026-12-01T07:47:48.949Z",
+  "newItems": [
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "923d2547fed7a55d",
+      "title": "令和8年度次世代育成支援対策施設整備交付金の内示について （第4次）掲載しました",
+      "url": "https://www.cfa.go.jp/press/24a26d83-a865-4ec7-923a-43cd89a66344",
+      "date": "2026-12-01",
+      "category": "報道発表"
+    },
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "0d5c5bf684f37612",
+      "title": "令和8年度就学前教育・保育施設整備交付金の内示について （第4次）掲載しました",
+      "url": "https://www.cfa.go.jp/press/df2ab08f-c62d-4cad-ba8a-41ee81e0fbbc",
+      "date": "2026-12-01",
+      "category": "報道発表"
+    },
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "fcacef1fe51c2bfc",
+      "title": "令和8年度子ども・子育て支援施設整備交付金の内示について（第4次）掲載しました",
+      "url": "https://www.cfa.go.jp/press/44e2a47b-c2a3-48ee-9477-fa8886a9b2bc",
+      "date": "2026-12-01",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "b3a81d534fd22471",
+      "title": "令和７年「国民健康・栄養調査」の結果（概要版）を公表します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77460.html",
+      "date": "2026-12-01",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "5d6fd9c0dd302a27",
+      "title": "第223回社会保障審議会医療保険部会（ペーパーレス）の開催について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77713.html",
+      "date": "2026-12-01",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "e7ca87995242ea23",
+      "title": "食品中の放射性物質の検査結果について（１５２３報）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77649.html",
+      "date": "2026-12-01",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "592197145c26133b",
+      "title": "第11回労働政策審議会労働条件分科会「組織再編に伴う労働関係の調整に関する部会」(開催案内)",
+      "url": "https://www.mhlw.go.jp/stf/shinngi_00024.html",
+      "date": "2026-12-01",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "aa37fc1fb09f8604",
+      "title": "第24回年金広報検討会",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77316.html",
+      "date": "2026-12-01",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "33978fa751b5f879",
+      "title": "第２タスクフォース第１回 資料",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77745.html",
+      "date": "2026-12-01",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "6aae44d12b780fe7",
+      "title": "第10回労働政策審議会職業安定分科会地方連携部会 議事録",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77746.html",
+      "date": "2026-12-01",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "8ceafd837a7a02dd",
+      "title": "WEBマガジン「厚生労働」（特集[薬の適正使用]ほか更新）",
+      "url": "https://www.mhlw.go.jp/web_magazine/",
+      "date": "2026-12-01",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "aaafe067bf094c8f",
+      "title": "採用情報（任期付職員（政策統括官付参事官付保健統計室主査）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-seisakutoukatsukanhokentoukeishitsusyusa.html",
+      "date": "2026-12-01",
+      "category": "採用情報"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "66e9031dc2572bee",
+      "title": "一般職業紹介状況(令和8年10月分)について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77601.html",
+      "date": "2026-12-01",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "ca0674a60bf6c289",
+      "title": "第214回労働政策審議会労働条件分科会 議事録（2026年10月30日）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77705.html",
+      "date": "2026-11-30",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "681ae8610e3a90d4",
+      "title": "令和８年１１月２８日付大臣会見概要",
+      "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00996.html",
+      "date": "2026-11-30",
+      "category": "大臣会見等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "128e988d7840117e",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77736.html",
+      "date": "2026-11-30",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "d44c21df2b3e8208",
+      "title": "第216回労働政策審議会労働条件分科会（資料）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77700.html",
+      "date": "2026-11-30",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "a0a7c224751dc648",
+      "title": "労働基準関係法令違反に係る公表事案",
+      "url": "https://www.mhlw.go.jp/kinkyu/151106.html",
+      "date": "2026-11-30",
+      "category": "政策分野"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "1ec26f82fa2a9e7c",
+      "title": "行政文書ファイルの紛失及び個人情報の漏えいのおそれについて",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77699.html",
+      "date": "2026-11-30",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "37a7f1ec7634574a",
+      "title": "第153回脳死下での臓器提供事例に係る検証会議を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77654.html",
+      "date": "2026-11-30",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "e85183d7e6422c94",
+      "title": "医療施設動態調査（令和8(2026)年9月末概数）",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2609.html",
+      "date": "2026-11-30",
+      "category": "統計情報"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "67a7da56cd4f1c9a",
+      "title": "第187回医学的検証作業グループ",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77487.html",
+      "date": "2026-11-30",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "74044739c84849ae",
+      "title": "令和８年度「わたしと年金」エッセイの受賞者を決定しました",
+      "url": "https://www.mhlw.go.jp/stf/newpage_261130_00001.html",
+      "date": "2026-11-30",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "0f0539e51b7e6d35",
+      "title": "令和９年就労条件総合調査にご協力をお願いします",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/soshiki/toukei/tp201104-01.html",
+      "date": "2026-11-30",
+      "category": "統計情報"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "3692b16ea35c781b",
+      "title": "公募公示（年金業務システム（フェーズ２）に係る設計・開発等（記録照会サブシステムに係る設計・開発業務 一式（その３）））",
+      "url": "https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/j-oth-kikakukoubo/newpage_10544.html",
+      "date": "2026-11-30",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "e253e103590e6a01",
+      "title": "公募公示（年金業務システム（フェーズ２）に係る設計・開発等（年金記録管理サブシステムに係る設計・開発等業務 一式（その５）他３件））",
+      "url": "https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/j-oth-kikakukoubo/newpage_10542.html",
+      "date": "2026-11-30",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "f9f5439c75a91140",
+      "title": "採用情報（任期付職員（自立推進指導官）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-jiritsusuishin_00001.html",
+      "date": "2026-11-30",
+      "category": "採用情報"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "1ddab26fc54c5c4e",
+      "title": "令和８年度第２回社会復帰促進等事業に関する検討会（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/shingi2_00105.html",
+      "date": "2026-11-28",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "1d789c8460436102",
+      "title": "令和９年１月４日から雇用保険の電子申請手続きが拡充されます",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00053.html",
+      "date": "2026-11-26",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "46b7082e1887853e",
+      "title": "令和９年１月４日からマイナポータルでできる雇用保険の手続きが増えます",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00052.html",
+      "date": "2026-11-26",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "70a06766e3620b70",
+      "title": "令和８年度地域医療介護総合確保基金（介護分）の内示（２回目）について",
+      "url": "https://www.mhlw.go.jp/stf/houdou/R8_2_00001.html",
+      "date": "2026-11-25",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "5ae20b2a210d1751",
+      "title": "産業競争力強化法に基づく「事業再編計画」の認定について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77620.html",
+      "date": "2026-11-24",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "f61ac737a7c88c62",
+      "title": "令和８年度第３回医道審議会医師分科会医師専門研修部会",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77349.html",
+      "date": "2026-11-11",
+      "category": "審議会等"
+    },
+    {
+      "source": "WAM NET",
+      "kind": "gov",
+      "hash": "edcaed2ba6741e11",
+      "title": "中央社会保険医療協議会の開催について（令和8年12月2日開催予定）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23106&ct=070010030&from=rss",
+      "date": "2026-12-01",
+      "category": "行政資料"
+    },
+    {
+      "source": "WAM NET",
+      "kind": "gov",
+      "hash": "8923e326fb303220",
+      "title": "第161回 社会保障審議会 障害者部会（令和8年11月30日開催）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23108&ct=010010090&from=rss",
+      "date": "2026-12-01",
+      "category": "行政資料"
+    },
+    {
+      "source": "WAM NET",
+      "kind": "gov",
+      "hash": "90960c6be62e7aa5",
+      "title": "第16回 精神保健医療福祉の今後の施策推進に関する検討会（令和8年12月7日開催予定）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23107&ct=070010010&from=rss",
+      "date": "2026-12-01",
+      "category": "行政資料"
+    },
+    {
+      "source": "WAM NET",
+      "kind": "gov",
+      "hash": "1b98f838163b9c44",
+      "title": "介護保険最新情報Vol.1554（PDF：148KB）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1130095558283/ksvol.1554.pdf?from=rss",
+      "date": "2026-11-30",
+      "category": "行政資料"
+    },
+    {
+      "source": "福岡県（障がい福祉）",
+      "kind": "gov",
+      "hash": "e491a453d8e281da",
+      "title": "指定自立支援医療機関名簿（精神通院医療）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
+      "date": "2026年12月1日更新",
+      "category": ""
+    },
+    {
+      "source": "福岡県（障がい福祉）",
+      "kind": "gov",
+      "hash": "e491a453d8e281da",
+      "title": "指定自立支援医療機関名簿（精神通院医療）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
+      "date": "2026年12月1日更新",
+      "category": ""
+    },
+    {
+      "source": "福岡県（介護・高齢者福祉）",
+      "kind": "gov",
+      "hash": "cf98c026e21bc898",
+      "title": "【受付は終了しました】（１１月３０日更新）福岡県介護事業所等に対するサービス継続支援事業費補助金について",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/keizokushien2025.html",
+      "date": "2026年12月1日更新",
+      "category": ""
+    },
+    {
+      "source": "全国社会福祉協議会",
+      "kind": "org",
+      "hash": "5fb38a470abf80b9",
+      "title": "「苦情受付・解決状況」令和7年度 都道府県運営適正化委員会 実績報告",
+      "url": "https://www.shakyo.or.jp/tsuite/jigyo/research/riyosha/unteki/index.html",
+      "date": "2026-11-30",
+      "category": "案内"
+    },
+    {
+      "source": "全国社会福祉協議会",
+      "kind": "org",
+      "hash": "1cafe339d57f3e1f",
+      "title": "日本フィランソロピック財団「LIFULL HOME'S基金」（シェルター・一時的な住まい）",
+      "url": "https://www.shakyo.or.jp/guide/sponsor/p/261130jpf.html",
+      "date": "2026-11-30",
+      "category": "助成"
+    }
+  ],
+  "newPress": [
+    {
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "hash": "da2186ba723a7ac4",
+      "title": "【障害福祉】訪問系・通所系サービス、身体拘束の対策を強化 未実施減算を10％に引き上げ 厚労省提案",
+      "url": "https://www.joint-kaigo.com/articles/50830/",
+      "date": "2026-11-30",
+      "category": "自治体"
+    },
+    {
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "hash": "7b614ca7521a415e",
+      "title": "LIFEの対象拡大は見送り 居宅介護支援、訪問介護、訪問看護など 厚労省案｜来年度改定",
+      "url": "https://www.joint-kaigo.com/articles/50822/",
+      "date": "2026-11-30",
+      "category": "介護給付費分科会"
+    }
+  ],
   "crawlErrors": []
 }
