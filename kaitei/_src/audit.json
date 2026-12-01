@@ -296,8 +296,8 @@
    "result": "ok"
   },
   "論点:kyodo-03": {
-   "checked": "2026-10-31",
-   "note": "10/31 第67回の資料で新規",
+   "checked": "2026-12-02",
+   "note": "houkousei が第67回の「〜してはどうか」の案を「検討する」と決まったことのように書いていたのを、案の書き方に直した",
    "result": "fixed"
   },
   "論点:oudan-1": {
@@ -602,19 +602,16 @@
    "result": "fixed"
   },
   "論点:shuro-oudan-01": {
-   "checked": "2026-11-01",
-   "note": "houkousei が第64回の「〜してはどうか」の案を決まったことのように書いていたのを、案の書き方に直した",
-   "result": "fixed"
+   "checked": "2026-12-02",
+   "result": "ok"
   },
   "論点:shuro-oudan-02": {
-   "checked": "2026-11-01",
-   "note": "houkousei が第64回の「〜してはどうか」の案を決まったことのように書いていたのを、案の書き方に直した",
-   "result": "fixed"
+   "checked": "2026-12-02",
+   "result": "ok"
   },
   "論点:shuro-oudan-03": {
-   "checked": "2026-11-01",
-   "note": "houkousei が第64回の「〜してはどうか」の案を決まったことのように書いていたのを、案の書き方に直した",
-   "result": "fixed"
+   "checked": "2026-12-02",
+   "result": "ok"
   },
   "論点:shuro-oudan-04": {
    "checked": "2026-11-01",
