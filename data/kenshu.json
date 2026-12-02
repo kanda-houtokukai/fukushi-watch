@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T07:58:22.315Z",
+ "updatedAt": "2026-12-02T18:23:26.811Z",
  "items": [
   {
    "hash": "86d7735043e6b458",
@@ -20,26 +20,6 @@
    ],
    "kind": "テーマ別",
    "expireOn": "2027-02-13"
-  },
-  {
-   "hash": "f80c9d7fdca0d8bf",
-   "source": "福祉・介護研修センター 新着",
-   "sourceKind": "org",
-   "via": "info",
-   "title": "業務改善研修",
-   "url": "https://fuku-shakyo-kenshu.jp/info/%e6%a5%ad%e5%8b%99%e6%94%b9%e5%96%84%e7%a0%94%e4%bf%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
-   "deadline": "2026-12-01",
-   "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 申込締切 2026-12-01",
-   "heldDates": [
-    "2027-01-14"
-   ],
-   "openFrom": null,
-   "fields": [
-    "共通"
-   ],
-   "kind": "テーマ別",
-   "expireOn": "2027-03-01"
   },
   {
    "hash": "cdaea3ed610fcb2d",
@@ -998,6 +978,22 @@
    "kind": "テーマ別"
   },
   {
+   "hash": "50fc77c32947d45a",
+   "source": "福祉・介護研修センター 年間予定表",
+   "sourceKind": "org",
+   "via": "schedule",
+   "title": "業務改善研修",
+   "url": "https://fuku-shakyo-kenshu.jp/schedule-r8/#link1",
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineRaw": "1月14日開催予定",
+   "openFrom": null,
+   "fields": [
+    "共通"
+   ],
+   "kind": "テーマ別"
+  },
+  {
    "hash": "6708e6c0887ae3ed",
    "source": "福祉・介護研修センター 新着",
    "sourceKind": "org",
@@ -1014,5 +1010,5 @@
    "kind": "テーマ別"
   }
  ],
- "lastFetchDate": "2026-12-01"
+ "lastFetchDate": "2026-12-03"
 }
