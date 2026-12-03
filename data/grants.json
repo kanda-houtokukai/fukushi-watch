@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T18:21:49.822Z",
+ "updatedAt": "2026-12-03T19:00:57.182Z",
  "items": [
   {
    "hash": "17458d9f96371c24",
@@ -625,46 +625,6 @@
    "via": "goryu"
   },
   {
-   "hash": "793aec15305673f0",
-   "source": "助成財団センター 助成金募集ニュース",
-   "sourceKind": "org",
-   "funder": "",
-   "title": "住まいとコミュニティづくり活動助成",
-   "url": "https://www.jfc.or.jp/news_subsidy/%e4%bd%8f%e3%81%be%e3%81%84%e3%81%a8%e3%82%b3%e3%83%9f%e3%83%a5%e3%83%8b%e3%83%86%e3%82%a3%e3%81%a5%e3%81%8f%e3%82%8a%e6%b4%bb%e5%8b%95%e5%8a%a9%e6%88%90-2/",
-   "postedAt": "2026-11-12",
-   "deadline": "2027-01-12",
-   "deadlineType": "date",
-   "deadlineRaw": "2027/01/12 募集要項 https://www.hc-zaidan.or.jp/progr",
-   "openFrom": "2026-11-02",
-   "conditionsUrl": "https://www.hc-zaidan.or.jp/program.html",
-   "summary": "住まいや地域コミュニティの課題解決に取り組む市民による自発的な地域づくり活動を助成します。NPO法人や任意団体等の営利を目的としない民間団体が応募できます。",
-   "fields": [
-    "共通"
-   ],
-   "uses": [
-    "事業・活動"
-   ],
-   "applicants": [
-    "NPO・公益法人",
-    "任意団体"
-   ],
-   "amount": "1件1,200千円(交流会参加費用含む)",
-   "conditions": [
-    {
-     "axis": "その他の対象限定",
-     "quote": "営利を目的としない民間団体(特定非営利活動法人、法人化されていない任意の団体、また学生が主体となり活動する団体)。"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "団体として、代表責任者が明確であること、意思決定のしくみが確立され、団体名義の口座を有しており、予算決算を含む会計処理や口座の管理等が適切に行われていること。"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "今日の人口減少社会、少子高齢化社会等を背景にした住まいとコミュニティに関する課題に取り組む市民の自発的な地域づくり・住まいづくり活動で、地域住民が主体的に関わっている次に掲げるもの。"
-    }
-   ]
-  },
-  {
    "hash": "b7efc46200e6f53c",
    "source": "全社協 福祉の助成情報",
    "sourceKind": "org",
@@ -913,58 +873,6 @@
    "conditionsUrl": "https://www.shakyo.or.jp/guide/sponsor/p/260908nissei.html"
   },
   {
-   "hash": "86966180c6b375c1",
-   "source": "助成財団センター 助成金募集ニュース",
-   "sourceKind": "org",
-   "funder": "",
-   "title": "中央共同募金会「赤い羽根福祉基金」",
-   "url": "https://www.jfc.or.jp/news_subsidy/%e4%b8%ad%e5%a4%ae%e5%85%b1%e5%90%8c%e5%8b%9f%e9%87%91%e4%bc%9a%e3%80%8c%e8%b5%a4%e3%81%84%e7%be%bd%e6%a0%b9%e7%a6%8f%e7%a5%89%e5%9f%ba%e9%87%91%e3%80%8d-2/",
-   "postedAt": "2026-11-10",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "",
-   "conditionsUrl": "https://www.akaihane.or.jp/subsidies/sub-kikin/50818/",
-   "summary": "多様化・複合化する福祉課題の解決に向けた先駆的・モデル的な活動を資金面から応援する助成金です。",
-   "fields": [
-    "共通"
-   ],
-   "uses": [
-    "事業・活動"
-   ],
-   "applicants": [],
-   "amount": "10,000千円/1件",
-   "conditions": [
-    {
-     "axis": "設立・活動年数",
-     "quote": "・応募時点で団体が設立されており、助成対象活動(事業)の実施体制が整っていること(活動年数は不問)"
-    },
-    {
-     "axis": "主体の付帯条件",
-     "quote": "「e応募 」による応募には事前の団体登録が必要となります。"
-    },
-    {
-     "axis": "主体の付帯条件",
-     "quote": "メールや郵送での応募は受け付けません。"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "・社会福祉・地域福祉の推進を目的とする非営利の団体(法人格の有無は不問)"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "※応募主体が営利法人(株式会社、合同会社等)である場合、応募部門が非営利部門であっても助成対象外となります。"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "・活動内容が、特定の宗教や政治思想を広めることを目的とするものでないこと"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "・反社会的勢力および反社会的勢力と密接な関わりがある団体でないこと"
-    }
-   ]
-  },
-  {
    "hash": "e3392e5ccf02e958",
    "source": "中央競馬馬主社会福祉財団",
    "sourceKind": "org",
@@ -1006,5 +914,5 @@
    "conditionsUrl": "https://www.jra-umanushi-hukushi.or.jp/reiwa-8"
   }
  ],
- "lastFetchDate": "2026-12-03"
+ "lastFetchDate": "2026-12-04"
 }

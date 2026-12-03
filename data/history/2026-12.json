@@ -1513,6 +1513,569 @@
      ]
     }
    ]
+  },
+  "2026-12-04": {
+   "counts": {
+    "高": 1,
+    "中": 16,
+    "低": 9
+   },
+   "items": [
+    {
+     "hash": "8df855f47d7d0a25",
+     "source": "こども家庭庁",
+     "title": "児童虐待防止対策部会（第9回）について掲載しました",
+     "url": "https://www.cfa.go.jp/councils/shingikai/gyakutai_boushi/6f02f41c",
+     "date": "2026-12-03",
+     "category": "会議等",
+     "summary": "児童虐待防止対策に関する国の検討部会の開催情報です。児童福祉分野における虐待防止施策や法制度の動向把握に役立ちます。",
+     "importance": "中",
+     "fields": [
+      "児童"
+     ],
+     "reason": "児童虐待防止施策に関する審議会の情報であり、今後の制度設計や指導方針の動向把握に必要なため。"
+    },
+    {
+     "hash": "864f7baeb904ad5c",
+     "source": "こども家庭庁",
+     "title": "旧優生保護法問題の全面解決に向けた協議（第3回）の確認事項を掲載しました",
+     "url": "https://www.cfa.go.jp/councils/kyuyusei-zemmeikaiketsu/0899e4c0",
+     "date": "2026-12-01",
+     "category": "会議等",
+     "summary": "旧優生保護法による被害の全面解決に向けた国と原告側の協議における確認事項の公表です。障害福祉に関する歴史的・政策的背景の把握に関わります。",
+     "importance": "低",
+     "fields": [
+      "障害"
+     ],
+     "reason": "旧優生保護法被害への対応に関する協議結果の公表であり、事業者への直接的な実務影響は薄いため。"
+    },
+    {
+     "hash": "2ce3f58b08679c7e",
+     "source": "厚生労働省",
+     "title": "2026年11月９日 第138回社会保障審議会介護保険部会 議事録",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77804.html",
+     "date": "2026-12-03",
+     "category": "審議会等",
+     "summary": "介護保険制度の見直しに向けた社会保障審議会介護保険部会の議論を記録した議事録です。制度改正の背景や議論の方向性を確認できます。",
+     "importance": "中",
+     "fields": [
+      "高齢"
+     ],
+     "reason": "介護保険制度の見直しに関する審議会の議事録であり、次期制度改正に向けた動向把握に必要なため。",
+     "related": [
+      {
+       "day": "2026-11-13",
+       "title": "2026年10月26日 第137回社会保障審議会介護保険部会 議事録",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77348.html"
+      }
+     ]
+    },
+    {
+     "hash": "3e94f77c1eb5435e",
+     "source": "厚生労働省",
+     "title": "社会保障審議会（介護保険部会）",
+     "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html",
+     "date": "2026-12-03",
+     "category": "審議会等",
+     "summary": "介護保険制度の審議を行なう介護保険部会の情報ページ更新です。制度改正や運営基準の検討状況を把握できます。",
+     "importance": "中",
+     "fields": [
+      "高齢"
+     ],
+     "reason": "介護保険制度に関する審議会の開催・更新情報であり、将来の制度改定の動向を把握するために必要なため。",
+     "related": [
+      {
+       "day": "2026-12-03",
+       "title": "社会保障審議会（介護保険部会）",
+       "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html"
+      },
+      {
+       "day": "2026-11-26",
+       "title": "社会保障審議会（介護保険部会）",
+       "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html"
+      },
+      {
+       "day": "2026-11-21",
+       "title": "社会保障審議会（介護保険部会）",
+       "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html"
+      }
+     ]
+    },
+    {
+     "hash": "3ef2d0535f03eb46",
+     "source": "厚生労働省",
+     "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77826.html",
+     "date": "2026-12-03",
+     "category": "報道発表",
+     "summary": "厚生労働大臣による閣議後記者会見の案内情報です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "大臣の定例記者会見の案内であり、福祉事業者の運営実務に関する具体的な記載はないため。",
+     "related": [
+      {
+       "day": "2026-12-01",
+       "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77736.html"
+      },
+      {
+       "day": "2026-11-27",
+       "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77679.html"
+      },
+      {
+       "day": "2026-11-21",
+       "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77571.html"
+      }
+     ]
+    },
+    {
+     "hash": "ec605fb4814903ea",
+     "source": "厚生労働省",
+     "title": "第43回労働政策審議会労働政策基本部会",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77800.html",
+     "date": "2026-12-03",
+     "category": "審議会等",
+     "summary": "一般労働施策や雇用環境全般を審議する労働政策審議会基本部会の開催情報です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "一般的な労働政策に関する審議会であり、福祉事業の運営管理へ直接影響を与える内容ではないため。",
+     "related": [
+      {
+       "day": "2026-11-13",
+       "title": "第42回労働政策審議会労働政策基本部会",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77332.html"
+      }
+     ]
+    },
+    {
+     "hash": "3ca74676981138f7",
+     "source": "厚生労働省",
+     "title": "第33回過労死等防止対策推進協議会（開催案内）",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77789.html",
+     "date": "2026-12-03",
+     "category": "審議会等",
+     "summary": "過労死等の防止対策に関する協議会の開催案内です。事業所における労働環境の整備や過重労働防止対策の検討に役立ちます。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "過労死防止や労務管理に関する国の施策動向であり、事業者の安全衛生管理体制の見直しに必要なため。"
+    },
+    {
+     "hash": "2c8e0ff7a17d03f6",
+     "source": "厚生労働省",
+     "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+     "date": "2026-12-03",
+     "category": "報道発表",
+     "summary": "行政等の委託事業者における不正アクセス・個人情報漏えいの可能性に関する報告です。情報セキュリティ体制の再確認に役立ちます。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "委託事業での個人情報漏えい事案であり、福祉事業者の情報管理やセキュリティ対策の意識喚起に必要なため。"
+    },
+    {
+     "hash": "1bc82908e8be7b7c",
+     "source": "厚生労働省",
+     "title": "令和８年度第８回化学物質管理に係る専門家検討会を開催します",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77694.html",
+     "date": "2026-12-03",
+     "category": "審議会等",
+     "summary": "職場での化学物質管理のあり方を検討する専門家会議の開催案内です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "福祉事業と直接関係のない一般的な化学物質管理の専門検討会であるため。",
+     "related": [
+      {
+       "day": "2026-11-05",
+       "title": "令和８年度第７回化学物質管理に係る専門家検討会を開催します",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77017.html"
+      }
+     ]
+    },
+    {
+     "hash": "c60c14db19feba26",
+     "source": "厚生労働省",
+     "title": "「働く女性の健康課題等に関するオンデマンド研修会」を実施しています！",
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/seisaku05/index.html",
+     "date": "2026-12-03",
+     "category": "トピックス",
+     "summary": "女性従業員の健康管理や雇用環境整備に関するオンデマンド研修の案内です。職場環境の改善や労務管理に活用できます。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "従業員の健康管理や働きやすい職場づくりに関わる研修であり、労務管理改善の参考となるため。"
+    },
+    {
+     "hash": "b23b5abac072f5f2",
+     "source": "厚生労働省",
+     "title": "令和８年度第３回医道審議会医師分科会医師専門研修部会",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77757.html",
+     "date": "2026-12-01",
+     "category": "審議会等",
+     "summary": "医師の専門研修制度のあり方を議論する審議会部会の開催情報です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "医師の研修制度に関する専門審議であり、福祉事業の実務や運営への直接的な影響が低いため。",
+     "related": [
+      {
+       "day": "2026-12-01",
+       "title": "令和８年度第３回医道審議会医師分科会医師専門研修部会",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77349.html"
+      }
+     ]
+    },
+    {
+     "hash": "6486930065295ba0",
+     "source": "厚生労働省",
+     "title": "健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループ 第２回歯科情報に関する技術作業班の開催案内",
+     "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00105.html",
+     "date": "2026-11-24",
+     "category": "審議会等",
+     "summary": "歯科医療情報の利活用に関する技術的検討を行なう作業班の開催案内です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "歯科医療情報システムに関する技術的検討会であり、福祉事業者の実務との関連性が低いため。"
+    },
+    {
+     "hash": "f525f77e7312e0e6",
+     "source": "厚生労働省",
+     "title": "第２回歯科情報に関する技術作業班資料について",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77615.html",
+     "date": "2026-11-24",
+     "category": "審議会等",
+     "summary": "歯科医療情報の利活用に関する作業班で配布された技術資料です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "歯科医療情報の技術仕様に関する資料であり、福祉事業実務への影響が薄いため。"
+    },
+    {
+     "hash": "022f7a7c033ceb45",
+     "source": "WAM NET",
+     "title": "第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23124&ct=010010265&from=rss",
+     "date": "2026-12-03",
+     "category": "行政資料",
+     "summary": "医療ビッグデータの匿名提供に関する審査を行なう専門委員会の開催情報です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "医療データの学術利用・提供審査に関する会議であり、福祉事業者への実務影響がないため。",
+     "related": [
+      {
+       "day": "2026-11-07",
+       "title": "第49回 匿名医療情報等の提供に関する専門委員会（令和8年11月9日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23021&ct=010010265&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "a2ce3b1d24bc1948",
+     "source": "WAM NET",
+     "title": "第72回 障害福祉報酬改定検討チーム（令和8年12月4日開催予定）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23118&ct=070010040&from=rss",
+     "date": "2026-12-03",
+     "category": "行政資料",
+     "summary": "障害福祉サービスの報酬改定や運営基準の見直しを議論する検討チームの開催案内です。次期報酬改定の検討内容を把握するために重要です。",
+     "importance": "中",
+     "fields": [
+      "障害"
+     ],
+     "reason": "障害福祉サービスの報酬改定に関する検討組織の開催情報であり、将来の事業運営や収支に関わるため。",
+     "related": [
+      {
+       "day": "2026-11-25",
+       "title": "第71回 障害福祉報酬改定検討チーム（令和8年11月26日開催予定）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23082&ct=070010040&from=rss"
+      },
+      {
+       "day": "2026-11-20",
+       "title": "第70回 障害福祉報酬改定検討チーム（令和8年11月20日開催予定）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23067&ct=070010040&from=rss"
+      },
+      {
+       "day": "2026-11-05",
+       "title": "第68回 障害福祉報酬改定検討チーム（令和8年11月5日開催予定）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23007&ct=070010040&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "30198ece8aa59696",
+     "source": "WAM NET",
+     "title": "第23回 医療介護総合確保促進会議（令和8年12月2日開催）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23126&ct=030060230&from=rss",
+     "date": "2026-12-03",
+     "category": "行政資料",
+     "summary": "地域包括ケアの構築や医療・介護の一体的確保を協議する会議の開催資料です。地域における医療介護連携の政策方針を把握できます。",
+     "importance": "中",
+     "fields": [
+      "高齢"
+     ],
+     "reason": "医療と介護の総合確保方針を議論する会議であり、中長期的なサービス展開の参考になるため。"
+    },
+    {
+     "hash": "867f5d5fccfa783a",
+     "source": "WAM NET",
+     "title": "第73回 青少年インターネット環境の整備等に関する検討会（令和8年12月7日開催予定）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23125&ct=070010010&from=rss",
+     "date": "2026-12-03",
+     "category": "行政資料",
+     "summary": "青少年のインターネット利用環境や安全対策を討議する検討会の開催案内です。児童の安全保護や保護者支援の参考になります。",
+     "importance": "中",
+     "fields": [
+      "児童"
+     ],
+     "reason": "青少年の安全なネット環境整備に関する検討会であり、児童福祉・育成支援における情報提供の参考となるため。"
+    },
+    {
+     "hash": "06c546c53dc028b7",
+     "source": "WAM NET",
+     "title": "第50回 匿名医療情報等の提供に関する専門委員会（令和8年12月2日開催）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23123&ct=010010265&from=rss",
+     "date": "2026-12-03",
+     "category": "行政資料",
+     "summary": "匿名医療情報の提供審査を行なう専門委員会の資料です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "医療データの提供に関する専門審査会議であり、福祉事業の実務影響が低いため。",
+     "related": [
+      {
+       "day": "2026-11-07",
+       "title": "第49回 匿名医療情報等の提供に関する専門委員会（令和8年11月9日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23021&ct=010010265&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "514171cf3a6d78eb",
+     "source": "WAM NET",
+     "title": "第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23122&ct=010010020&from=rss",
+     "date": "2026-12-03",
+     "category": "行政資料",
+     "summary": "介護報酬や指定基準の見直しを具体的に議論する介護給付費分科会の開催資料です。介護改定の基本方針や単位数の方向性を確認できます。",
+     "importance": "中",
+     "fields": [
+      "高齢"
+     ],
+     "reason": "介護報酬改定の具体策を審議する分科会であり、今後の介護事業運営に直結する動向把握に必要なため。",
+     "related": [
+      {
+       "day": "2026-11-28",
+       "title": "第277回 社会保障審議会 介護給付費分科会（令和8年11月26日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23096&ct=010010020&from=rss"
+      },
+      {
+       "day": "2026-11-24",
+       "title": "第276回 社会保障審議会 介護給付費分科会（令和8年11月20日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23078&ct=010010020&from=rss"
+      },
+      {
+       "day": "2026-11-17",
+       "title": "第275回 社会保障審議会 介護給付費分科会（令和8年11月16日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23049&ct=010010020&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "7d83a1e9666e677e",
+     "source": "WAM NET",
+     "title": "第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催予定）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23121&ct=070010070&from=rss",
+     "date": "2026-12-03",
+     "category": "行政資料",
+     "summary": "生活保護基準の見直しを検討する審議会部会の開催案内です。生活困窮者支援や社会福祉施策の動向把握に役立ちます。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "生活保護基準に関する審議であり、困窮者支援や福祉施策全般の動向を把握するために役立つため。",
+     "related": [
+      {
+       "day": "2026-11-14",
+       "title": "第64回 社会保障審議会 生活保護基準部会（令和8年11月17日開催予定）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23046&ct=070010070&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "900e9fc832df8e90",
+     "source": "WAM NET",
+     "title": "第140回 社会保障審議会 介護保険部会（令和8年12月7日開催予定）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23120&ct=070010020&from=rss",
+     "date": "2026-12-03",
+     "category": "行政資料",
+     "summary": "介護保険制度の根幹や法律改正の方向性を審議する部会の開催案内です。中長期的な制度変更の動向を把握できます。",
+     "importance": "中",
+     "fields": [
+      "高齢"
+     ],
+     "reason": "介護保険制度の見直しを議論する主要審議会であり、今後の法改正動向を把握するために必要なため。",
+     "related": [
+      {
+       "day": "2026-11-24",
+       "title": "第139回 社会保障審議会 介護保険部会（令和8年11月26日開催予定）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23075&ct=070010020&from=rss"
+      },
+      {
+       "day": "2026-11-06",
+       "title": "第138回 社会保障審議会 介護保険部会（令和8年11月9日開催予定）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23013&ct=070010020&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "a51c4112937cb5e8",
+     "source": "福岡県（子ども・青少年）",
+     "title": "基礎疾患のある妊産婦等への妊娠と薬に関する相談のご案内",
+     "url": "https://www.pref.fukuoka.lg.jp/contents/ninsintokusuri.html",
+     "date": "2026年11月4日更新",
+     "category": "",
+     "summary": "持病のある妊産婦が安全に服薬相談できる公的相談窓口の周知情報です。母子保健や家庭支援の現場での情報提供に活用できます。",
+     "importance": "中",
+     "fields": [
+      "児童"
+     ],
+     "reason": "妊産婦向けの専門相談窓口案内であり、児童・母子保健分野の支援現場で利用者に周知・案内できるため。"
+    },
+    {
+     "hash": "8eb10db6348b5565",
+     "source": "福岡県（子ども・青少年）",
+     "title": "こども性暴力防止法について（保育所、認定こども園、児童館の皆様へ）",
+     "url": "https://www.pref.fukuoka.lg.jp/contents/kodomoseibouryokubousihou.html",
+     "date": "2026年9月14日更新",
+     "category": "",
+     "summary": "こども性暴力防止法（日本版DBS等）の導入に伴い、保育所や児童館等の対象施設に求められる対応や体制整備について周知する文書です。",
+     "importance": "高",
+     "fields": [
+      "保育",
+      "児童"
+     ],
+     "reason": "施設側での従事者の適性確認や安全管理体制の整備など、事業者に対応・確認行動が求められる法令・制度通知のため。",
+     "action": "一般に、こうした通知では日本版DBS制度の概要や対象施設の要件を把握し、スタッフの採用時における性犯罪歴の確認など必要な体制整備を進めることの確認が必要になります。"
+    },
+    {
+     "hash": "e48f29f7395366d3",
+     "source": "福岡県（子ども・青少年）",
+     "title": "養育費の確保を支援します！（保証契約締結支援事業）",
+     "url": "https://www.pref.fukuoka.lg.jp/contents/youikuhi-kakuho-hoshoukeiyaku.html",
+     "date": "2026年12月2日更新",
+     "category": "",
+     "summary": "ひとり親家庭等の養育費確保に向けた保証契約締結費用の支援事業案内です。母子・父子自立支援などの相談業務に活用できます。",
+     "importance": "中",
+     "fields": [
+      "児童"
+     ],
+     "reason": "ひとり親家庭への養育費確保支援施策であり、児童福祉・相談支援現場で利用者への案内やサポートに役立つため。"
+    },
+    {
+     "hash": "e8f8a127a4517150",
+     "source": "福岡県（子ども・青少年）",
+     "title": "養育費の確保を支援します！（公正証書等作成支援事業）",
+     "url": "https://www.pref.fukuoka.lg.jp/contents/youikuhi-kakuho-kouseishousho.html",
+     "date": "2026年12月2日更新",
+     "category": "",
+     "summary": "養育費の取り決めに関する公正証書作成費用を補助する支援事業の案内です。ひとり親家庭の相談支援実務に活用できます。",
+     "importance": "中",
+     "fields": [
+      "児童"
+     ],
+     "reason": "養育費確保の公的支援制度案内であり、児童・家庭相談支援の実務において情報提供として活用できるため。"
+    },
+    {
+     "hash": "f6d9e25386ad4deb",
+     "source": "福岡県（介護・高齢者福祉）",
+     "title": "介護支援専門員実務研修（受講者向け）",
+     "url": "https://www.pref.fukuoka.lg.jp/contents/kaigoshien-jitsumu.html",
+     "date": "2026年12月2日更新",
+     "category": "",
+     "summary": "介護支援専門員の実務研修に関する受講者向けの案内です。ケアマネジャーの資格取得や必須研修のスケジュール確認に関わる情報です。",
+     "importance": "中",
+     "fields": [
+      "高齢"
+     ],
+     "reason": "介護支援専門員の資格・研修に関する受講者向けの情報であり、高齢分野の人材育成や配置に関係するため。"
+    }
+   ],
+   "press": [
+    {
+     "hash": "b3710ac19a71ad0d",
+     "source": "介護ニュースJoint",
+     "kind": "press",
+     "title": "全サービスで基本報酬の大幅増を 介事連が要望 処遇改善加算の抜本見直しも｜来年度改定",
+     "url": "https://www.joint-kaigo.com/articles/50942/",
+     "date": "2026-12-03",
+     "category": "医療・看護",
+     "fields": [
+      "高齢",
+      "障害"
+     ]
+    },
+    {
+     "hash": "bb48b381d3c279ab",
+     "source": "介護ニュースJoint",
+     "kind": "press",
+     "title": "利用者の同意・確認の署名、必須でないと明確化 ケアプランや重要事項説明など 厚労省案｜介護報酬改定",
+     "url": "https://www.joint-kaigo.com/articles/50935/",
+     "date": "2026-12-03",
+     "category": "福祉用具",
+     "fields": [
+      "高齢"
+     ]
+    },
+    {
+     "hash": "b559e74aab23ab39",
+     "source": "介護ニュースJoint",
+     "kind": "press",
+     "title": "【高瀬比左子】人員基準を緩和しても、人は増えない 地域の介護を本当に支えるために必要なこと",
+     "url": "https://www.joint-kaigo.com/articles/50931/",
+     "date": "2026-12-03",
+     "category": "自治体",
+     "fields": [
+      "高齢"
+     ]
+    },
+    {
+     "hash": "53f5575d60b41001",
+     "source": "介護ニュースJoint",
+     "kind": "press",
+     "title": "各種加算の体制届出、基本情報の二重入力を解消 システム入力でExcel提出不要に 厚労省案｜介護報酬改定",
+     "url": "https://www.joint-kaigo.com/articles/50923/",
+     "date": "2026-12-03",
+     "category": "介護給付費分科会",
+     "fields": [
+      "高齢"
+     ]
+    },
+    {
+     "hash": "8d487b091d38e496",
+     "source": "介護ニュースJoint",
+     "kind": "press",
+     "title": "住宅型ホームの囲い込み防止、ケアマネに「系列以外も選べる」と説明求める 厚労省案",
+     "url": "https://www.joint-kaigo.com/articles/50911/",
+     "date": "2026-12-03",
+     "category": "介護給付費分科会",
+     "fields": [
+      "高齢"
+     ]
+    },
+    {
+     "hash": "cb59b80ca4d5642b",
+     "source": "介護ニュースJoint",
+     "kind": "press",
+     "title": "登録施設介護支援、居宅と一体運営で報酬逓減どう判定？ 厚労省が具体案",
+     "url": "https://www.joint-kaigo.com/articles/50899/",
+     "date": "2026-12-03",
+     "category": "介護給付費分科会",
+     "fields": [
+      "高齢"
+     ]
+    }
+   ]
   }
  }
 }
