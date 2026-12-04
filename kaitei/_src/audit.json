@@ -247,6 +247,11 @@
    "checked": "2026-11-28",
    "result": "ok"
   },
+  "論点:houmon-kokko": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
   "論点:houmon-koudou-01": {
    "checked": "2026-11-29",
    "result": "ok"
@@ -266,6 +271,11 @@
   "論点:houmon-oudan-02": {
    "checked": "2026-11-27",
    "result": "ok"
+  },
+  "論点:houmon-shugaku": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
   },
   "論点:jiritsu-kunren-01": {
    "checked": "2026-11-29",
@@ -428,6 +438,21 @@
    "checked": "2026-11-12",
    "result": "ok"
   },
+  "論点:seisansei-hyoka": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:seisansei-iinkai": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:shisetsu-mimamori": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
   "論点:shisetsu-nyusho-01": {
    "checked": "2026-11-10",
    "result": "ok"
@@ -449,8 +474,9 @@
    "result": "ok"
   },
   "論点:shisetsu-nyusho-06": {
-   "checked": "2026-11-12",
-   "result": "ok"
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-hoikusho-01": {
    "checked": "2026-11-08",
@@ -562,6 +588,31 @@
    "note": "11/21 第70回の資料で新規作成",
    "result": "fixed"
   },
+  "論点:shogu-kanso": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:shogu-keikakusho": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:shogu-taisho": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:shogu-uwanose": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:shogu-yakuwari": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
   "論点:shuro-a-01": {
    "checked": "2026-11-27",
    "note": "11/26 第71回の資料で書き換え",
@@ -629,12 +680,14 @@
    "result": "fixed"
   },
   "論点:shuro-oudan-08": {
-   "checked": "2026-11-02",
-   "result": "ok"
+   "checked": "2026-12-05",
+   "note": "検討の方向性を資料の「〜してはどうか」の書き方に合わせて直した",
+   "result": "fixed"
   },
   "論点:shuro-oudan-09": {
-   "checked": "2026-11-03",
-   "result": "ok"
+   "checked": "2026-12-05",
+   "note": "検討の方向性を資料の「〜してはどうか」の書き方に合わせて直した",
+   "result": "fixed"
   },
   "論点:shuro-oudan-11": {
    "checked": "2026-11-17",
@@ -667,8 +720,9 @@
    "result": "fixed"
   },
   "論点:shuro-sentaku-01": {
-   "checked": "2026-11-04",
-   "result": "ok"
+   "checked": "2026-12-05",
+   "note": "検討の方向性を資料の「〜してはどうか」の書き方に合わせて直した",
+   "result": "fixed"
   },
   "論点:shuro-sentaku-02": {
    "checked": "2026-11-04",
@@ -694,8 +748,9 @@
    "result": "fixed"
   },
   "論点:shuro-teichaku-01": {
-   "checked": "2026-11-03",
-   "result": "ok"
+   "checked": "2026-12-05",
+   "note": "検討の方向性を資料の「〜してはどうか」の書き方に合わせて直した",
+   "result": "fixed"
   },
   "論点:shuro-teichaku-02": {
    "checked": "2026-11-27",
@@ -747,9 +802,39 @@
    "note": "11/06 第68回の資料で新規作成",
    "result": "fixed"
   },
+  "論点:tanki-kango": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
   "論点:tanki-nyusho-01": {
    "checked": "2026-11-13",
    "result": "ok"
+  },
+  "論点:tanki-seishin": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:tanki-ukeire": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:tetsuzuki-futan": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:tokutei-housyu": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
+  },
+  "論点:tokutei-kijun": {
+   "checked": "2026-12-05",
+   "note": "12/04 第72回の資料で書き換え",
+   "result": "fixed"
   }
  }
 }
