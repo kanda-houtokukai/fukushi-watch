@@ -1,8 +1,36 @@
 {
   "sources": {
     "こども家庭庁": {
-      "lastCrawled": "2026-12-03T18:55:04.390Z",
+      "lastCrawled": "2026-12-04T23:58:47.130Z",
       "items": [
+        {
+          "hash": "debeb6d2175f682d",
+          "title": "中司大臣記者会見（令和8年12月4日）を掲載しました",
+          "url": "https://www.cfa.go.jp/speech/71e448ac",
+          "date": "2026-12-04",
+          "category": "会見"
+        },
+        {
+          "hash": "75a6adad101e6095",
+          "title": "熊本でラウンドテーブルを開催しました",
+          "url": "https://www.cfa.go.jp/press/4d9cbea4-c88b-4c2e-b1fc-88904d20283c",
+          "date": "2026-12-04",
+          "category": "報道発表"
+        },
+        {
+          "hash": "4a840a1c339326fe",
+          "title": "補償金・優生手術等一時金認定審査部会（第22回）の議事要旨を掲載しました",
+          "url": "https://www.cfa.go.jp/councils/hoshokin-yuseishujutsu/2b888b82",
+          "date": "2026-12-04",
+          "category": "会議等"
+        },
+        {
+          "hash": "e5074a9b983dd779",
+          "title": "第22回補償金・優生手術等一時金認定審査部会の審査結果について掲載しました",
+          "url": "https://www.cfa.go.jp/press/f43049b9-d707-4073-9ea8-d966329bdda1",
+          "date": "2026-12-04",
+          "category": "報道発表"
+        },
         {
           "hash": "8df855f47d7d0a25",
           "title": "児童虐待防止対策部会（第9回）について掲載しました",
@@ -1833,8 +1861,162 @@
       ]
     },
     "厚生労働省": {
-      "lastCrawled": "2026-12-03T18:55:05.431Z",
+      "lastCrawled": "2026-12-04T23:58:47.671Z",
       "items": [
+        {
+          "hash": "ea69e9039be85b00",
+          "title": "令和８年１２月４日付大臣会見概要",
+          "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00998.html",
+          "date": "2026-12-04",
+          "category": "大臣会見等"
+        },
+        {
+          "hash": "357cf7102779ca14",
+          "title": "採用情報（任期付職員（健康危機管理対策推進専門官）募集情報の取消し）",
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-torikeshi-kenkoukikikanritaisakusuishinsenmonkan.html",
+          "date": "2026-12-04",
+          "category": "採用情報"
+        },
+        {
+          "hash": "8b85a4e801e079c9",
+          "title": "第１回検討小委員会の開催について",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77787.html",
+          "date": "2026-12-04",
+          "category": "審議会等"
+        },
+        {
+          "hash": "e345d8401299c615",
+          "title": "中央最低賃金審議会 (検討小委員会)",
+          "url": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html",
+          "date": "2026-12-04",
+          "category": "審議会等"
+        },
+        {
+          "hash": "c1d7864c22477fd8",
+          "title": "「人口動態統計月報（概数）」令和８（2026）年７月分",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/m2026/07.html",
+          "date": "2026-12-04",
+          "category": "統計情報"
+        },
+        {
+          "hash": "d3f9bb9404494c0f",
+          "title": "第217回労働政策審議会職業安定分科会雇用保険部会（開催案内）",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77848.html",
+          "date": "2026-12-04",
+          "category": "審議会等"
+        },
+        {
+          "hash": "9e33e1088df67ff2",
+          "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内）",
+          "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
+          "date": "2026-12-04",
+          "category": "審議会等"
+        },
+        {
+          "hash": "c0edf27e21623496",
+          "title": "「グッドキャリア企業アワード2026」受賞企業の取組内容掲載",
+          "url": "https://www.mhlw.go.jp/career-award/",
+          "date": "2026-12-04",
+          "category": "その他"
+        },
+        {
+          "hash": "cff390c05fa0786b",
+          "title": "第30回所属集団判定会議の開催",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77708.html",
+          "date": "2026-12-04",
+          "category": "審議会等"
+        },
+        {
+          "hash": "605830b71f9f3dec",
+          "title": "ロシア連邦政府等から提供された抑留者に関する資料を日本側の資料と照合し、抑留中に死亡した者の個人を特定しました",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77693.html",
+          "date": "2026-12-04",
+          "category": "報道発表"
+        },
+        {
+          "hash": "5316b6c5470f2fa2",
+          "title": "薬事審議会令和８年度第１回血液事業部会（資料）",
+          "url": "https://www.mhlw.go.jp/stf/newpage_76883.html",
+          "date": "2026-12-04",
+          "category": "審議会等"
+        },
+        {
+          "hash": "04ca09695e6c1b66",
+          "title": "ロシア連邦政府等から提供された抑留者に関する資料について（資料の一覧や死亡者名簿が閲覧できます）",
+          "url": "https://www.mhlw.go.jp/topics/bukyoku/syakai/soren/index.html",
+          "date": "2026-12-04",
+          "category": "政策分野"
+        },
+        {
+          "hash": "b6a5547d6b30fc8d",
+          "title": "「グッドキャリア企業アワード2026」受賞企業の好事例集を掲載しました",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/c_award_jirei.html",
+          "date": "2026-12-04",
+          "category": "政策分野"
+        },
+        {
+          "hash": "91f919ec07105e49",
+          "title": "労災レセプト電算処理システム マスタコード",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/rezeptsystem/index.html",
+          "date": "2026-12-04",
+          "category": "政策分野"
+        },
+        {
+          "hash": "d0867d42c033412c",
+          "title": "インフルエンザに関する報道発表資料を更新しました",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html",
+          "date": "2026-12-04",
+          "category": "報道発表"
+        },
+        {
+          "hash": "857cf292717c7bb5",
+          "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
+          "date": "2026-12-04",
+          "category": "報道発表"
+        },
+        {
+          "hash": "0884e1fc9f3cfff2",
+          "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
+          "date": "2026-12-04",
+          "category": "その他"
+        },
+        {
+          "hash": "f3ce5452c033c1c7",
+          "title": "インフルエンザの発生状況を更新しました",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
+          "date": "2026-12-04",
+          "category": "報道発表"
+        },
+        {
+          "hash": "f49a538753c1e378",
+          "title": "毎月勤労統計調査オンラインシステムの更改等業務調達手続き支援及び工程管理支援業務一式",
+          "url": "https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/j-wto-iken/newpage_10547.html",
+          "date": "2026-12-04",
+          "category": "その他"
+        },
+        {
+          "hash": "1970abbd17848b3d",
+          "title": "令和７（2025）年産業連関構造調査（医療業・社会福祉事業等投入調査）にご協力ください",
+          "url": "https://www.mhlw.go.jp/toukei/list/sanren/r7-sanren-chosa.html",
+          "date": "2026-12-04",
+          "category": "統計情報"
+        },
+        {
+          "hash": "360bcf374e2c2920",
+          "title": "採用情報（任期付職員（就労支援専門官）募集情報）",
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-syuuroushiensenmonkan_00002.html",
+          "date": "2026-12-04",
+          "category": "採用情報"
+        },
+        {
+          "hash": "8714d4c760c6f9be",
+          "title": "採用情報（任期付職員（災害等危機管理対策室主査）募集情報の取消し）",
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-saigaitoukikikanritaisakushitsusyusa.html",
+          "date": "2026-12-04",
+          "category": "採用情報"
+        },
         {
           "hash": "2ce3f58b08679c7e",
           "title": "2026年11月９日 第138回社会保障審議会介護保険部会 議事録",
@@ -1890,6 +2072,13 @@
           "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/seisaku05/index.html",
           "date": "2026-12-03",
           "category": "トピックス"
+        },
+        {
+          "hash": "79eec155759a4f50",
+          "title": "医療関係職種の安定的な養成・確保に関する検討会",
+          "url": "https://www.mhlw.go.jp/stf/shingi/other-isei_436723_00024.html",
+          "date": "2026-12-02",
+          "category": "審議会等"
         },
         {
           "hash": "63bd39bae05576f5",
@@ -1981,20 +2170,6 @@
           "url": "https://www.mhlw.go.jp/stf/newpage_77735.html",
           "date": "2026-12-02",
           "category": "その他"
-        },
-        {
-          "hash": "8e50a3067e2d0e72",
-          "title": "採用情報（任期付職員（災害等危機管理対策室主査）募集情報）",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-saigaitoukikikanritaisakushitsusyusa.html",
-          "date": "2026-12-02",
-          "category": "採用情報"
-        },
-        {
-          "hash": "abfff96172eb31fb",
-          "title": "採用情報（任期付職員（健康危機管理対策推進専門官又は主査）募集情報）",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kenkoukikikanritaisakusuishinsenmonkan.html",
-          "date": "2026-12-02",
-          "category": "採用情報"
         },
         {
           "hash": "7b2cf414cc10fca4",
@@ -2310,34 +2485,6 @@
           "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/index.html",
           "date": "2026-11-27",
           "category": "統計情報"
-        },
-        {
-          "hash": "dfe6d37eea4bf3e7",
-          "title": "インフルエンザに関する報道発表資料を更新しました",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html",
-          "date": "2026-11-27",
-          "category": "報道発表"
-        },
-        {
-          "hash": "0fc2a1cf7aea175c",
-          "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
-          "date": "2026-11-27",
-          "category": "報道発表"
-        },
-        {
-          "hash": "8b91d7a86bd37e82",
-          "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
-          "date": "2026-11-27",
-          "category": "その他"
-        },
-        {
-          "hash": "8e868355ae933ab7",
-          "title": "インフルエンザの発生状況を更新しました",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
-          "date": "2026-11-27",
-          "category": "報道発表"
         },
         {
           "hash": "fb6e6c080d3d8c33",
@@ -2849,13 +2996,6 @@
           "url": "https://www.mhlw.go.jp/web_magazine/",
           "date": "2026-11-20",
           "category": "その他"
-        },
-        {
-          "hash": "c6e6546827529c2f",
-          "title": "採用情報（任期付職員（地域医療計画課長補佐）募集情報）",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-chiikiiryoukeikakukahosa.html",
-          "date": "2026-11-20",
-          "category": "採用情報"
         },
         {
           "hash": "fb93f8737dc7ee67",
@@ -3796,13 +3936,6 @@
           "category": "審議会等"
         },
         {
-          "hash": "bd2651fa6d394864",
-          "title": "世界エイズデーに向けた普及啓発イベントを実施します",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/aids/index.html",
-          "date": "2026-11-06",
-          "category": "報道発表"
-        },
-        {
           "hash": "fa1482b937bda8de",
           "title": "「第４回 創薬力向上のための官民協議会 施策検討・推進部会」を開催します（開催案内）",
           "url": "https://www.mhlw.go.jp/stf/newpage_77243.html",
@@ -3943,13 +4076,6 @@
           "category": "審議会等"
         },
         {
-          "hash": "4091690efbf4c4ca",
-          "title": "労災レセプト電算処理システム マスタコード",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/rezeptsystem/index.html",
-          "date": "2026-11-04",
-          "category": "政策分野"
-        },
-        {
           "hash": "1d2266571afceab8",
           "title": "人事労務マガジン定例第193号 「生涯現役地域づくり環境整備事業情報交換会」を11月17日に開催します 他",
           "url": "https://www.mhlw.go.jp/stf/newpage_77100.html",
@@ -3976,20 +4102,6 @@
           "url": "https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/08.html",
           "date": "2026-11-04",
           "category": "統計情報"
-        },
-        {
-          "hash": "75fec5bb2a81b70f",
-          "title": "採用情報（任期付職員（自立支援振興室長補佐）募集情報）",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-jiritsushienshinkoushitsuchouhosa.html",
-          "date": "2026-11-04",
-          "category": "採用情報"
-        },
-        {
-          "hash": "8cf5c381ca462594",
-          "title": "採用情報（任期付職員（障害者文化芸術計画推進官）募集情報）",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-shougaisyabunkageijyutsukeikakusuishinkan.html",
-          "date": "2026-11-04",
-          "category": "採用情報"
         },
         {
           "hash": "1de584e25d90a6d5",
@@ -5723,8 +5835,15 @@
       ]
     },
     "WAM NET": {
-      "lastCrawled": "2026-12-03T18:55:06.563Z",
+      "lastCrawled": "2026-12-04T23:58:48.717Z",
       "items": [
+        {
+          "hash": "a15f4774ceeb0950",
+          "title": "第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）",
+          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23127&ct=010010050&from=rss",
+          "date": "2026-12-04",
+          "category": "行政資料"
+        },
         {
           "hash": "022f7a7c033ceb45",
           "title": "第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）",
@@ -5733,9 +5852,9 @@
           "category": "行政資料"
         },
         {
-          "hash": "a2ce3b1d24bc1948",
-          "title": "第72回 障害福祉報酬改定検討チーム（令和8年12月4日開催予定）",
-          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23118&ct=070010040&from=rss",
+          "hash": "900e9fc832df8e90",
+          "title": "第140回 社会保障審議会 介護保険部会（令和8年12月7日開催予定）",
+          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23120&ct=070010020&from=rss",
           "date": "2026-12-03",
           "category": "行政資料"
         },
@@ -5771,13 +5890,6 @@
           "hash": "7d83a1e9666e677e",
           "title": "第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催予定）",
           "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23121&ct=070010070&from=rss",
-          "date": "2026-12-03",
-          "category": "行政資料"
-        },
-        {
-          "hash": "900e9fc832df8e90",
-          "title": "第140回 社会保障審議会 介護保険部会（令和8年12月7日開催予定）",
-          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23120&ct=070010020&from=rss",
           "date": "2026-12-03",
           "category": "行政資料"
         },
@@ -7126,6 +7238,13 @@
           "category": "行政資料"
         },
         {
+          "hash": "a2ce3b1d24bc1948",
+          "title": "第72回 障害福祉報酬改定検討チーム（令和8年12月4日開催予定）",
+          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23118&ct=070010040&from=rss",
+          "date": "2026-12-03",
+          "category": "行政資料"
+        },
+        {
           "hash": "f80d2dccd3d977ec",
           "title": "第223回 社会保障審議会 医療保険部会の開催について（令和8年12月3日開催予定）",
           "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23113&ct=070010030&from=rss",
@@ -7817,19 +7936,26 @@
           "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=22563&ct=030100110&from=rss",
           "date": "2026-05-20",
           "category": "行政資料"
-        },
-        {
-          "hash": "c881a43e1026b901",
-          "title": "第65回 厚生科学審議会 予防接種・ワクチン分科会（令和8年5月20日開催）",
-          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=22562&ct=010020130&from=rss",
-          "date": "2026-05-20",
-          "category": "行政資料"
         }
       ]
     },
     "福岡県（障がい福祉）": {
-      "lastCrawled": "2026-12-03T18:55:07.942Z",
+      "lastCrawled": "2026-12-04T23:58:49.712Z",
       "items": [
+        {
+          "hash": "bc99318c647de2c5",
+          "title": "障害福祉サービス等情報公表制度について",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/johokohyoseido.html",
+          "date": "2026年12月3日更新",
+          "category": ""
+        },
+        {
+          "hash": "66cce6ad76b156c1",
+          "title": "【第３号研修】 特定の者に対する喀痰吸引等の認定証の申請について",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/kakutan-ninteisyo.html",
+          "date": "2026年12月3日更新",
+          "category": ""
+        },
         {
           "hash": "e491a453d8e281da",
           "title": "指定自立支援医療機関名簿（精神通院医療）",
@@ -7845,24 +7971,10 @@
           "category": ""
         },
         {
-          "hash": "329daf0bfc606d9e",
-          "title": "【第３号研修】 特定の者に対する喀痰吸引等の認定証の申請について",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/kakutan-ninteisyo.html",
-          "date": "2026年11月26日更新",
-          "category": ""
-        },
-        {
           "hash": "75936eb79b9808ca",
           "title": "ほじょ犬（身体障害者補助犬）について",
           "url": "https://www.pref.fukuoka.lg.jp/contents/hojoken.html",
           "date": "2026年11月24日更新",
-          "category": ""
-        },
-        {
-          "hash": "fc4e7882fdccad20",
-          "title": "令和8年度来所判定日程表（整形外科）",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/shogaishakoseiso-raishohanteir7.html",
-          "date": "2026年11月20日更新",
           "category": ""
         },
         {
@@ -7929,6 +8041,13 @@
           "category": ""
         },
         {
+          "hash": "bc99318c647de2c5",
+          "title": "障害福祉サービス等情報公表制度について",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/johokohyoseido.html",
+          "date": "2026年12月3日更新",
+          "category": ""
+        },
+        {
           "hash": "4f8676d497e2ac79",
           "title": "「障害福祉サービス事業所等における防犯マニュアル」の作成",
           "url": "https://www.pref.fukuoka.lg.jp/contents/shogaibohanmanual.html",
@@ -7954,13 +8073,6 @@
           "title": "指定障がい福祉サービス事業所、指定障がい児通所支援事業所、指定障がい児入所支援施設及び指定障がい児相談支援事業所等における災害時情報共有システムについて",
           "url": "https://www.pref.fukuoka.lg.jp/contents/syougai-saigaisystem.html",
           "date": "2026年6月11日更新",
-          "category": ""
-        },
-        {
-          "hash": "98244abd3909e453",
-          "title": "【障がい福祉】福岡県障がい福祉従業者処遇改善緊急支援事業費補助金について",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/syogu-kinnkyu.html",
-          "date": "2026年6月8日更新",
           "category": ""
         },
         {
@@ -7996,6 +8108,27 @@
           "title": "「工賃向上計画」（令和６年度以降）の作成について",
           "url": "https://www.pref.fukuoka.lg.jp/contents/kouchinkuojyou-r6.html",
           "date": "2026年3月30日更新",
+          "category": ""
+        },
+        {
+          "hash": "329daf0bfc606d9e",
+          "title": "【第３号研修】 特定の者に対する喀痰吸引等の認定証の申請について",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/kakutan-ninteisyo.html",
+          "date": "2026年11月26日更新",
+          "category": ""
+        },
+        {
+          "hash": "fc4e7882fdccad20",
+          "title": "令和8年度来所判定日程表（整形外科）",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/shogaishakoseiso-raishohanteir7.html",
+          "date": "2026年11月20日更新",
+          "category": ""
+        },
+        {
+          "hash": "98244abd3909e453",
+          "title": "【障がい福祉】福岡県障がい福祉従業者処遇改善緊急支援事業費補助金について",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/syogu-kinnkyu.html",
+          "date": "2026年6月8日更新",
           "category": ""
         },
         {
@@ -8260,8 +8393,15 @@
       ]
     },
     "福岡県（子ども・青少年）": {
-      "lastCrawled": "2026-12-03T18:55:08.129Z",
+      "lastCrawled": "2026-12-04T23:58:50.006Z",
       "items": [
+        {
+          "hash": "4c2fc6f36f7137bc",
+          "title": "福岡県卵子凍結による妊孕性温存等に係る課題検証のためのモデル事業",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/ranshitouketsu.html",
+          "date": "2026年12月4日更新",
+          "category": ""
+        },
         {
           "hash": "a6648c62f0c16086",
           "title": "【妊娠希望者等とその同居者向け】風しん抗体検査が無料で受けられます",
@@ -8291,10 +8431,10 @@
           "category": ""
         },
         {
-          "hash": "bdf4356e0cce7006",
-          "title": "産後ケア事業について",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/sanngokea.html",
-          "date": "2026年9月25日更新",
+          "hash": "651f726c761f4cbe",
+          "title": "県営住宅の入居者募集（抽選方式）を実施します",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/r83kentikutoshibu-proposal.html",
+          "date": "2026年11月19日更新",
           "category": ""
         },
         {
@@ -8323,13 +8463,6 @@
           "title": "令和8年度地域少子化対策重点推進交付金の活用について",
           "url": "https://www.pref.fukuoka.lg.jp/contents/tiikisyousikataisaku-2025.html",
           "date": "2026年9月28日更新",
-          "category": ""
-        },
-        {
-          "hash": "d051b28967375f46",
-          "title": "福岡県届出保育施設給食費支援金についてのお知らせ",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/todokedehoiku-kyushokushien.html",
-          "date": "2026年9月17日更新",
           "category": ""
         },
         {
@@ -8417,6 +8550,13 @@
           "category": ""
         },
         {
+          "hash": "651f726c761f4cbe",
+          "title": "県営住宅の入居者募集（抽選方式）を実施します",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/r83kentikutoshibu-proposal.html",
+          "date": "2026年11月19日更新",
+          "category": ""
+        },
+        {
           "hash": "26554a61b9885700",
           "title": "ひとり親家庭の医療費を助成します",
           "url": "https://www.pref.fukuoka.lg.jp/contents/hitorioyairyo.html",
@@ -8427,13 +8567,6 @@
           "hash": "55e58a015b7f679d",
           "title": "（ひとり親世帯の方、離婚を考えている方向け）困ったときの相談窓口",
           "url": "https://www.pref.fukuoka.lg.jp/contents/hitorioya-madoguchi.html",
-          "date": "2026年4月1日更新",
-          "category": ""
-        },
-        {
-          "hash": "49dc58b6cd62d754",
-          "title": "養育費に関するお悩みはありませんか？",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/hitoriyouikuhi2026.html",
           "date": "2026年4月1日更新",
           "category": ""
         },
@@ -8540,6 +8673,27 @@
           "title": "福岡県こどもまんなかポータルサイトに「こどもの居場所マップ」ができました！",
           "url": "https://www.pref.fukuoka.lg.jp/contents/kodomonoibasyomap1.html",
           "date": "2025年6月6日更新",
+          "category": ""
+        },
+        {
+          "hash": "bdf4356e0cce7006",
+          "title": "産後ケア事業について",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/sanngokea.html",
+          "date": "2026年9月25日更新",
+          "category": ""
+        },
+        {
+          "hash": "d051b28967375f46",
+          "title": "福岡県届出保育施設給食費支援金についてのお知らせ",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/todokedehoiku-kyushokushien.html",
+          "date": "2026年9月17日更新",
+          "category": ""
+        },
+        {
+          "hash": "49dc58b6cd62d754",
+          "title": "養育費に関するお悩みはありませんか？",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/hitoriyouikuhi2026.html",
+          "date": "2026年4月1日更新",
           "category": ""
         },
         {
@@ -9166,8 +9320,29 @@
       ]
     },
     "介護ニュースJoint": {
-      "lastCrawled": "2026-12-03T18:55:09.513Z",
+      "lastCrawled": "2026-12-04T23:58:51.066Z",
       "items": [
+        {
+          "hash": "c82ff94e8fd94f57",
+          "title": "介護報酬、過去最大のプラス改定を 自民議連が高市首相に要望 介護は「日本経済にとって必要不可欠」",
+          "url": "https://www.joint-kaigo.com/articles/50972/",
+          "date": "2026-12-04",
+          "category": "介護保険"
+        },
+        {
+          "hash": "8b68d164a66f0d91",
+          "title": "障害福祉の処遇改善加算を簡素化 職場環境や研修の要件を切り離し 厚労省案｜来年度改定",
+          "url": "https://www.joint-kaigo.com/articles/50967/",
+          "date": "2026-12-04",
+          "category": "処遇改善"
+        },
+        {
+          "hash": "42a3feb4fbee04ae",
+          "title": "物価高を介護報酬に反映 厚労省方針 対策の規模が焦点 審議会では手厚い措置を求める声が続出｜来年度改定",
+          "url": "https://www.joint-kaigo.com/articles/50957/",
+          "date": "2026-12-04",
+          "category": "政府与党"
+        },
         {
           "hash": "b3710ac19a71ad0d",
           "title": "全サービスで基本報酬の大幅増を 介事連が要望 処遇改善加算の抜本見直しも｜来年度改定",
@@ -9187,7 +9362,7 @@
           "title": "【高瀬比左子】人員基準を緩和しても、人は増えない 地域の介護を本当に支えるために必要なこと",
           "url": "https://www.joint-kaigo.com/articles/50931/",
           "date": "2026-12-03",
-          "category": "自治体"
+          "category": "介護保険"
         },
         {
           "hash": "53f5575d60b41001",
@@ -9215,7 +9390,7 @@
           "title": "高齢者の介護保険料、高所得層は負担増へ 来年度から22段階へ細分化 厚労省方針",
           "url": "https://www.joint-kaigo.com/articles/50888/",
           "date": "2026-12-02",
-          "category": "政府与党"
+          "category": "介護保険"
         },
         {
           "hash": "80d5d7d5b82f9105",
@@ -10858,7 +11033,7 @@
       ]
     },
     "福岡県（介護・高齢者福祉）": {
-      "lastCrawled": "2026-12-03T18:55:08.317Z",
+      "lastCrawled": "2026-12-04T23:58:50.179Z",
       "items": [
         {
           "hash": "3fc9e5f393e57c5d",
@@ -10966,6 +11141,13 @@
           "category": ""
         },
         {
+          "hash": "65ff77be808e0efd",
+          "title": "福岡県認知機能低下の早期発見・早期対応に係る講演会を開催します！",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/soukihakken-soukitaiou0202.html",
+          "date": "2026年12月4日更新",
+          "category": ""
+        },
+        {
           "hash": "b1879fdd9ea0b6ef",
           "title": "チームオレンジについて",
           "url": "https://www.pref.fukuoka.lg.jp/contents/team-orenge.html",
@@ -10991,13 +11173,6 @@
           "title": "「新しい認知症観」を知るための認知症フォーラムを開催します！～認知症の本人とともにつくる地域社会～",
           "url": "https://www.pref.fukuoka.lg.jp/contents/r8ninchisyo-forum.html",
           "date": "2026年9月14日更新",
-          "category": ""
-        },
-        {
-          "hash": "cd78d49e4dc3c1e2",
-          "title": "福岡県における認知症カフェ等実施状況",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/ninchisyocafe.html",
-          "date": "2026年9月3日更新",
           "category": ""
         },
         {
@@ -11138,6 +11313,13 @@
           "title": "外国人介護人材の介護福祉士資格取得に向けた指導者養成研修について",
           "url": "https://www.pref.fukuoka.lg.jp/contents/sidousyayousei.html",
           "date": "2026年11月19日更新",
+          "category": ""
+        },
+        {
+          "hash": "cd78d49e4dc3c1e2",
+          "title": "福岡県における認知症カフェ等実施状況",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/ninchisyocafe.html",
+          "date": "2026年9月3日更新",
           "category": ""
         },
         {
@@ -11689,7 +11871,7 @@
       ]
     },
     "全国社会福祉協議会": {
-      "lastCrawled": "2026-12-03T18:55:10.396Z",
+      "lastCrawled": "2026-12-04T23:58:51.693Z",
       "items": [
         {
           "hash": "5fb38a470abf80b9",
@@ -12297,7 +12479,7 @@
     }
   },
   "preferredModel": "gemini-3.5-flash-lite",
-  "lastSentDate": "2026-12-04",
-  "lastRunAt": "2026-12-04T11:34:25.686Z",
-  "lastCrawlDate": "2026-12-04"
+  "lastSentDate": "2026-12-05",
+  "lastRunAt": "2026-12-04T23:59:15.044Z",
+  "lastCrawlDate": "2026-12-05"
 }
