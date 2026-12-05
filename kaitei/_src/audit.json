@@ -572,12 +572,14 @@
    "result": "ok"
   },
   "論点:shogaiji-zenpan-01": {
-   "checked": "2026-11-04",
-   "result": "ok"
+   "checked": "2026-12-06",
+   "note": "12/06 第65回の資料と照合し、検討の方向性を案の書き方に直した",
+   "result": "fixed"
   },
   "論点:shogaiji-zenpan-02": {
-   "checked": "2026-11-05",
-   "result": "ok"
+   "checked": "2026-12-06",
+   "note": "12/06 第65回の資料と照合し、検討の方向性を案の書き方に直した",
+   "result": "fixed"
   },
   "論点:shogaiji-zenpan-03": {
    "checked": "2026-11-05",
@@ -725,12 +727,14 @@
    "result": "fixed"
   },
   "論点:shuro-sentaku-02": {
-   "checked": "2026-11-04",
-   "result": "ok"
+   "checked": "2026-12-06",
+   "note": "12/06 第64回の資料と照合し、検討の方向性を案の書き方に直した",
+   "result": "fixed"
   },
   "論点:shuro-sentaku-03": {
-   "checked": "2026-11-04",
-   "result": "ok"
+   "checked": "2026-12-06",
+   "note": "12/06 第64回の資料と照合し、検討の方向性を案の書き方に直した",
+   "result": "fixed"
   },
   "論点:shuro-sentaku-04": {
    "checked": "2026-11-17",
