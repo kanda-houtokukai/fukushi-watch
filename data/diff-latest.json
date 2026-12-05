@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-05T04:30:34.981Z",
+  "generatedAt": "2026-12-05T23:19:36.348Z",
   "newItems": [],
-  "newPress": [],
+  "newPress": [
+    {
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "hash": "083b07971bbdaf23",
+      "title": "【障害福祉】生産性向上委員会の開催を全サービスに義務化 経過措置も 厚労省案｜来年度報酬改定",
+      "url": "https://www.joint-kaigo.com/articles/50982/",
+      "date": "2026-12-05",
+      "category": "生産性向上"
+    }
+  ],
   "crawlErrors": []
 }

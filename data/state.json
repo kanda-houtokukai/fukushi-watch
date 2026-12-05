@@ -1,7 +1,7 @@
 {
   "sources": {
     "こども家庭庁": {
-      "lastCrawled": "2026-12-04T23:58:47.130Z",
+      "lastCrawled": "2026-12-05T23:19:29.120Z",
       "items": [
         {
           "hash": "debeb6d2175f682d",
@@ -1861,7 +1861,7 @@
       ]
     },
     "厚生労働省": {
-      "lastCrawled": "2026-12-04T23:58:47.671Z",
+      "lastCrawled": "2026-12-05T23:19:30.382Z",
       "items": [
         {
           "hash": "ea69e9039be85b00",
@@ -5835,7 +5835,7 @@
       ]
     },
     "WAM NET": {
-      "lastCrawled": "2026-12-04T23:58:48.717Z",
+      "lastCrawled": "2026-12-05T23:19:31.703Z",
       "items": [
         {
           "hash": "a15f4774ceeb0950",
@@ -7940,7 +7940,7 @@
       ]
     },
     "福岡県（障がい福祉）": {
-      "lastCrawled": "2026-12-04T23:58:49.712Z",
+      "lastCrawled": "2026-12-05T23:19:33.379Z",
       "items": [
         {
           "hash": "bc99318c647de2c5",
@@ -8393,7 +8393,7 @@
       ]
     },
     "福岡県（子ども・青少年）": {
-      "lastCrawled": "2026-12-04T23:58:50.006Z",
+      "lastCrawled": "2026-12-05T23:19:33.562Z",
       "items": [
         {
           "hash": "4c2fc6f36f7137bc",
@@ -9320,14 +9320,21 @@
       ]
     },
     "介護ニュースJoint": {
-      "lastCrawled": "2026-12-04T23:58:51.066Z",
+      "lastCrawled": "2026-12-05T23:19:35.075Z",
       "items": [
+        {
+          "hash": "083b07971bbdaf23",
+          "title": "【障害福祉】生産性向上委員会の開催を全サービスに義務化 経過措置も 厚労省案｜来年度報酬改定",
+          "url": "https://www.joint-kaigo.com/articles/50982/",
+          "date": "2026-12-05",
+          "category": "生産性向上"
+        },
         {
           "hash": "c82ff94e8fd94f57",
           "title": "介護報酬、過去最大のプラス改定を 自民議連が高市首相に要望 介護は「日本経済にとって必要不可欠」",
           "url": "https://www.joint-kaigo.com/articles/50972/",
           "date": "2026-12-04",
-          "category": "介護保険"
+          "category": "政府与党"
         },
         {
           "hash": "8b68d164a66f0d91",
@@ -9362,7 +9369,7 @@
           "title": "【高瀬比左子】人員基準を緩和しても、人は増えない 地域の介護を本当に支えるために必要なこと",
           "url": "https://www.joint-kaigo.com/articles/50931/",
           "date": "2026-12-03",
-          "category": "介護保険"
+          "category": "自治体"
         },
         {
           "hash": "53f5575d60b41001",
@@ -11033,7 +11040,7 @@
       ]
     },
     "福岡県（介護・高齢者福祉）": {
-      "lastCrawled": "2026-12-04T23:58:50.179Z",
+      "lastCrawled": "2026-12-05T23:19:33.745Z",
       "items": [
         {
           "hash": "3fc9e5f393e57c5d",
@@ -11871,7 +11878,7 @@
       ]
     },
     "全国社会福祉協議会": {
-      "lastCrawled": "2026-12-04T23:58:51.693Z",
+      "lastCrawled": "2026-12-05T23:19:36.345Z",
       "items": [
         {
           "hash": "5fb38a470abf80b9",
@@ -12479,7 +12486,7 @@
     }
   },
   "preferredModel": "gemini-3.5-flash-lite",
-  "lastSentDate": "2026-12-05",
-  "lastRunAt": "2026-12-05T04:30:35.098Z",
-  "lastCrawlDate": "2026-12-05"
+  "lastSentDate": "2026-12-06",
+  "lastRunAt": "2026-12-05T23:19:37.242Z",
+  "lastCrawlDate": "2026-12-06"
 }
