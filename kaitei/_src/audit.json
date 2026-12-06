@@ -520,16 +520,18 @@
    "result": "fixed"
   },
   "論点:shogaiji-tsusho-01": {
-   "checked": "2026-11-05",
+   "checked": "2026-12-07",
    "result": "ok"
   },
   "論点:shogaiji-tsusho-02": {
-   "checked": "2026-11-05",
-   "result": "ok"
+   "checked": "2026-12-07",
+   "note": "12/07 検討の方向性を「〜してはどうか」の案として書き直し",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-03": {
-   "checked": "2026-11-06",
-   "result": "ok"
+   "checked": "2026-12-07",
+   "note": "12/07 検討の方向性を「〜してはどうか」の案として書き直し",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-04": {
    "checked": "2026-11-06",
@@ -582,7 +584,7 @@
    "result": "fixed"
   },
   "論点:shogaiji-zenpan-03": {
-   "checked": "2026-11-05",
+   "checked": "2026-12-07",
    "result": "ok"
   },
   "論点:shogaiji-zenpan-04": {
