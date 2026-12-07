@@ -534,16 +534,19 @@
    "result": "fixed"
   },
   "論点:shogaiji-tsusho-04": {
-   "checked": "2026-11-06",
-   "result": "ok"
+   "checked": "2026-12-08",
+   "note": "12/08 検討の方向性を「検討してはどうか」の案の書き方に直した",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-05": {
-   "checked": "2026-11-06",
-   "result": "ok"
+   "checked": "2026-12-08",
+   "note": "12/08 検討の方向性を「検討してはどうか」の案の書き方に直した",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-06": {
-   "checked": "2026-11-06",
-   "result": "ok"
+   "checked": "2026-12-08",
+   "note": "12/08 検討の方向性を「検討してはどうか」の案の書き方に直した",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-07": {
    "checked": "2026-11-07",
@@ -769,9 +772,8 @@
    "result": "fixed"
   },
   "論点:soudan-01": {
-   "checked": "2026-11-06",
-   "note": "11/06 第68回の資料で新規作成",
-   "result": "fixed"
+   "checked": "2026-12-08",
+   "result": "ok"
   },
   "論点:soudan-02": {
    "checked": "2026-11-06",
