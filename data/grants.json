@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T05:57:39.797Z",
+ "updatedAt": "2026-12-09T02:58:36.918Z",
  "items": [
   {
    "hash": "17458d9f96371c24",
@@ -798,6 +798,61 @@
    ]
   },
   {
+   "hash": "dafef6d1e8b46d9f",
+   "source": "福岡県共同募金会",
+   "sourceKind": "org",
+   "funder": "福岡県共同募金会",
+   "title": "「クルマをおくろうＰＲＯＪＥＣＴ」令和９年度の車両配分先を募集します",
+   "url": "https://fukuoka-kyoubo.jp/%e3%80%8c%e3%82%af%e3%83%ab%e3%83%9e%e3%82%92%e3%81%8a%e3%81%8f%e3%82%8d%e3%81%86%ef%bd%90%ef%bd%92%ef%bd%8f%ef%bd%8a%ef%bd%85%ef%bd%83%ef%bd%94%e3%80%8d%e4%bb%a4%e5%92%8c%ef%bc%99%e5%b9%b4%e5%ba%a6/",
+   "postedAt": "2026-12-08",
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineRaw": "",
+   "summary": "利用者の送迎や通院、地域の移動支援などに使用する車両の購入や買い替え費用を支援する助成です。福岡県内で3年以上の活動実績がある社会福祉法人または特定非営利活動法人が応募できます。",
+   "fields": [
+    "共通"
+   ],
+   "uses": [
+    "車両"
+   ],
+   "applicants": [
+    "社会福祉法人",
+    "NPO・公益法人"
+   ],
+   "amount": "1件あたり上限300万円",
+   "conditions": [
+    {
+     "axis": "所在地",
+     "quote": "福岡県内に活動拠点があり"
+    },
+    {
+     "axis": "設立・活動年数",
+     "quote": "3年以上の活動実績がある"
+    },
+    {
+     "axis": "補助率・自己負担",
+     "quote": "対象経費の4分の3以内です。"
+    },
+    {
+     "axis": "補助率・自己負担",
+     "quote": "特別装備がない車両は、対象経費と車種別の基準額のうち、低い方の額の4分の3以内です。"
+    },
+    {
+     "axis": "提出書類",
+     "quote": "申請には、同じ車両について3社以上から同じ日付で取得した見積書が必要です。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "社会福祉法人または特定非営利活動法人で、車両を週4日以上使用する団体。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "配分決定前に契約・購入した車両は対象外です。"
+    }
+   ],
+   "conditionsUrl": "https://fukuoka-kyoubo.jp/%e3%80%8c%e3%82%af%e3%83%ab%e3%83%9e%e3%82%92%e3%81%8a%e3%81%8f%e3%82%8d%e3%81%86%ef%bd%90%ef%bd%92%ef%bd%8f%ef%bd%8a%ef%bd%85%ef%bd%83%ef%bd%94%e3%80%8d%e4%bb%a4%e5%92%8c%ef%bc%99%e5%b9%b4%e5%ba%a6/"
+  },
+  {
    "hash": "8cf63c024f328db8",
    "source": "全社協 福祉の助成情報",
    "sourceKind": "org",
@@ -875,5 +930,5 @@
    "conditionsUrl": "https://www.jra-umanushi-hukushi.or.jp/reiwa-8"
   }
  ],
- "lastFetchDate": "2026-12-08"
+ "lastFetchDate": "2026-12-09"
 }

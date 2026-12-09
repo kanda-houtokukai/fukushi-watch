@@ -1,8 +1,22 @@
 {
   "sources": {
     "こども家庭庁": {
-      "lastCrawled": "2026-12-08T05:43:25.604Z",
+      "lastCrawled": "2026-12-09T02:47:12.812Z",
       "items": [
+        {
+          "hash": "ad3f73a4102a828e",
+          "title": "社会全体でこどもの悩みを受け止める全国フォーラムの開催について掲載しました",
+          "url": "https://www.cfa.go.jp/policies/ijime-boushi/r08-nayami-forum",
+          "date": "2026-12-10",
+          "category": "政策"
+        },
+        {
+          "hash": "243d08f9de756727",
+          "title": "中司大臣記者会見（令和8年12月8日）を掲載しました",
+          "url": "https://www.cfa.go.jp/speech/897e41e2",
+          "date": "2026-12-08",
+          "category": "会見"
+        },
         {
           "hash": "ac11e43cba1229ab",
           "title": "第15回こども性暴力防止法施行準備検討会の開催について掲載しました",
@@ -1903,8 +1917,50 @@
       ]
     },
     "厚生労働省": {
-      "lastCrawled": "2026-12-08T05:43:25.972Z",
+      "lastCrawled": "2026-12-09T02:47:13.225Z",
       "items": [
+        {
+          "hash": "3ce5eeee3aa6d206",
+          "title": "令和８年度地域雇用活性化推進事業経験交流会を開催しました。",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77744.html",
+          "date": "2026-12-09",
+          "category": "その他"
+        },
+        {
+          "hash": "165bdf7af766c9fd",
+          "title": "第217回労働政策審議会労働条件分科会（資料）",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77889.html",
+          "date": "2026-12-09",
+          "category": "審議会等"
+        },
+        {
+          "hash": "4a7d500f57c26195",
+          "title": "第６回 医療関係職種の安定的な養成・確保に関する検討会：資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77937.html",
+          "date": "2026-12-08",
+          "category": "審議会等"
+        },
+        {
+          "hash": "0446af17fb31efe6",
+          "title": "令和８年１２月８日付大臣会見概要",
+          "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01002.html",
+          "date": "2026-12-08",
+          "category": "大臣会見等"
+        },
+        {
+          "hash": "a42e7257de10548f",
+          "title": "第65回社会保障審議会生活保護基準部会 資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77881.html",
+          "date": "2026-12-08",
+          "category": "審議会等"
+        },
+        {
+          "hash": "cad28f1ba7d48737",
+          "title": "第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム 資料",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77888.html",
+          "date": "2026-12-08",
+          "category": "審議会等"
+        },
         {
           "hash": "b6bf43d94a70e6d8",
           "title": "「第38回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
@@ -1993,6 +2049,13 @@
           "hash": "913eedd5241c08c5",
           "title": "2026年11月13日 第42回労働政策審議会労働政策基本部会議事録",
           "url": "https://www.mhlw.go.jp/stf/newpage_77880.html",
+          "date": "2026-12-08",
+          "category": "審議会等"
+        },
+        {
+          "hash": "ee4125c789d6a83c",
+          "title": "妊娠・出産・産後における診療やケアの内容等に関する検討会 議論の整理",
+          "url": "https://www.mhlw.go.jp/stf/newpage_20261208_00001.html",
           "date": "2026-12-08",
           "category": "審議会等"
         },
@@ -2814,6 +2877,13 @@
           "url": "https://www.mhlw.go.jp/stf/newpage_77679.html",
           "date": "2026-11-26",
           "category": "報道発表"
+        },
+        {
+          "hash": "9980dc72137728d2",
+          "title": "第36回 健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループ資料について",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77678.html",
+          "date": "2026-11-26",
+          "category": "審議会等"
         },
         {
           "hash": "bd86e26fe45e2d57",
@@ -5712,89 +5782,33 @@
           "url": "https://www.mhlw.go.jp/stf/newpage_76685.html",
           "date": "2026-10-10",
           "category": "審議会等"
-        },
-        {
-          "hash": "d2a35ef2b056e7cc",
-          "title": "令和８年１０月９日付大臣会見概要",
-          "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00974.html",
-          "date": "2026-10-09",
-          "category": "大臣会見等"
-        },
-        {
-          "hash": "04eb950dc5fc34e3",
-          "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76679.html",
-          "date": "2026-10-09",
-          "category": "報道発表"
-        },
-        {
-          "hash": "40d0a9c32b0d64c5",
-          "title": "令和８年度（令和７年度からの繰越分）医療施設等施設整備費補助金の交付額の３回目内示について（２次募集分）",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76647.html",
-          "date": "2026-10-09",
-          "category": "報道発表"
-        },
-        {
-          "hash": "8596334b393e32ff",
-          "title": "第222回国会（令和８年臨時会）提出法律案",
-          "url": "https://www.mhlw.go.jp/stf/topics/bukyoku/soumu/houritu/222.html",
-          "date": "2026-10-09",
-          "category": "その他"
-        },
-        {
-          "hash": "a647fc95d1bcc6d8",
-          "title": "第10回労働政策審議会職業安定分科会地方連携部会を開催します",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76621.html",
-          "date": "2026-10-09",
-          "category": "審議会等"
-        },
-        {
-          "hash": "e054387547bf0fd9",
-          "title": "薬事審議会 医薬品第一部会を開催します",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76600.html",
-          "date": "2026-10-09",
-          "category": "審議会等"
-        },
-        {
-          "hash": "b114ba1197d118c0",
-          "title": "令和８年度第９回「石綿に係る疾病の業務上外に関する検討会」を開催します",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76555.html",
-          "date": "2026-10-09",
-          "category": "審議会等"
-        },
-        {
-          "hash": "4e0e52712a9eab17",
-          "title": "第151回脳死下での臓器提供事例に係る検証会議を開催します",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76552.html",
-          "date": "2026-10-09",
-          "category": "審議会等"
-        },
-        {
-          "hash": "17b388f7a371e5e2",
-          "title": "第６回2040年に向けた看護職員の養成・確保の在り方に関する検討会の開催について：開催案内",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76493.html",
-          "date": "2026-10-09",
-          "category": "審議会等"
-        },
-        {
-          "hash": "87fcedf918deede6",
-          "title": "第１回歯科情報に関する技術作業班資料について",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76671.html",
-          "date": "2026-10-09",
-          "category": "審議会等"
-        },
-        {
-          "hash": "dbf425d02b4f8ef8",
-          "title": "有料老人ホームにおける望ましいサービス提供のあり方に関する検討会（第10回）の資料について",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76664.html",
-          "date": "2026-10-09",
-          "category": "審議会等"
         }
       ]
     },
     "WAM NET": {
-      "lastCrawled": "2026-12-08T05:43:27.038Z",
+      "lastCrawled": "2026-12-09T02:47:14.140Z",
       "items": [
+        {
+          "hash": "e4154a38eba8f3e5",
+          "title": "第28回成年後見制度利用促進専門家会議について（令和8年12月14日開催予定）",
+          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23143&ct=070010010&from=rss",
+          "date": "2026-12-09",
+          "category": "行政資料"
+        },
+        {
+          "hash": "4fe94968852fb350",
+          "title": "第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催）",
+          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23146&ct=010010220&from=rss",
+          "date": "2026-12-09",
+          "category": "行政資料"
+        },
+        {
+          "hash": "1189d2f9aff4281f",
+          "title": "令和8年度 第3回 薬事審議会血液事業部会 運営委員会（令和8年12月22日開催予定）",
+          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23145&ct=070010030&from=rss",
+          "date": "2026-12-09",
+          "category": "行政資料"
+        },
         {
           "hash": "09b573452f5fcf65",
           "title": "第224回 社会保障審議会 医療保険部会の開催について（令和8年12月9日開催予定）",
@@ -5901,9 +5915,9 @@
           "category": "行政資料"
         },
         {
-          "hash": "7d83a1e9666e677e",
-          "title": "第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催予定）",
-          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23121&ct=070010070&from=rss",
+          "hash": "514171cf3a6d78eb",
+          "title": "第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）",
+          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23122&ct=010010020&from=rss",
           "date": "2026-12-03",
           "category": "行政資料"
         },
@@ -5918,13 +5932,6 @@
           "hash": "06c546c53dc028b7",
           "title": "第50回 匿名医療情報等の提供に関する専門委員会（令和8年12月2日開催）",
           "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23123&ct=010010265&from=rss",
-          "date": "2026-12-03",
-          "category": "行政資料"
-        },
-        {
-          "hash": "514171cf3a6d78eb",
-          "title": "第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）",
-          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23122&ct=010010020&from=rss",
           "date": "2026-12-03",
           "category": "行政資料"
         },
@@ -7182,6 +7189,13 @@
           "category": "行政資料"
         },
         {
+          "hash": "7d83a1e9666e677e",
+          "title": "第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催予定）",
+          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23121&ct=070010070&from=rss",
+          "date": "2026-12-03",
+          "category": "行政資料"
+        },
+        {
           "hash": "c48b2c2979878936",
           "title": "第30回 社会保障審議会「生活困窮者自立支援及び生活保護部会」（令和8年7月17日開催）",
           "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=22714&ct=010010430&from=rss",
@@ -7873,32 +7887,11 @@
           "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=22581&ct=100100150&from=rss",
           "date": "2026-05-29",
           "category": "行政資料"
-        },
-        {
-          "hash": "8f509dd1851a0b9b",
-          "title": "介護保険最新情報Vol.1505（PDF：184KB）",
-          "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/0528110341716/ksvol.1505.pdf?from=rss",
-          "date": "2026-05-28",
-          "category": "行政資料"
-        },
-        {
-          "hash": "b4d163b77a6f8a4a",
-          "title": "「介護保険資格確認等WEBサービスとの連携におけるAPI仕様書（暫定版）」について",
-          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=22558&ct=020050030&from=rss",
-          "date": "2026-05-27",
-          "category": "行政資料"
-        },
-        {
-          "hash": "f0b832fc91d74929",
-          "title": "第65回 厚生科学審議会 疾病対策部会 指定難病検討委員会（令和8年5月26日開催）",
-          "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=22570&ct=010020245&from=rss",
-          "date": "2026-05-26",
-          "category": "行政資料"
         }
       ]
     },
     "福岡県（障がい福祉）": {
-      "lastCrawled": "2026-12-08T05:43:27.944Z",
+      "lastCrawled": "2026-12-09T02:47:15.142Z",
       "items": [
         {
           "hash": "bc99318c647de2c5",
@@ -8031,6 +8024,13 @@
           "title": "指定障がい福祉サービス事業所、指定障がい児通所支援事業所、指定障がい児入所支援施設及び指定障がい児相談支援事業所等における災害時情報共有システムについて",
           "url": "https://www.pref.fukuoka.lg.jp/contents/syougai-saigaisystem.html",
           "date": "2026年6月11日更新",
+          "category": ""
+        },
+        {
+          "hash": "a7cd5cf0e060d68a",
+          "title": "【農福連携】農業大学校における障がいのある人向け農業体験の参加者を募集します",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/noudai-nougyoutaiken2026.html",
+          "date": "2026年12月8日更新",
           "category": ""
         },
         {
@@ -8358,8 +8358,15 @@
       ]
     },
     "福岡県（子ども・青少年）": {
-      "lastCrawled": "2026-12-08T05:43:28.235Z",
+      "lastCrawled": "2026-12-09T02:47:15.462Z",
       "items": [
+        {
+          "hash": "8f0065154f79d5fe",
+          "title": "【県内関係者向け】福岡県卵子凍結による妊孕性温存等に係る課題検証のためのモデル事業",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/ranshitouketsu-iryoukikan.html",
+          "date": "2026年12月8日更新",
+          "category": ""
+        },
         {
           "hash": "4c2fc6f36f7137bc",
           "title": "福岡県卵子凍結による妊孕性温存等に係る課題検証のためのモデル事業",
@@ -8386,13 +8393,6 @@
           "title": "不育症に対する支援について",
           "url": "https://www.pref.fukuoka.lg.jp/contents/fuikusyoshien.html",
           "date": "2026年11月25日更新",
-          "category": ""
-        },
-        {
-          "hash": "a51c4112937cb5e8",
-          "title": "基礎疾患のある妊産婦等への妊娠と薬に関する相談のご案内",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/ninsintokusuri.html",
-          "date": "2026年11月4日更新",
           "category": ""
         },
         {
@@ -8638,6 +8638,13 @@
           "title": "福岡県こどもまんなかポータルサイトに「こどもの居場所マップ」ができました！",
           "url": "https://www.pref.fukuoka.lg.jp/contents/kodomonoibasyomap1.html",
           "date": "2025年6月6日更新",
+          "category": ""
+        },
+        {
+          "hash": "a51c4112937cb5e8",
+          "title": "基礎疾患のある妊産婦等への妊娠と薬に関する相談のご案内",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/ninsintokusuri.html",
+          "date": "2026年11月4日更新",
           "category": ""
         },
         {
@@ -9306,8 +9313,29 @@
       ]
     },
     "介護ニュースJoint": {
-      "lastCrawled": "2026-12-08T05:43:29.501Z",
+      "lastCrawled": "2026-12-09T02:47:16.689Z",
       "items": [
+        {
+          "hash": "b22dd64ce358501f",
+          "title": "ケアプー導入率、2031年に70%へ 政府が目標 在宅介護のAI活用の本格化も",
+          "url": "https://www.joint-kaigo.com/articles/51068/",
+          "date": "2026-12-09",
+          "category": "政府与党"
+        },
+        {
+          "hash": "fa572f924b26a1f6",
+          "title": "介護現場のAI活用を加速 職員の残業30%減、巡回時間3分の1へ｜成長戦略会議",
+          "url": "https://www.joint-kaigo.com/articles/51055/",
+          "date": "2026-12-08",
+          "category": "福祉用具"
+        },
+        {
+          "hash": "cad9e698416f0475",
+          "title": "【天野尊明】見えてきた来年度改定の姿 具体策から読み解く介護経営の針路",
+          "url": "https://www.joint-kaigo.com/articles/51052/",
+          "date": "2026-12-08",
+          "category": "テクノロジ"
+        },
         {
           "hash": "ad5d92a2f2cedb8c",
           "title": "ケアプラン点検の人材養成研修、今年度も開催 受託ケアマネらも対象で参加無料 厚労省周知",
@@ -9341,7 +9369,7 @@
           "title": "介護事故の報告範囲に統一基準 全サービスが対象 死亡・重大事故など3類型 来年4月に新システム 厚労省",
           "url": "https://www.joint-kaigo.com/articles/50993/",
           "date": "2026-12-07",
-          "category": "生産性向上"
+          "category": "福祉用具"
         },
         {
           "hash": "083b07971bbdaf23",
@@ -9355,7 +9383,7 @@
           "title": "介護報酬、過去最大のプラス改定を 自民議連が高市首相に要望 介護は「日本経済にとって必要不可欠」",
           "url": "https://www.joint-kaigo.com/articles/50972/",
           "date": "2026-12-04",
-          "category": "政府与党"
+          "category": "介護保険"
         },
         {
           "hash": "8b68d164a66f0d91",
@@ -11061,7 +11089,7 @@
       ]
     },
     "福岡県（介護・高齢者福祉）": {
-      "lastCrawled": "2026-12-08T05:43:28.401Z",
+      "lastCrawled": "2026-12-09T02:47:15.741Z",
       "items": [
         {
           "hash": "3fc9e5f393e57c5d",
@@ -11913,7 +11941,7 @@
       ]
     },
     "全国社会福祉協議会": {
-      "lastCrawled": "2026-12-08T05:43:31.979Z",
+      "lastCrawled": "2026-12-09T02:47:17.311Z",
       "items": [
         {
           "hash": "5fb38a470abf80b9",
@@ -12528,7 +12556,7 @@
     }
   },
   "preferredModel": "gemini-3.6-flash",
-  "lastSentDate": "2026-12-08",
-  "lastRunAt": "2026-12-08T08:20:10.648Z",
-  "lastCrawlDate": "2026-12-08"
+  "lastSentDate": "2026-12-09",
+  "lastRunAt": "2026-12-09T02:54:41.037Z",
+  "lastCrawlDate": "2026-12-09"
 }
