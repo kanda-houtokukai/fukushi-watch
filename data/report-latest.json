@@ -1,6 +1,399 @@
 {
-  "generatedAt": "2026-12-10T11:21:34.279Z",
-  "model": null,
-  "items": [],
-  "press": []
+  "generatedAt": "2026-12-11T08:36:16.156Z",
+  "model": "gemini-3.6-flash",
+  "items": [
+    {
+      "hash": "af646f52895a69b9",
+      "source": "こども家庭庁",
+      "title": "中司大臣記者会見（令和8年12月11日）を掲載しました",
+      "url": "https://www.cfa.go.jp/speech/67ef0fa8",
+      "date": "2026-12-11",
+      "category": "会見",
+      "summary": "厚生労働大臣による定例記者会見の実施案内です。行政全般の報告であり事業者の実務への直接の影響はありません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "省庁の大臣記者会見であり、福祉事業の実務に直接的な影響が薄いため。"
+    },
+    {
+      "hash": "d82c89c1c464c27a",
+      "source": "こども家庭庁",
+      "title": "第4回こどもの貧困対策推進ワーキンググループの開催について",
+      "url": "https://www.cfa.go.jp/press/35808686-00e1-44fa-8596-f99c17981701",
+      "date": "2026-12-11",
+      "category": "報道発表",
+      "summary": "こどもの貧困対策の具体的な施策を議論する作業部会の開催案内です。困窮世帯・児童への支援方針の動向把握に役立ちます。",
+      "importance": "中",
+      "fields": [
+        "児童"
+      ],
+      "reason": "検討会の開催情報であり、今後の児童福祉や貧困対策の施策方針を把握するため。"
+    },
+    {
+      "hash": "cb38a5b98608af12",
+      "source": "こども家庭庁",
+      "title": "第4回こどもの貧困対策推進ワーキンググループについて掲載しました",
+      "url": "https://www.cfa.go.jp/councils/shingikai/hinkon_hitorioya/8e2a291f",
+      "date": "2026-12-11",
+      "category": "会議等",
+      "summary": "こどもの貧困対策推進ワーキンググループの検討内容や資料の公表です。今後の子ども施策の方向性を確認できます。",
+      "importance": "中",
+      "fields": [
+        "児童"
+      ],
+      "reason": "貧困対策に関する政策検討資料であり、将来の施策動向を把握しておくべき情報のため。"
+    },
+    {
+      "hash": "da1d657b97efb976",
+      "source": "こども家庭庁",
+      "title": "「こども性暴力防止法」に関する弁護士への相談支援を開始します（民間の中小規模事業者向け）",
+      "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/lawyer",
+      "date": "2026-12-10",
+      "category": "政策",
+      "summary": "こども性暴力防止法に基づき、民間の中小事業者向けに弁護士へ相談できる支援体制を開始する案内です。事業所の防犯・規程整備の助けとなります。",
+      "importance": "高",
+      "fields": [
+        "保育",
+        "児童"
+      ],
+      "reason": "法対応に向けた事業者向け相談支援の案内であり、実務体制の確認や対応が必要となり得るため。",
+      "action": "一般に、こうした通知では、自事業所における防犯体制や規程の整備状況を確認し、必要に応じて提供される弁護士相談支援の活用を検討することが必要になります。"
+    },
+    {
+      "hash": "14eb254471886738",
+      "source": "こども家庭庁",
+      "title": "こども性暴力防止法に関する弁護士への相談支援を開始します",
+      "url": "https://www.cfa.go.jp/press/6e912785-b5e3-458f-b23f-80a7270d390a",
+      "date": "2026-12-10",
+      "category": "報道発表",
+      "summary": "こども性暴力防止法に関する事業者向け弁護士相談窓口開設の報道発表です。自事業所の法適合や体制確認に活用できます。",
+      "importance": "高",
+      "fields": [
+        "保育",
+        "児童"
+      ],
+      "reason": "法律への対応に関する支援策のお知らせであり、対象事業者の確認や対応が求められるため。",
+      "action": "一般に、こうした通知では、こども性暴力防止法に対する自事業所の法適合状況や体制を確認し、開設された相談窓口の利用を含めた対応を検討することが必要になります。"
+    },
+    {
+      "hash": "a54c3426cdf02606",
+      "source": "こども家庭庁",
+      "title": "第22回 人工妊娠中絶一時金認定審査部会の開催について掲載しました",
+      "url": "https://www.cfa.go.jp/press/6831997a-3623-4415-8f86-a300df17e336",
+      "date": "2026-12-10",
+      "category": "報道発表",
+      "summary": "人工妊娠中絶一時金に関する認定審査部会の開催情報です。特定審査に関する手続きであり一般的な福祉実務には関係しません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "個別の補償審査部会の開催案内であり、福祉事業の運営に直接影響しないため。"
+    },
+    {
+      "hash": "7fd54773341775a1",
+      "source": "厚生労働省",
+      "title": "一人親方の特別加入団体の保険関係消滅について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77987.html",
+      "date": "2026-12-11",
+      "category": "その他",
+      "summary": "建設業等の一人親方労災特別加入団体の承認消滅に関する周知です。一般の福祉事業の運営には関係しません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "他産業の一人親方労災保険に関する情報であり、福祉事業運営に関係がないため。"
+    },
+    {
+      "hash": "d49d2356db0dcedf",
+      "source": "厚生労働省",
+      "title": "第４８回がん検診のあり方に関する検討会（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77982.html",
+      "date": "2026-12-11",
+      "category": "審議会等",
+      "summary": "がん検診の実施体制や技術基準に関する検討会の開催案内です。医療・予防医学分野の審議であり福祉実務への影響は薄いです。",
+      "importance": "低",
+      "fields": [],
+      "reason": "がん検診施策の検討会であり、福祉事業の運営への直接的な影響が薄いため。"
+    },
+    {
+      "hash": "3a9ad01e3db3b345",
+      "source": "厚生労働省",
+      "title": "令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77424.html",
+      "date": "2026-12-11",
+      "category": "政策分野",
+      "summary": "事業者向けの化学物質管理に関する基礎セミナーの開催案内です。一般的製造業等を対象とした内容で福祉現場向けではありません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "一般産業向けの化学物質管理セミナーであり、福祉事業運営への関係が薄いため。"
+    },
+    {
+      "hash": "85019be411d40b78",
+      "source": "厚生労働省",
+      "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77411.html",
+      "date": "2026-12-11",
+      "category": "審議会等",
+      "summary": "予防接種の基本方針やワクチンに関する審議会の開催案内です。感染症予防対策に関する国の動向把握に関わります。",
+      "importance": "中",
+      "fields": [
+        "共通"
+      ],
+      "reason": "予防接種・感染症方針の審議会であり、福祉現場の感染症対策の方向性を把握しておくべきため。"
+    },
+    {
+      "hash": "d44b0147ecf2decd",
+      "source": "厚生労働省",
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
+      "date": "2026-12-11",
+      "category": "報道発表",
+      "summary": "新型コロナウイルス感染症の最新の発生状況や関連報道資料の更新です。事業所内の感染症対策・予防計画の参考となります。",
+      "importance": "中",
+      "fields": [
+        "共通"
+      ],
+      "reason": "感染症の流行状況の公表であり、施設・事業所での感染防止対策の維持・判断に影響するため。"
+    },
+    {
+      "hash": "a0aec1942411d604",
+      "source": "厚生労働省",
+      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
+      "date": "2026-12-11",
+      "category": "その他",
+      "summary": "インフルエンザおよび新型コロナの定点医療機関からの報告数推移の更新です。施設内での感染拡大防止策の判断材料となります。",
+      "importance": "中",
+      "fields": [
+        "共通"
+      ],
+      "reason": "感染症の流行動向データであり、福祉現場における予防・衛生管理に必要な情報のため。"
+    },
+    {
+      "hash": "e59450cf7a2b46fc",
+      "source": "厚生労働省",
+      "title": "インフルエンザの発生状況を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
+      "date": "2026-12-11",
+      "category": "報道発表",
+      "summary": "全国のインフルエンザ発生・流行状況の最新情報の更新です。利用者・職員の体調管理や感染対策の注意喚起に活用します。",
+      "importance": "中",
+      "fields": [
+        "共通"
+      ],
+      "reason": "インフルエンザの流行情報であり、施設等の衛生管理・感染対策を強化する判断材料となるため。"
+    },
+    {
+      "hash": "ac929b6e928c031f",
+      "source": "厚生労働省",
+      "title": "政策と決算との対応について",
+      "url": "https://www.mhlw.go.jp/wp/yosan/other/r07/kessan.html",
+      "date": "2026-12-11",
+      "category": "政策分野",
+      "summary": "厚生労働省の政策目標と決算実績の対応に関する行政資料です。事業者の実務運営に直接の影響はありません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "行政内部の政策・決算関係資料であり、福祉事業の実務に直接影響しないため。"
+    },
+    {
+      "hash": "889f9d037e2f611a",
+      "source": "厚生労働省",
+      "title": "公募公示（タクシーの供給に関する請負契約）",
+      "url": "https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/e-oth-kikakukoubo/newpage_10550.html",
+      "date": "2026-12-11",
+      "category": "その他",
+      "summary": "行政機関におけるタクシー配車調達に関する公募公示です。事業者への公募・調達情報であり福祉運営には無関係です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "省庁の請負契約に関する調達公示であり、福祉事業の運営に関係がないため。"
+    },
+    {
+      "hash": "ebdec968169f4315",
+      "source": "厚生労働省",
+      "title": "落札者等の公示（「医薬品安定供給・流通確認システムの機能追加に係る工程管理及び調達支援業務一式」他９件）",
+      "url": "https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/e-wto-rakusatu/newpage_10545.html",
+      "date": "2026-12-11",
+      "category": "その他",
+      "summary": "医療系システムの調達・開発業務に関する落札結果の公示です。行政調達の結果報告であり福祉事業に関係しません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "行政機関のシステム調達結果の公示であり、福祉事業運営に関係がないため。"
+    },
+    {
+      "hash": "b47f24ed0735c6a9",
+      "source": "厚生労働省",
+      "title": "採用情報（任期付職員（医師共用試験専門官又は主査）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ishikyouyoushikensenmonkan.html",
+      "date": "2026-12-11",
+      "category": "採用情報",
+      "summary": "厚生労働省の任期付職員（医師共用試験専門官等）の採用募集情報です。一般の事業所運営には影響しません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "官公庁の採用情報であり、福祉事業の実務に関係がないため。"
+    },
+    {
+      "hash": "88ff2bbcbf4d9f0b",
+      "source": "厚生労働省",
+      "title": "採用情報（任期付職員（医事課長補佐又は主査）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ijikachohosa.html",
+      "date": "2026-12-11",
+      "category": "採用情報",
+      "summary": "厚生労働省の任期付職員（医事課長補佐等）の採用募集案内です。事業所の運営実務には影響ありません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "官公庁の採用情報であり、福祉事業の実務に関係がないため。"
+    },
+    {
+      "hash": "df2944418e8523c7",
+      "source": "厚生労働省",
+      "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77876.html",
+      "date": "2026-12-11",
+      "category": "審議会等",
+      "summary": "医療機関や薬局における電子処方箋の普及・運用に関するワーキンググループの開催案内です。薬事主体の議論となります。",
+      "importance": "低",
+      "fields": [],
+      "reason": "医療・薬事に関する審議会であり、福祉事業運営への直接的な影響が薄いため。"
+    },
+    {
+      "hash": "ad067dbea3a59610",
+      "source": "厚生労働省",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77883.html",
+      "date": "2026-12-10",
+      "category": "報道発表",
+      "summary": "厚生労働大臣による閣議後記者会見の実施予定の案内です。実務上の直接の影響はありません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "大臣の定期記者会見の開催情報であり、実務上の影響が薄いため。"
+    },
+    {
+      "hash": "e4487fee6ea7d7d4",
+      "source": "厚生労働省",
+      "title": "第82回ハンセン病元患者家族補償金認定審査会",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77997.html",
+      "date": "2026-12-10",
+      "category": "審議会等",
+      "summary": "ハンセン病元患者家族に対する補償金支給の認定審査会の開催情報です。特定の補償事業に関する審議です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "特定給付の認定審査会であり、福祉事業の運営に直接関係しないため。"
+    },
+    {
+      "hash": "4ce0ba67627a515d",
+      "source": "WAM NET",
+      "title": "第73回 障害福祉報酬改定検討チーム（令和8年12月14日開催予定）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23156&ct=070010040&from=rss",
+      "date": "2026-12-11",
+      "category": "行政資料",
+      "summary": "障害福祉サービス等の報酬改定に向けた検討チームの会議案内です。加算要件や指定基準の変更方針が議論されるため重要です。",
+      "importance": "高",
+      "fields": [
+        "障害"
+      ],
+      "reason": "障害福祉サービスの報酬改定に関する検討会であり、事業者の収益や運営体制に直結するため。",
+      "action": "一般に、こうした通知では、報酬改定に向けた検討チームでの議論の内容を確認し、将来的な加算要件や指定基準の変更に備えて動向を注視することが必要になります。"
+    },
+    {
+      "hash": "7cafb721ebdfcf0c",
+      "source": "WAM NET",
+      "title": "第151回 厚生科学審議会 科学技術部会（令和8年12月17日開催予定）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23157&ct=070010030&from=rss",
+      "date": "2026-12-11",
+      "category": "行政資料",
+      "summary": "医療・健康分野の科学技術研究開発等に関する審議会の開催案内です。福祉事業実務との直接の関連はありません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "科学技術に関する審議会であり、福祉事業の実務に直接影響しないため。"
+    },
+    {
+      "hash": "33ecdc303396e143",
+      "source": "WAM NET",
+      "title": "第90回 障害者政策委員会（令和8年12月11日開催）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23155&ct=050020110&from=rss",
+      "date": "2026-11-11",
+      "category": "行政資料",
+      "summary": "障害者基本計画など国の障害者施策の進捗や方針を審議する委員会の開催情報です。中長期的な施策動向の把握に重要です。",
+      "importance": "中",
+      "fields": [
+        "障害"
+      ],
+      "reason": "障害者施策の基本方針を審議する委員会であり、今後の制度・施策の動向を把握しておくべき情報のため。"
+    },
+    {
+      "hash": "8d3b16955ed7034b",
+      "source": "福岡県（子ども・青少年）",
+      "title": "「福岡県いじめレスキューセンター」について",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/ijime-rescue-center1101.html",
+      "date": "2026年12月11日更新",
+      "category": "",
+      "summary": "自治体によるいじめ被害児童等への専門相談・支援組織に関する周知です。児童福祉施設や放課後デイ等での支援連携に活用できます。",
+      "importance": "中",
+      "fields": [
+        "児童"
+      ],
+      "reason": "いじめ相談・対応窓口の情報であり、児童支援における相談先の把握や情報提供に役立つため。"
+    },
+    {
+      "hash": "1c7a882e6fcf95b0",
+      "source": "福岡県（子ども・青少年）",
+      "title": "「こどもの居場所マップ」で身近な居場所を探してみませんか？",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/kodomonoibasyomap1.html",
+      "date": "2026年12月10日更新",
+      "category": "",
+      "summary": "地域の子ども食堂や居場所などを検索できるWebツールの広報案内です。住民・利用者向けの周知施策であり福祉事業者の運営実務への直接的な影響はありません。",
+      "importance": "低",
+      "fields": [
+        "児童"
+      ],
+      "reason": "一般住民向けの広報・案内であり、事業者の制度対応や運営実務への直接的な影響が薄いため。"
+    },
+    {
+      "hash": "4ffdcdd1f41755b9",
+      "source": "福岡県（介護・高齢者福祉）",
+      "title": "介護特定技能外国人マッチング支援事業受入れ施設見学会の開催について",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/kaigotokuteiginou-matching4.html",
+      "date": "2026年12月11日更新",
+      "category": "",
+      "summary": "介護分野における特定技能外国人の受け入れ実績がある施設の見学会開催に関する案内です。人材確保を検討する介護事業所向けの情報です。",
+      "importance": "低",
+      "fields": [
+        "高齢"
+      ],
+      "reason": "事業者向けの行事・イベント開催の案内であり、法令改正や申請手続き等の実務上の行動を義務付けるものではないため。"
+    }
+  ],
+  "press": [
+    {
+      "hash": "7a374bd26019f313",
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "title": "在宅介護の生産性向上委員会、義務化に3年間の経過措置 訪問・通所・居宅など 厚労省",
+      "url": "https://www.joint-kaigo.com/articles/51149/",
+      "date": "2026-12-11",
+      "category": "テクノロジ",
+      "fields": [
+        "高齢"
+      ]
+    },
+    {
+      "hash": "8c41dba32c64295b",
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "title": "介護サービスの運営基準、改正案が大筋了承 全事業所にカスハラ対策を義務化 在宅系では生産性向上委員会も",
+      "url": "https://www.joint-kaigo.com/articles/51142/",
+      "date": "2026-12-11",
+      "category": "介護保険",
+      "fields": [
+        "高齢"
+      ]
+    },
+    {
+      "hash": "e5dcab45bb4bd9fc",
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "title": "介護事故の防止措置、在宅サービスでも義務化 訪問、通所、居宅、認知症GHなどに指針・研修求める 厚労省方針",
+      "url": "https://www.joint-kaigo.com/articles/51133/",
+      "date": "2026-12-11",
+      "category": "福祉用具",
+      "fields": [
+        "高齢"
+      ]
+    }
+  ]
 }

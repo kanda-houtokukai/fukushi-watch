@@ -1,6 +1,278 @@
 {
-  "generatedAt": "2026-12-10T11:21:34.230Z",
-  "newItems": [],
-  "newPress": [],
+  "generatedAt": "2026-12-11T08:35:28.906Z",
+  "newItems": [
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "af646f52895a69b9",
+      "title": "中司大臣記者会見（令和8年12月11日）を掲載しました",
+      "url": "https://www.cfa.go.jp/speech/67ef0fa8",
+      "date": "2026-12-11",
+      "category": "会見"
+    },
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "d82c89c1c464c27a",
+      "title": "第4回こどもの貧困対策推進ワーキンググループの開催について",
+      "url": "https://www.cfa.go.jp/press/35808686-00e1-44fa-8596-f99c17981701",
+      "date": "2026-12-11",
+      "category": "報道発表"
+    },
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "cb38a5b98608af12",
+      "title": "第4回こどもの貧困対策推進ワーキンググループについて掲載しました",
+      "url": "https://www.cfa.go.jp/councils/shingikai/hinkon_hitorioya/8e2a291f",
+      "date": "2026-12-11",
+      "category": "会議等"
+    },
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "da1d657b97efb976",
+      "title": "「こども性暴力防止法」に関する弁護士への相談支援を開始します（民間の中小規模事業者向け）",
+      "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/lawyer",
+      "date": "2026-12-10",
+      "category": "政策"
+    },
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "14eb254471886738",
+      "title": "こども性暴力防止法に関する弁護士への相談支援を開始します",
+      "url": "https://www.cfa.go.jp/press/6e912785-b5e3-458f-b23f-80a7270d390a",
+      "date": "2026-12-10",
+      "category": "報道発表"
+    },
+    {
+      "source": "こども家庭庁",
+      "kind": "gov",
+      "hash": "a54c3426cdf02606",
+      "title": "第22回 人工妊娠中絶一時金認定審査部会の開催について掲載しました",
+      "url": "https://www.cfa.go.jp/press/6831997a-3623-4415-8f86-a300df17e336",
+      "date": "2026-12-10",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "7fd54773341775a1",
+      "title": "一人親方の特別加入団体の保険関係消滅について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77987.html",
+      "date": "2026-12-11",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "d49d2356db0dcedf",
+      "title": "第４８回がん検診のあり方に関する検討会（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77982.html",
+      "date": "2026-12-11",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "3a9ad01e3db3b345",
+      "title": "令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77424.html",
+      "date": "2026-12-11",
+      "category": "政策分野"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "85019be411d40b78",
+      "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77411.html",
+      "date": "2026-12-11",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "d44b0147ecf2decd",
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
+      "date": "2026-12-11",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "a0aec1942411d604",
+      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
+      "date": "2026-12-11",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "e59450cf7a2b46fc",
+      "title": "インフルエンザの発生状況を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
+      "date": "2026-12-11",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "ac929b6e928c031f",
+      "title": "政策と決算との対応について",
+      "url": "https://www.mhlw.go.jp/wp/yosan/other/r07/kessan.html",
+      "date": "2026-12-11",
+      "category": "政策分野"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "889f9d037e2f611a",
+      "title": "公募公示（タクシーの供給に関する請負契約）",
+      "url": "https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/e-oth-kikakukoubo/newpage_10550.html",
+      "date": "2026-12-11",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "ebdec968169f4315",
+      "title": "落札者等の公示（「医薬品安定供給・流通確認システムの機能追加に係る工程管理及び調達支援業務一式」他９件）",
+      "url": "https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/e-wto-rakusatu/newpage_10545.html",
+      "date": "2026-12-11",
+      "category": "その他"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "b47f24ed0735c6a9",
+      "title": "採用情報（任期付職員（医師共用試験専門官又は主査）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ishikyouyoushikensenmonkan.html",
+      "date": "2026-12-11",
+      "category": "採用情報"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "88ff2bbcbf4d9f0b",
+      "title": "採用情報（任期付職員（医事課長補佐又は主査）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ijikachohosa.html",
+      "date": "2026-12-11",
+      "category": "採用情報"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "df2944418e8523c7",
+      "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77876.html",
+      "date": "2026-12-11",
+      "category": "審議会等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "ad067dbea3a59610",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77883.html",
+      "date": "2026-12-10",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "e4487fee6ea7d7d4",
+      "title": "第82回ハンセン病元患者家族補償金認定審査会",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77997.html",
+      "date": "2026-12-10",
+      "category": "審議会等"
+    },
+    {
+      "source": "WAM NET",
+      "kind": "gov",
+      "hash": "4ce0ba67627a515d",
+      "title": "第73回 障害福祉報酬改定検討チーム（令和8年12月14日開催予定）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23156&ct=070010040&from=rss",
+      "date": "2026-12-11",
+      "category": "行政資料"
+    },
+    {
+      "source": "WAM NET",
+      "kind": "gov",
+      "hash": "7cafb721ebdfcf0c",
+      "title": "第151回 厚生科学審議会 科学技術部会（令和8年12月17日開催予定）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23157&ct=070010030&from=rss",
+      "date": "2026-12-11",
+      "category": "行政資料"
+    },
+    {
+      "source": "WAM NET",
+      "kind": "gov",
+      "hash": "33ecdc303396e143",
+      "title": "第90回 障害者政策委員会（令和8年12月11日開催）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23155&ct=050020110&from=rss",
+      "date": "2026-11-11",
+      "category": "行政資料"
+    },
+    {
+      "source": "福岡県（子ども・青少年）",
+      "kind": "gov",
+      "hash": "8d3b16955ed7034b",
+      "title": "「福岡県いじめレスキューセンター」について",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/ijime-rescue-center1101.html",
+      "date": "2026年12月11日更新",
+      "category": ""
+    },
+    {
+      "source": "福岡県（子ども・青少年）",
+      "kind": "gov",
+      "hash": "1c7a882e6fcf95b0",
+      "title": "「こどもの居場所マップ」で身近な居場所を探してみませんか？",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/kodomonoibasyomap1.html",
+      "date": "2026年12月10日更新",
+      "category": ""
+    },
+    {
+      "source": "福岡県（介護・高齢者福祉）",
+      "kind": "gov",
+      "hash": "4ffdcdd1f41755b9",
+      "title": "介護特定技能外国人マッチング支援事業受入れ施設見学会の開催について",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/kaigotokuteiginou-matching4.html",
+      "date": "2026年12月11日更新",
+      "category": ""
+    }
+  ],
+  "newPress": [
+    {
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "hash": "7a374bd26019f313",
+      "title": "在宅介護の生産性向上委員会、義務化に3年間の経過措置 訪問・通所・居宅など 厚労省",
+      "url": "https://www.joint-kaigo.com/articles/51149/",
+      "date": "2026-12-11",
+      "category": "テクノロジ"
+    },
+    {
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "hash": "8c41dba32c64295b",
+      "title": "介護サービスの運営基準、改正案が大筋了承 全事業所にカスハラ対策を義務化 在宅系では生産性向上委員会も",
+      "url": "https://www.joint-kaigo.com/articles/51142/",
+      "date": "2026-12-11",
+      "category": "介護保険"
+    },
+    {
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "hash": "e5dcab45bb4bd9fc",
+      "title": "介護事故の防止措置、在宅サービスでも義務化 訪問、通所、居宅、認知症GHなどに指針・研修求める 厚労省方針",
+      "url": "https://www.joint-kaigo.com/articles/51133/",
+      "date": "2026-12-11",
+      "category": "福祉用具"
+    }
+  ],
   "crawlErrors": []
 }

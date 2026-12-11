@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T07:06:23.879Z",
+ "updatedAt": "2026-12-11T08:44:46.146Z",
  "items": [
   {
    "hash": "86d7735043e6b458",
@@ -20,23 +20,6 @@
    ],
    "kind": "テーマ別",
    "expireOn": "2027-02-13"
-  },
-  {
-   "hash": "cdaea3ed610fcb2d",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "広報力強化研修",
-   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/11/開催要綱.pdf",
-   "deadline": "2026-12-10",
-   "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 12月10日",
-   "openFrom": "2026-11-04",
-   "fields": [
-    "共通"
-   ],
-   "kind": "テーマ別",
-   "expireOn": "2027-03-10"
   },
   {
    "hash": "424f7eb0b2e22164",
@@ -979,5 +962,5 @@
    "kind": "テーマ別"
   }
  ],
- "lastFetchDate": "2026-12-10"
+ "lastFetchDate": "2026-12-11"
 }
