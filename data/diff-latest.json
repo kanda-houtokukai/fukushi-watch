@@ -1,6 +1,53 @@
 {
-  "generatedAt": "2026-12-11T12:08:20.296Z",
-  "newItems": [],
-  "newPress": [],
+  "generatedAt": "2026-12-12T08:51:32.547Z",
+  "newItems": [
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "7dc7f00ed93b8fa4",
+      "title": "日本からCEPI（セピ）に対する新たな拠出について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78018.html",
+      "date": "2026-12-12",
+      "category": "報道発表"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "1b57b05e38fb1cc9",
+      "title": "令和８年１２月１１日付大臣会見概要",
+      "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01003.html",
+      "date": "2026-12-11",
+      "category": "大臣会見等"
+    },
+    {
+      "source": "厚生労働省",
+      "kind": "gov",
+      "hash": "522eb7adec97cf79",
+      "title": "第34回キャリアコンサルタント登録制度等に関する検討会（会議資料）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78020.html",
+      "date": "2026-12-11",
+      "category": "審議会等"
+    },
+    {
+      "source": "福岡県（子ども・青少年）",
+      "kind": "gov",
+      "hash": "ca2979064a4ec591",
+      "title": "エイズ／ＨＩＶ対策の情報ページ",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/hiv-2025.html",
+      "date": "2026年12月12日更新",
+      "category": ""
+    }
+  ],
+  "newPress": [
+    {
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "hash": "7fa59fe72982fe51",
+      "title": "ケアマネの賃上げが焦点 処遇改善加算の上乗せ区分、予算編成過程で判断へ｜介護報酬改定",
+      "url": "https://www.joint-kaigo.com/articles/51153/",
+      "date": "2026-12-12",
+      "category": "政府与党"
+    }
+  ],
   "crawlErrors": []
 }

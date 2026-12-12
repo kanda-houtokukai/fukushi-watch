@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-11T12:08:20.361Z",
-  "model": null,
-  "items": [],
-  "press": []
+  "generatedAt": "2026-12-12T08:51:51.452Z",
+  "model": "gemini-3.6-flash",
+  "items": [
+    {
+      "hash": "7dc7f00ed93b8fa4",
+      "source": "厚生労働省",
+      "title": "日本からCEPI（セピ）に対する新たな拠出について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78018.html",
+      "date": "2026-12-12",
+      "category": "報道発表",
+      "summary": "国際的な感染症対策機関（CEPI）への日本政府の拠点・資金拠出に関する報道発表であり、国内の福祉事業運営に直接の関係はありません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "福祉事業の運営に関係のない国際協力および感染症分野の行政情報であるため。"
+    },
+    {
+      "hash": "1b57b05e38fb1cc9",
+      "source": "厚生労働省",
+      "title": "令和８年１２月１１日付大臣会見概要",
+      "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01003.html",
+      "date": "2026-12-11",
+      "category": "大臣会見等",
+      "summary": "厚生労働大臣による定例記者会見の概要発言であり、福祉事業者の実務に直接影響を与える制度改正等の発表ではありません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "定例の大臣会見概要であり、福祉事業の実務や法改正等に直結する情報ではないため。"
+    },
+    {
+      "hash": "522eb7adec97cf79",
+      "source": "厚生労働省",
+      "title": "第34回キャリアコンサルタント登録制度等に関する検討会（会議資料）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78020.html",
+      "date": "2026-12-11",
+      "category": "審議会等",
+      "summary": "キャリアコンサルタント資格の登録制度等に関する検討会資料であり、一般労働政策に関するもので福祉事業運営には直接影響しません。",
+      "importance": "低",
+      "fields": [],
+      "reason": "福祉事業の直接的な運営に関係のない一般労働政策・国家資格制度の検討会であるため。"
+    },
+    {
+      "hash": "ca2979064a4ec591",
+      "source": "福岡県（子ども・青少年）",
+      "title": "エイズ／ＨＩＶ対策の情報ページ",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/hiv-2025.html",
+      "date": "2026年12月12日更新",
+      "category": "",
+      "summary": "エイズおよびHIVの予防啓発や対策に関する行政の情報ページであり、福祉施設等での感染症対策の知識や広報の参考となる情報です。",
+      "importance": "低",
+      "fields": [
+        "児童"
+      ],
+      "reason": "福祉現場に共通する感染症対策の情報提供であるが、事業者に新たな対応や義務が生じるものではないため。"
+    }
+  ],
+  "press": [
+    {
+      "hash": "7fa59fe72982fe51",
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "title": "ケアマネの賃上げが焦点 処遇改善加算の上乗せ区分、予算編成過程で判断へ｜介護報酬改定",
+      "url": "https://www.joint-kaigo.com/articles/51153/",
+      "date": "2026-12-12",
+      "category": "政府与党",
+      "fields": [
+        "高齢"
+      ]
+    }
+  ]
 }
