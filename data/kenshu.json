@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T08:54:46.148Z",
+ "updatedAt": "2026-12-13T06:59:52.570Z",
  "items": [
   {
    "hash": "86d7735043e6b458",
@@ -536,54 +536,6 @@
    "expireOn": "2027-07-01"
   },
   {
-   "hash": "fc5547c7036a980f",
-   "source": "福岡県介護福祉士会",
-   "sourceKind": "org",
-   "via": "fkaigo",
-   "title": "緊急・急変時対応研修~こんなときどうする?~",
-   "url": "https://www.f-kaigo.jp/training/detail_523.php",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "開催要綱PDFより 令和8年11月16日（締切後も受け付けることがあります）",
-   "heldDates": [
-    "2026-12-12"
-   ],
-   "expireOn": "2026-12-12",
-   "openFrom": null,
-   "fields": [
-    "高齢"
-   ],
-   "kind": "テーマ別",
-   "outline": [
-    {
-     "name": "日時",
-     "value": "令和８年１２月１２日（土）１４：００～１５：３０（受付１３：３０～）"
-    },
-    {
-     "name": "会場",
-     "value": "米の山病院多目的室（福岡県大牟田市歴木４－１０・２Ｆ）"
-    },
-    {
-     "name": "講師",
-     "value": "米の山病院救急委員会看護師"
-    },
-    {
-     "name": "参加費",
-     "value": "会員、賛助会員、学生…無料非会員…２，０００円"
-    },
-    {
-     "name": "定員",
-     "value": "２０名"
-    },
-    {
-     "name": "ポイント",
-     "value": "１.５ポイント"
-    }
-   ],
-   "outlineUrl": "https://www.f-kaigo.jp/upimg/d6aebcb6c25136.pdf",
-   "keepUntilHeld": true
-  },
-  {
    "hash": "6ebeb05fc3be6f41",
    "source": "福岡県介護福祉士会",
    "sourceKind": "org",
@@ -882,6 +834,54 @@
    "expireOn": "2027-03-31"
   },
   {
+   "hash": "d008006442f05baf",
+   "source": "福岡県介護福祉士会",
+   "sourceKind": "org",
+   "via": "fkaigo",
+   "title": "疾患・障害等のある人への生活支援・連携III(認定介護福祉士養成研修)",
+   "url": "https://www.f-kaigo.jp/training/detail_524.php",
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineRaw": "締切の記載なし",
+   "heldDates": [
+    "2027-02-20",
+    "2027-02-27"
+   ],
+   "expireOn": "2027-02-27",
+   "openFrom": null,
+   "fields": [
+    "障害"
+   ],
+   "kind": "資格要件",
+   "outline": [
+    {
+     "name": "日時",
+     "value": "令和９年 2 月 20 日（土）\n○疾患・障害等のある人へのⅠ類を修了しているこ\n9：30～17：00（予定）\n生活支援・連携Ⅲともしくは申込み時点\n令和 9 年２月 27 日（土）\n上野幸子氏で修了予定であること\n9：30～16：40（予定）"
+    },
+    {
+     "name": "会場",
+     "value": "リファレンスはかた近代ビル 104 研修室（福岡市博多区博多駅東 1-1-33）"
+    },
+    {
+     "name": "講師",
+     "value": "記載なし"
+    },
+    {
+     "name": "参加費",
+     "value": "会員14,000 円非会員28,000 円"
+    },
+    {
+     "name": "定員",
+     "value": "25 名"
+    },
+    {
+     "name": "ポイント",
+     "value": "記載なし"
+    }
+   ],
+   "outlineUrl": "https://www.f-kaigo.jp/upimg/y6b1e05ba7fcc3.pdf"
+  },
+  {
    "hash": "55c4d22a96cb92c9",
    "source": "福岡県介護支援専門員協会 トップ",
    "sourceKind": "org",
@@ -962,5 +962,5 @@
    "kind": "テーマ別"
   }
  ],
- "lastFetchDate": "2026-12-12"
+ "lastFetchDate": "2026-12-13"
 }

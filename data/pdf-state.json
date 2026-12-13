@@ -1333,8 +1333,8 @@
   "resultsVersion": 6
  },
  "_aiBudget": {
-  "date": "2026-12-12",
-  "calls": 0
+  "date": "2026-12-13",
+  "calls": 2
  },
  "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2025/06/e9884305e5ec37f96e4c3bf628e95c9b-2.pdf": {
   "etag": null,
@@ -1867,6 +1867,45 @@
      {
       "name": "ポイント",
       "value": "１.５ポイント"
+     }
+    ]
+   }
+  },
+  "resultsVersion": 6
+ },
+ "https://www.f-kaigo.jp/upimg/y6b1e05ba7fcc3.pdf": {
+  "etag": "\"7f8ab-6627adae95b95\"",
+  "lastModified": "Sun, 13 Dec 2026 02:40:58 GMT",
+  "contentLength": "522411",
+  "size": 522411,
+  "seenAt": "2026-12-13",
+  "results": {
+   "d008006442f05baf": {
+    "deadline": null,
+    "outline": [
+     {
+      "name": "日時",
+      "value": "令和９年 2 月 20 日（土）\n○疾患・障害等のある人へのⅠ類を修了しているこ\n9：30～17：00（予定）\n生活支援・連携Ⅲともしくは申込み時点\n令和 9 年２月 27 日（土）\n上野幸子氏で修了予定であること\n9：30～16：40（予定）"
+     },
+     {
+      "name": "会場",
+      "value": "リファレンスはかた近代ビル 104 研修室（福岡市博多区博多駅東 1-1-33）"
+     },
+     {
+      "name": "講師",
+      "value": null
+     },
+     {
+      "name": "参加費",
+      "value": "会員14,000 円非会員28,000 円"
+     },
+     {
+      "name": "定員",
+      "value": "25 名"
+     },
+     {
+      "name": "ポイント",
+      "value": null
      }
     ]
    }
