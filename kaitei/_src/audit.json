@@ -453,7 +453,7 @@
    "result": "fixed"
   },
   "論点:shisetsu-nyusho-01": {
-   "checked": "2026-11-10",
+   "checked": "2026-12-14",
    "result": "ok"
   },
   "論点:shisetsu-nyusho-02": {
@@ -502,16 +502,18 @@
    "result": "ok"
   },
   "論点:shogaiji-nyusho-04": {
-   "checked": "2026-11-10",
-   "result": "ok"
+   "checked": "2026-12-14",
+   "note": "12/14 照合で第65回の資料に合わせて書き換え（検討の方向性を「検討する」の書き方に）",
+   "result": "fixed"
   },
   "論点:shogaiji-nyusho-05": {
-   "checked": "2026-11-10",
+   "checked": "2026-12-14",
    "result": "ok"
   },
   "論点:shogaiji-nyusho-06": {
-   "checked": "2026-11-10",
-   "result": "ok"
+   "checked": "2026-12-14",
+   "note": "12/14 照合で第65回の資料に合わせて書き換え（検討の方向性を「検討する」の書き方に）",
+   "result": "fixed"
   },
   "論点:shogaiji-shokuji": {
    "checked": "2026-11-27",
