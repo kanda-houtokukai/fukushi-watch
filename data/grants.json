@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T06:56:42.329Z",
+ "updatedAt": "2026-12-14T07:12:43.186Z",
  "items": [
   {
    "hash": "c5fc8fcba8d83411",
@@ -182,31 +182,6 @@
     }
    ],
    "conditionsUrl": "https://www.shakyo.or.jp/guide/sponsor/p/261020susaki.html"
-  },
-  {
-   "hash": "17cdf306c3584883",
-   "source": "助成財団センター 助成金募集ニュース",
-   "sourceKind": "org",
-   "funder": "",
-   "title": "棚田の守り人応援基金～美しい棚田を、未来へつなぐために～",
-   "url": "https://www.jfc.or.jp/news_subsidy/%e6%a3%9a%e7%94%b0%e3%81%ae%e5%ae%88%e3%82%8a%e4%ba%ba%e5%bf%9c%e6%8f%b4%e5%9f%ba%e9%87%91%ef%bd%9e%e7%be%8e%e3%81%97%e3%81%84%e6%a3%9a%e7%94%b0%e3%82%92%e3%80%81%e6%9c%aa%e6%9d%a5%e3%81%b8%e3%81%a4-2/",
-   "postedAt": "2026-11-17",
-   "deadline": "2027-01-06",
-   "deadlineType": "date",
-   "deadlineRaw": "2027/01/06 募集要項 https://www.public.or.jp/project/",
-   "openFrom": "2026-11-16",
-   "conditionsUrl": "https://www.public.or.jp/project/f0188）の「お問い合わせフォーム」をご利用ください。",
-   "summary": "棚田をフィールドとしたハード整備や担い手育成、地域振興などの取り組みを支援するため、団体を対象に助成を行います。",
-   "fields": [
-    "共通"
-   ],
-   "uses": [
-    "設備・改修",
-    "機器・用具",
-    "行事・啓発"
-   ],
-   "applicants": [],
-   "amount": "1団体あたり100万円/年を上限とする助成金"
   },
   {
    "hash": "e1c1c8eda19a2e41",
@@ -615,6 +590,72 @@
    "conditionsUrl": "https://www.akaihane.or.jp/subsidies/sub-corp-prog/51368/"
   },
   {
+   "hash": "9cc910131f87be76",
+   "source": "助成財団センター 助成金募集ニュース",
+   "sourceKind": "org",
+   "funder": "",
+   "title": "令和8年度「篠原欣子記念財団 こども食堂応援プログラム」",
+   "url": "https://www.jfc.or.jp/news_subsidy/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e3%80%8c%e7%af%a0%e5%8e%9f%e6%ac%a3%e5%ad%90%e8%a8%98%e5%bf%b5%e8%b2%a1%e5%9b%a3-%e3%81%93%e3%81%a9%e3%82%82%e9%a3%9f%e5%a0%82%e5%bf%9c%e6%8f%b4%e3%83%97%e3%83%ad/",
+   "postedAt": "2026-12-14",
+   "deadline": "2027-01-18",
+   "deadlineType": "date",
+   "deadlineRaw": "2027/01/18 募集要項 https://www.akaihane.or.jp/subsid",
+   "openFrom": "2026-12-10",
+   "conditionsUrl": "https://www.akaihane.or.jp/subsidies/sub-corp-prog/51368/",
+   "summary": "対象の道府県でこども食堂を運営する非営利団体を対象に、啓発活動やイベント開催、大型備品の導入など臨時的な取り組みを助成するもの。",
+   "fields": [
+    "児童"
+   ],
+   "uses": [
+    "機器・用具",
+    "行事・啓発"
+   ],
+   "applicants": [
+    "社会福祉法人",
+    "NPO・公益法人",
+    "任意団体"
+   ],
+   "amount": "500千円/1件 総額 10,370千円",
+   "conditions": [
+    {
+     "axis": "所在地",
+     "quote": "北海道・青森県・福島県・茨城県・栃木県・群馬県・埼玉県・石川県・岐阜県・静岡県・愛知県・滋賀県・京都府・大阪府・兵庫県・奈良県・徳島県・福岡県・宮崎県"
+    },
+    {
+     "axis": "設立・活動年数",
+     "quote": "団体としての活動実績が6カ月以上ある団体であること"
+    },
+    {
+     "axis": "主体の付帯条件",
+     "quote": "団体名義の振込口座を持っていること"
+    },
+    {
+     "axis": "主体の付帯条件",
+     "quote": "団体自らが独自の事務局を持っていること"
+    },
+    {
+     "axis": "主体の付帯条件",
+     "quote": "オンラインによる申請および助成決定後の連絡がメールのみで可能なこと"
+    },
+    {
+     "axis": "提出書類",
+     "quote": "A 団体の定款、会則、規約のいずれか(Word、Excel、PDF)"
+    },
+    {
+     "axis": "提出書類",
+     "quote": "B 団体の役員名簿(Word、Excel、PDF)"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "特定の宗教や政治思想を広めることを目的とする団体、反社会的勢力および反社会的勢力と密接な関わりがある団体でないこと"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "以下の道府県に所在する 、 こども食堂を運営する非営利団体"
+    }
+   ]
+  },
+  {
    "hash": "840d84b8213158ed",
    "source": "厚生労働省",
    "sourceKind": "",
@@ -941,5 +982,5 @@
    "conditionsUrl": "https://www.jra-umanushi-hukushi.or.jp/reiwa-8"
   }
  ],
- "lastFetchDate": "2026-12-13"
+ "lastFetchDate": "2026-12-14"
 }
