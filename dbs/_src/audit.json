@@ -69,6 +69,13 @@
    "note": "情報管理措置の章のリード。GL・Q&Aには同じ言い方がなく、義務事業者用準備ガイド（Ver.1.2）のチェック表にある",
    "quote": "□４情報管理措置 □①情報管理規程の作成、規程に沿った情報管理体制の整備 ・施行時点で実施済みでないこと自体が法違反にあたります。",
    "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/af228016/20261112_policies_child-safety_efforts_koseibouhou_112.pdf"
+  },
+  {
+   "date": "2026-12-15",
+   "match": "要点動画（約17分）",
+   "note": "義務事業者用準備ガイドの研修の表。Q&AとGLには動画の長さの記載なし",
+   "quote": "要点動画（約17分）　従事者が児童等と接する業務に従事するに当たり、理解しておくことが最低限必要とされる事項を網羅した研修",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/af228016/20261112_policies_child-safety_efforts_koseibouhou_112.pdf"
   }
  ],
  "units": {
@@ -106,7 +113,7 @@
    "result": "ok"
   },
   "Q&A:パートやスポットワーク（1日だけの勤務）の保育士も対象ですか？": {
-   "checked": "",
+   "checked": "2026-12-15",
    "result": "ok"
   },
   "Q&A:マイナンバーカードを持っていない職員はどうすればよいですか？": {
@@ -119,7 +126,7 @@
    "result": "ok"
   },
   "Q&A:事務職員は対象ですか？": {
-   "checked": "",
+   "checked": "2026-12-15",
    "result": "ok"
   },
   "Q&A:事業者は職員の戸籍を見ることになりますか？": {
@@ -181,7 +188,7 @@
    "result": "ok"
   },
   "Q&A:嘱託医は？": {
-   "checked": "",
+   "checked": "2026-12-15",
    "result": "ok"
   },
   "Q&A:国からのテストメールが届いていません。": {
@@ -296,7 +303,7 @@
    "result": "ok"
   },
   "Q&A:給食委託の調理員は？": {
-   "checked": "",
+   "checked": "2026-12-15",
    "result": "ok"
   },
   "Q&A:職員1人で複数のこどもを見ている場合は「一対一」ではないので対象外ですか？": {
