@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T07:14:19.940Z",
+ "updatedAt": "2026-12-15T13:44:59.321Z",
  "items": [
   {
    "hash": "86d7735043e6b458",
@@ -20,23 +20,6 @@
    ],
    "kind": "テーマ別",
    "expireOn": "2027-02-13"
-  },
-  {
-   "hash": "424f7eb0b2e22164",
-   "source": "全国社会福祉協議会",
-   "sourceKind": "",
-   "via": "goryu",
-   "title": "社会福祉振興・試験センター「オンデマンド研修」（障害者支援）",
-   "url": "https://www.shakyo.or.jp/news/sssc/index.html",
-   "deadline": "2026-12-14",
-   "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 障害者支援オンデマンド研修 申込期限 2026-12-14",
-   "openFrom": null,
-   "fields": [
-    "障害"
-   ],
-   "kind": "テーマ別",
-   "expireOn": "2027-03-14"
   },
   {
    "hash": "d34e28d4ca015889",
@@ -147,6 +130,23 @@
    "heldDates": [
     "2027-02-02"
    ]
+  },
+  {
+   "hash": "2aadb3a48f240799",
+   "source": "福岡県（障がい福祉）",
+   "sourceKind": "",
+   "via": "goryu",
+   "title": "令和８年度精神障がい者支援の障がい特性と支援技法を学ぶ研修の開催について",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/seishinsyogaikensyu.html",
+   "deadline": "2027-01-08",
+   "deadlineType": "date",
+   "deadlineRaw": "一覧の申込終了日より 申込期限 2027-01-08",
+   "openFrom": null,
+   "fields": [
+    "障害"
+   ],
+   "kind": "テーマ別",
+   "expireOn": "2027-04-08"
   },
   {
    "hash": "4963d985ec807097",
@@ -356,6 +356,23 @@
    ],
    "outlineUrl": "https://www.f-kaigo.jp/upimg/m6ae41ffeb93d2.pdf",
    "keepUntilHeld": true
+  },
+  {
+   "hash": "2d8323ae8b79ec16",
+   "source": "福岡県（障がい福祉）",
+   "sourceKind": "",
+   "via": "goryu",
+   "title": "【令和８年度】 相談支援従事者研修／サービス管理責任者・児童発達支援管理責任者研修の開催について",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/soudansabijikankensyu.html",
+   "deadline": "2027-02-07",
+   "deadlineType": "date",
+   "deadlineRaw": "一覧の申込終了日より サービス管理責任者・児童発達支援管理責任 2027-02-07",
+   "openFrom": null,
+   "fields": [
+    "児童"
+   ],
+   "kind": "資格要件",
+   "expireOn": "2027-05-07"
   },
   {
    "hash": "5ea4d1e878896605",
@@ -962,5 +979,5 @@
    "kind": "テーマ別"
   }
  ],
- "lastFetchDate": "2026-12-14"
+ "lastFetchDate": "2026-12-15"
 }
