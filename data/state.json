@@ -1,7 +1,7 @@
 {
   "sources": {
     "こども家庭庁": {
-      "lastCrawled": "2026-12-15T13:22:08.564Z",
+      "lastCrawled": "2026-12-15T16:52:46.786Z",
       "items": [
         {
           "hash": "7b47a3c5f8d96016",
@@ -2106,7 +2106,7 @@
       ]
     },
     "厚生労働省": {
-      "lastCrawled": "2026-12-15T13:22:09.844Z",
+      "lastCrawled": "2026-12-15T16:52:47.887Z",
       "items": [
         {
           "hash": "3f8e996183682848",
@@ -6199,7 +6199,7 @@
       ]
     },
     "WAM NET": {
-      "lastCrawled": "2026-12-15T13:22:10.868Z",
+      "lastCrawled": "2026-12-15T16:52:49.061Z",
       "items": [
         {
           "hash": "1e70faa1ef5dda2e",
@@ -8304,7 +8304,7 @@
       ]
     },
     "福岡県（障がい福祉）": {
-      "lastCrawled": "2026-12-15T13:22:11.451Z",
+      "lastCrawled": "2026-12-15T16:52:50.660Z",
       "items": [
         {
           "hash": "8d6641f834df1c0c",
@@ -8785,7 +8785,7 @@
       ]
     },
     "福岡県（子ども・青少年）": {
-      "lastCrawled": "2026-12-15T13:22:11.794Z",
+      "lastCrawled": "2026-12-15T16:52:51.062Z",
       "items": [
         {
           "hash": "ca2979064a4ec591",
@@ -8823,10 +8823,10 @@
           "category": ""
         },
         {
-          "hash": "60a4860d32f4bcbb",
+          "hash": "d4fa0b16e988673b",
           "title": "物価高対応福岡県子育て応援金を支給します！",
           "url": "https://www.pref.fukuoka.lg.jp/contents/fukuoka-kosodate-ouenkin.html",
-          "date": "2026年11月13日更新",
+          "date": "2026年12月16日更新",
           "category": ""
         },
         {
@@ -9065,6 +9065,13 @@
           "title": "こどもの居場所づくりをサポートします！",
           "url": "https://www.pref.fukuoka.lg.jp/contents/kodomonoibasyosuishin.html",
           "date": "2025年12月1日更新",
+          "category": ""
+        },
+        {
+          "hash": "60a4860d32f4bcbb",
+          "title": "物価高対応福岡県子育て応援金を支給します！",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/fukuoka-kosodate-ouenkin.html",
+          "date": "2026年11月13日更新",
           "category": ""
         },
         {
@@ -9761,7 +9768,7 @@
       ]
     },
     "介護ニュースJoint": {
-      "lastCrawled": "2026-12-15T13:22:12.888Z",
+      "lastCrawled": "2026-12-15T16:52:52.494Z",
       "items": [
         {
           "hash": "d4bcde87e5543bd2",
@@ -11628,7 +11635,7 @@
       ]
     },
     "福岡県（介護・高齢者福祉）": {
-      "lastCrawled": "2026-12-15T13:22:11.979Z",
+      "lastCrawled": "2026-12-15T16:52:51.403Z",
       "items": [
         {
           "hash": "28f2630355649966",
@@ -12529,7 +12536,7 @@
       ]
     },
     "全国社会福祉協議会": {
-      "lastCrawled": "2026-12-15T13:22:13.548Z",
+      "lastCrawled": "2026-12-15T16:52:54.003Z",
       "items": [
         {
           "hash": "5fb38a470abf80b9",
@@ -13144,7 +13151,7 @@
     }
   },
   "preferredModel": "gemini-3.6-flash",
-  "lastSentDate": "2026-12-15",
-  "lastRunAt": "2026-12-15T13:23:05.380Z",
-  "lastCrawlDate": "2026-12-15"
+  "lastSentDate": "2026-12-16",
+  "lastRunAt": "2026-12-15T16:53:51.984Z",
+  "lastCrawlDate": "2026-12-16"
 }

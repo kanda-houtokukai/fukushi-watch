@@ -1,107 +1,6 @@
 {
- "updatedAt": "2026-12-15T13:43:24.511Z",
+ "updatedAt": "2026-12-15T16:58:36.797Z",
  "items": [
-  {
-   "hash": "c5fc8fcba8d83411",
-   "source": "助成財団センター 助成金募集ニュース",
-   "sourceKind": "org",
-   "funder": "",
-   "title": "2026年度 社会的養護施設等進学支度金助成",
-   "url": "https://www.jfc.or.jp/news_subsidy/2026%e5%b9%b4%e5%ba%a6%e3%80%80%e7%a4%be%e4%bc%9a%e7%9a%84%e9%a4%8a%e8%ad%b7%e6%96%bd%e8%a8%ad%e7%ad%89%e9%80%b2%e5%ad%a6%e6%94%af%e5%ba%a6%e9%87%91%e5%8a%a9%e6%88%90/",
-   "postedAt": "2026-11-25",
-   "deadline": "2026-12-15",
-   "deadlineType": "date",
-   "deadlineRaw": "2026/12/15 募集要項 https://ysmf.or.jp/program/requir",
-   "openFrom": "2026-11-10",
-   "conditionsUrl": "https://ysmf.or.jp/program/requirements/social_welfare_2026-3/",
-   "summary": "社会的養護施設等に在籍し、大学・短大・専門学校へ進学する生徒の新たな門出を応援するため、施設単位で進学支度金を給付します。",
-   "fields": [
-    "児童"
-   ],
-   "uses": [
-    "事業・活動"
-   ],
-   "applicants": [
-    "社会福祉法人",
-    "NPO・公益法人"
-   ],
-   "amount": "1名につき100,000円/1施設の上限400,000円",
-   "conditions": [
-    {
-     "axis": "事業の実施地",
-     "quote": "日本全国(進学先も日本国内に限る)"
-    },
-    {
-     "axis": "主体の付帯条件",
-     "quote": "助成業務システム「Graain(グラーイン)」よりお手続きください。"
-    }
-   ]
-  },
-  {
-   "hash": "7bace69fe009a891",
-   "source": "全社協 福祉の助成情報",
-   "sourceKind": "org",
-   "funder": "",
-   "title": "日本社会福祉弘済会 2027年度「社会福祉助成事業」",
-   "url": "https://www.shakyo.or.jp/guide/sponsor/p/261008nisshasai.html",
-   "postedAt": "2026-10-08",
-   "deadline": "2026-12-15",
-   "deadlineType": "date",
-   "deadlineRaw": "2026年12月15日",
-   "summary": "社会福祉事業等を行う非営利団体を対象に、福祉サービスの支援業務向上を目指す研修事業や先駆的な調査研究事業を支援する助成です。",
-   "fields": [
-    "共通"
-   ],
-   "uses": [
-    "人材・研修",
-    "研究・調査"
-   ],
-   "applicants": [
-    "社会福祉法人",
-    "任意団体"
-   ],
-   "amount": "1件(団体)50万円上限(助成対象経費合計の80%以内)",
-   "conditions": [
-    {
-     "axis": "補助率・自己負担",
-     "quote": "助成対象経費合計の80%以内"
-    },
-    {
-     "axis": "主体の付帯条件",
-     "quote": "申請方法は、電子メールでの手続きによります。"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "社会福祉事業や福祉施設の運営、福祉活動などを目的とする非営利団体(社会福祉法人、任意団体、ボランティアサークルなど)"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "1団体につき1事業"
-    }
-   ],
-   "conditionsUrl": "https://www.shakyo.or.jp/guide/sponsor/p/261008nisshasai.html"
-  },
-  {
-   "hash": "a0df708d04f64ef9",
-   "source": "全国社会福祉協議会",
-   "sourceKind": "",
-   "funder": "全国社会福祉協議会",
-   "title": "日本社会福祉弘済会「社会福祉助成事業」",
-   "url": "https://www.shakyo.or.jp/guide/sponsor/p/261008nisshasai.html",
-   "postedAt": "2026-10-09",
-   "deadline": "2026-12-15",
-   "deadlineType": "date",
-   "deadlineRaw": "申請期限 2026-12-15",
-   "fields": [
-    "共通"
-   ],
-   "summary": "",
-   "uses": [],
-   "applicants": [],
-   "amount": "",
-   "conditions": [],
-   "via": "goryu"
-  },
   {
    "hash": "2dbffd2b88875550",
    "source": "福岡県（子ども・青少年）",
@@ -850,6 +749,84 @@
    ]
   },
   {
+   "hash": "75aa2daf34821268",
+   "source": "助成財団センター 助成金募集ニュース",
+   "sourceKind": "org",
+   "funder": "",
+   "title": "第65回(2027年度)学術研究奨励金 ≪個人研究奨励金≫（研究助成）",
+   "url": "https://www.jfc.or.jp/news_subsidy/%e7%ac%ac65%e5%9b%9e2027%e5%b9%b4%e5%ba%a6%e5%ad%a6%e8%a1%93%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e3%80%80%e2%89%aa%e5%80%8b%e4%ba%ba%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e2%89%ab/",
+   "postedAt": "2026-12-03",
+   "deadline": "2027-02-28",
+   "deadlineType": "date",
+   "deadlineRaw": "2027/02/28 1件当たりの助成金額:自然科学150万円以下、人文科学100万円以下 募集要",
+   "openFrom": "2027-01-08",
+   "summary": "食の科学やアジアに関する人文社会科学分野の優れた個人研究を支援する助成。",
+   "fields": [
+    "共通"
+   ],
+   "uses": [
+    "研究・調査"
+   ],
+   "applicants": [],
+   "amount": "自然科学150万円以下、人文科学100万円以下",
+   "conditions": [
+    {
+     "axis": "主体の付帯条件",
+     "quote": "財団ホームページの「研究助成申請システム」から応募してください。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "自然科学部門は食の科学に関する学術研究、人文科学部門はアジアに関する人文社会科学諸分野における学術研究を対象とする。"
+    }
+   ],
+   "conditionsUrl": "https://www.jfc.or.jp/news_subsidy/%e7%ac%ac65%e5%9b%9e2027%e5%b9%b4%e5%ba%a6%e5%ad%a6%e8%a1%93%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e3%80%80%e2%89%aa%e5%80%8b%e4%ba%ba%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e2%89%ab/"
+  },
+  {
+   "hash": "0b9e9b2a7f94fe94",
+   "source": "助成財団センター 助成金募集ニュース",
+   "sourceKind": "org",
+   "funder": "",
+   "title": "2027年度学術活動支援",
+   "url": "https://www.jfc.or.jp/news_subsidy/2027%e5%b9%b4%e5%ba%a6%e5%ad%a6%e8%a1%93%e6%b4%bb%e5%8b%95%e6%94%af%e6%8f%b4/",
+   "postedAt": "2026-12-07",
+   "deadline": "2027-03-31",
+   "deadlineType": "date",
+   "deadlineRaw": "2027/03/31 募集要項 https://www.mishima-kaiun.or.jp/s",
+   "openFrom": "2027-02-01",
+   "conditionsUrl": "https://www.mishima-kaiun.or.jp/support/",
+   "summary": "大学や研究機関等が主催する、食やアジアに関する国際的な学術活動（セミナー・シンポジウム等）を支援する助成。",
+   "fields": [
+    "共通"
+   ],
+   "uses": [
+    "行事・啓発"
+   ],
+   "applicants": [],
+   "amount": "1件50万円上限",
+   "conditions": [
+    {
+     "axis": "事業の実施地",
+     "quote": "国内で開催される海外からの参加者を含む国際的な上記学術活動でクローズドな活動でなく外部/新たな参加者を認めるもの。"
+    },
+    {
+     "axis": "主体の付帯条件",
+     "quote": "学術活動の責任者又は主催者"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "■自然科学部門 「食の科学」に関する学術活動:食品素材、製造・加工・調理、 発酵・微生物利用、栄養・嗜好・生理機能、食の安全、疾病予防などに係る研究の学術活動"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "■人文科学部門 アジアに関する人文社会科学諸分野の学術活動"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "なお、学術集会のうち定例的な年会や季会、および大きな大会の一部として開催される分科会や地方支部の学術集会は原則として対象外とします。"
+    }
+   ]
+  },
+  {
    "hash": "dafef6d1e8b46d9f",
    "source": "福岡県共同募金会",
    "sourceKind": "org",
@@ -980,7 +957,40 @@
     }
    ],
    "conditionsUrl": "https://www.jra-umanushi-hukushi.or.jp/reiwa-8"
+  },
+  {
+   "hash": "ba3ad99635bd8810",
+   "source": "助成財団センター 助成金募集ニュース",
+   "sourceKind": "org",
+   "funder": "",
+   "title": "第65回(2027年度)学術研究奨励金 ≪共同研究奨励金≫（研究助成）",
+   "url": "https://www.jfc.or.jp/news_subsidy/%e7%ac%ac65%e5%9b%9e2027%e5%b9%b4%e5%ba%a6%e5%ad%a6%e8%a1%93%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e3%80%80%e2%89%aa%e5%85%b1%e5%90%8c%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e2%89%ab/",
+   "postedAt": "2026-12-03",
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineRaw": "500万円、自然・人文両部門計17件(8500万円)程度",
+   "openFrom": "2027-01-08",
+   "summary": "食の科学やアジアに関する人文社会科学分野の優れた共同研究を支援する助成。",
+   "fields": [
+    "共通"
+   ],
+   "uses": [
+    "研究・調査"
+   ],
+   "applicants": [],
+   "amount": "1件200〜500万円",
+   "conditions": [
+    {
+     "axis": "主体の付帯条件",
+     "quote": "財団ホームページの「研究助成申請システム」から応募してください。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "自然科学部門は食の科学に関する学術研究、人文科学部門はアジアに関する人文社会科学諸分野における学術研究を対象とする。"
+    }
+   ],
+   "conditionsUrl": "https://www.jfc.or.jp/news_subsidy/%e7%ac%ac65%e5%9b%9e2027%e5%b9%b4%e5%ba%a6%e5%ad%a6%e8%a1%93%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e3%80%80%e2%89%aa%e5%85%b1%e5%90%8c%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e2%89%ab/"
   }
  ],
- "lastFetchDate": "2026-12-15"
+ "lastFetchDate": "2026-12-16"
 }
