@@ -1,21 +1,6 @@
 {
-  "generatedAt": "2026-12-15T16:53:51.927Z",
-  "model": "gemini-3.6-flash",
-  "items": [
-    {
-      "hash": "d4fa0b16e988673b",
-      "source": "福岡県（子ども・青少年）",
-      "title": "物価高対応福岡県子育て応援金を支給します！",
-      "url": "https://www.pref.fukuoka.lg.jp/contents/fukuoka-kosodate-ouenkin.html",
-      "date": "2026年12月16日更新",
-      "category": "",
-      "summary": "物価高騰の影響を受ける子育て世帯を対象とした福岡県の支援金支給に関するお知らせ。保育・児童福祉事業者にとっても利用保護者への周知や相談対応の参考となる。",
-      "importance": "中",
-      "fields": [
-        "児童"
-      ],
-      "reason": "事業者自身の申請手続き等ではないが、子育て世帯向け支援施策として把握や保護者への案内が推奨されるため。"
-    }
-  ],
+  "generatedAt": "2026-12-16T08:05:59.578Z",
+  "model": null,
+  "items": [],
   "press": []
 }
