@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:58:36.797Z",
+ "updatedAt": "2026-12-16T23:43:42.430Z",
  "items": [
   {
    "hash": "2dbffd2b88875550",
@@ -555,6 +555,61 @@
    ]
   },
   {
+   "hash": "27183826fcea0273",
+   "source": "中央共同募金会",
+   "sourceKind": "org",
+   "funder": "中央共同募金会",
+   "title": "赤い羽根福祉基金「盛和塾 リスタート(再就職)応援助成」2027年度の公募について～児童養護施設等を退所した方の再就職を応援します～",
+   "url": "https://www.akaihane.or.jp/subsidies/sub-corp-prog/51293/",
+   "postedAt": "2026-12-16",
+   "deadline": "2027-01-25",
+   "deadlineType": "date",
+   "deadlineRaw": "1/25締切",
+   "summary": "児童養護施設等を退所した方の再就職に向けて、金銭支援や伴走支援を行う事業を支援する助成。児童養護施設や自立援助ホーム等の指定施設・機関が応募できる。",
+   "fields": [
+    "児童"
+   ],
+   "uses": [
+    "事業・活動"
+   ],
+   "applicants": [
+    "社会福祉法人",
+    "NPO・公益法人"
+   ],
+   "amount": "施設・機関あたり助成上限額150万円",
+   "conditions": [
+    {
+     "axis": "主体の付帯条件",
+     "quote": "web応募フォーム「e応募」(以下、「e応募」という)からご応募ください。メールや郵送での応募は受け付けません。"
+    },
+    {
+     "axis": "主体の付帯条件",
+     "quote": "「e応募」による応募には、事前の団体登録が必要となります。"
+    },
+    {
+     "axis": "提出書類",
+     "quote": "A:団体としての規約・会則・定款のいずれか"
+    },
+    {
+     "axis": "提出書類",
+     "quote": "B:直近の役員名簿"
+    },
+    {
+     "axis": "提出書類",
+     "quote": "C:赤い羽根福祉基金「盛和塾リスタート(再就職)応援助成」2027年度 応募書1(Word)"
+    },
+    {
+     "axis": "提出書類",
+     "quote": "D:赤い羽根福祉基金「盛和塾リスタート(再就職)応援助成」2027年度 応募書2(Excel)"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "助成対象施設・機関 ●児童養護施設 ●児童自立生活援助事業所I型(自立援助ホーム) ●児童家庭支援センター ●フォスタリング機関 ●退所児童等支援事業所(※社会的養護自立支援拠点事業を受託していることを要件とします。)"
+    }
+   ],
+   "conditionsUrl": "https://www.akaihane.or.jp/subsidies/sub-corp-prog/51293/"
+  },
+  {
    "hash": "840d84b8213158ed",
    "source": "厚生労働省",
    "sourceKind": "",
@@ -637,6 +692,31 @@
    "amount": "",
    "conditions": [],
    "via": "goryu"
+  },
+  {
+   "hash": "456b094bc598f8a7",
+   "source": "中央競馬馬主社会福祉財団",
+   "sourceKind": "org",
+   "funder": "中央競馬馬主社会福祉財団",
+   "title": "令和９年度 国内研修事業の助成申請受付を開始しました",
+   "url": "https://www.jra-umanushi-hukushi.or.jp/kenshu/25721.html",
+   "postedAt": "2026-12-16",
+   "deadline": "2027-01-29",
+   "deadlineType": "date",
+   "deadlineRaw": "締切りは令和9年1月29日です",
+   "conditionsUrl": "https://www.jra-umanushi-hukushi.or.jp/kenshu-2/22th-jyosei-2-2-2-2",
+   "summary": "社会福祉施設の職員が専門知識や技術を習得するために実施する国内研修事業を支援する助成。民間社会福祉事業関係者が応募対象となる。",
+   "fields": [
+    "共通"
+   ],
+   "uses": [
+    "人材・研修"
+   ],
+   "applicants": [
+    "社会福祉法人"
+   ],
+   "amount": "900万円以内",
+   "conditions": []
   },
   {
    "hash": "246460a83186a01f",
@@ -918,47 +998,6 @@
    "conditionsUrl": "https://www.shakyo.or.jp/guide/sponsor/p/260908nissei.html"
   },
   {
-   "hash": "e3392e5ccf02e958",
-   "source": "中央競馬馬主社会福祉財団",
-   "sourceKind": "org",
-   "funder": "中央競馬馬主社会福祉財団",
-   "title": "令和８年度施設整備等助成事業の申請等について",
-   "url": "https://www.jra-umanushi-hukushi.or.jp/jyosei/25475.html",
-   "postedAt": "2026-01-27",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "",
-   "summary": "社会福祉施設等を運営する社会福祉法人やNPO法人等を対象に、福祉車両や備品の購入、施設の増改築・修繕工事等の費用を助成します。",
-   "fields": [
-    "共通"
-   ],
-   "uses": [
-    "設備・改修",
-    "機器・用具",
-    "車両"
-   ],
-   "applicants": [
-    "社会福祉法人",
-    "NPO・公益法人"
-   ],
-   "amount": "",
-   "conditions": [
-    {
-     "axis": "主体の付帯条件",
-     "quote": "この事業の助成金の申請は、各地の日本中央競馬会の競馬場にある馬主協会又は各都道府県共同募金会で受付けています"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "社会福祉法人、特定非営利活動(NPO)法人等が運営する社会福祉施設等"
-    },
-    {
-     "axis": "その他の対象限定",
-     "quote": "福祉車両、送迎用車両、特殊浴槽等備品の購入又は施設の設置、増改築及び各種修繕工事等で 、各種施設の運営に必要なものとなっています。"
-    }
-   ],
-   "conditionsUrl": "https://www.jra-umanushi-hukushi.or.jp/reiwa-8"
-  },
-  {
    "hash": "ba3ad99635bd8810",
    "source": "助成財団センター 助成金募集ニュース",
    "sourceKind": "org",
@@ -992,5 +1031,5 @@
    "conditionsUrl": "https://www.jfc.or.jp/news_subsidy/%e7%ac%ac65%e5%9b%9e2027%e5%b9%b4%e5%ba%a6%e5%ad%a6%e8%a1%93%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e3%80%80%e2%89%aa%e5%85%b1%e5%90%8c%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e2%89%ab/"
   }
  ],
- "lastFetchDate": "2026-12-16"
+ "lastFetchDate": "2026-12-17"
 }
