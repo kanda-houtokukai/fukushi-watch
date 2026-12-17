@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-17T06:53:00+09:00",
- "checkedPages": 19,
+ "checkedAt": "2026-12-18T06:53:00+09:00",
+ "checkedPages": 24,
  "checkNote": "こども家庭庁・福岡県・北九州市のページに、12月10日の公表より後の新しい発表はありませんでした。福岡市のこども性暴力防止法のページは取得できなかったため翌日に確認します。",
  "notices": [
   {
@@ -74,6 +74,15 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-18",
+   "src": "その他",
+   "title": "照合で代替運用と食い違った記述（Q&A「確認書を印刷して人事ファイルに綴じてよいですか？」）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/8b57df93/20261210_policies_child-safety_efforts_koseibouhou_system_07.pdf",
+   "impact": "todo",
+   "note": "「システムに印刷・出力の機能はなく、画面で閲覧するのが原則」は、12月10日の「施行ガイドラインの当面の適用について」で、閲覧方法（システム上の画面閲覧を原則とする記載）は代替運用中は適用しないとされています。紙の犯罪事実確認書の取扱いは「③ガイドライン本文」で示すとされており、その公表を待って書き換えが要ります。",
+   "where": "#qa"
+  },
   {
    "date": "2026-12-16",
    "src": "研修",
@@ -604,15 +613,6 @@
    "impact": "done",
    "note": "9月4日にVer.1.1、10月23日にVer.1.2",
    "where": "#checklist"
-  },
-  {
-   "date": "2026-07-08",
-   "src": "国",
-   "title": "施行時現職者の分散申請の方法を通知",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/e8991b29/20260708_policies_child-safety_efforts_koseibouhou_54.pdf",
-   "impact": "done",
-   "note": "2027年4月から27か月、都道府県ごとの対象月に申請",
-   "where": "#timing"
   }
  ],
  "eventsFocus": {
