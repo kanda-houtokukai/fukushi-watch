@@ -26,7 +26,7 @@
    "result": "ok"
   },
   "前提:base-daijin-sessho-r9-kento": {
-   "checked": "2026-11-16",
+   "checked": "2026-12-18",
    "result": "ok"
   },
   "前提:base-jido-jinzai-ikusei": {
@@ -46,7 +46,7 @@
    "result": "ok"
   },
   "前提:base-kaiteiritsu-r8": {
-   "checked": "2026-11-15",
+   "checked": "2026-12-18",
    "result": "ok"
   },
   "前提:base-keiei-jittai-chosa-komoku": {
@@ -150,11 +150,11 @@
    "result": "ok"
   },
   "前提:base-shogu-kaizen-kakuju": {
-   "checked": "2026-11-16",
+   "checked": "2026-12-18",
    "result": "ok"
   },
   "前提:base-shogu-kaizen-kasanritsu": {
-   "checked": "2026-11-16",
+   "checked": "2026-12-18",
    "result": "ok"
   },
   "前提:base-shogu-kaizen-r9-kadai": {
@@ -199,468 +199,553 @@
    "result": "fixed"
   },
   "論点:bukka-taiou": {
-   "checked": "2026-12-15",
-   "note": "12/14 第73回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
+  },
+  "論点:chiiki-kubun-r9": {
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:chiiki-seikatsu-01": {
-   "checked": "2026-11-30",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:chiiki-seikatsu-02": {
-   "checked": "2026-11-30",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:chiiki-seikatsu-03": {
-   "checked": "2026-11-30",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:chiiki-seikatsu-04": {
-   "checked": "2026-12-15",
-   "note": "12/14 第73回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
+  },
+  "論点:dairi-juryo-tsuchi": {
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:gh-01": {
-   "checked": "2026-12-01",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:gh-02": {
-   "checked": "2026-12-01",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:gh-03": {
-   "checked": "2026-12-03",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:gh-04": {
-   "checked": "2026-12-15",
-   "note": "12/14 第73回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:gh-05": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:houmon-douko-01": {
-   "checked": "2026-11-28",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:houmon-houkatsu-01": {
-   "checked": "2026-11-29",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:houmon-juhou-01": {
-   "checked": "2026-11-28",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:houmon-kokko": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:houmon-koudou-01": {
-   "checked": "2026-11-29",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:houmon-kyotaku-01": {
-   "checked": "2026-11-28",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:houmon-kyotaku-02": {
-   "checked": "2026-11-28",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:houmon-oudan-01": {
-   "checked": "2026-11-27",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:houmon-oudan-02": {
-   "checked": "2026-11-27",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:houmon-shugaku": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
+  },
+  "論点:ishikettei-shishin": {
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:jiritsu-kunren-01": {
-   "checked": "2026-11-29",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:jiritsu-kunren-02": {
-   "checked": "2026-11-29",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:jiritsu-kunren-03": {
-   "checked": "2026-12-03",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:jiritsu-kunren-04": {
-   "checked": "2026-11-30",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:kijun-hiyo": {
-   "checked": "2026-12-15",
-   "note": "12/14 第73回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
+  },
+  "論点:kobetsu-keikaku-koufu": {
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:kyodo-01": {
-   "checked": "2026-12-01",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:kyodo-02": {
-   "checked": "2026-12-01",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:kyodo-03": {
-   "checked": "2026-12-02",
-   "note": "houkousei が第67回の「〜してはどうか」の案を「検討する」と決まったことのように書いていたのを、案の書き方に直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-1": {
-   "checked": "2026-12-17",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:oudan-2-1": {
-   "checked": "2026-11-14",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:oudan-2-2": {
-   "checked": "2026-11-14",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:oudan-2-3": {
-   "checked": "2026-11-14",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:oudan-3-1": {
-   "checked": "2026-11-15",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:oudan-3-2": {
-   "checked": "2026-11-15",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:oudan-4": {
-   "checked": "2026-11-15",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:oudan-bcp": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-consul": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-daihyo": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-gyakutai": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-johokohyo": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-kasuhara": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-kihon": {
-   "checked": "2026-12-17",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:oudan-koukoku": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-kousoku": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-kyosei-houmon": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-kyosei-tsusho": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-rehab-eiyo": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-seishin": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-shitei": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-shokuji-taisei": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:oudan-sougei": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:ryoyo-kaigo-01": {
-   "checked": "2026-12-17",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:ryoyo-kaigo-02": {
-   "checked": "2026-12-17",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:sabikan-02": {
-   "checked": "2026-12-10",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
+  },
+  "論点:sabikan-kenshu-todoke": {
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:seikatsu-kaigo-01": {
-   "checked": "2026-12-16",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:seikatsu-kaigo-02": {
-   "checked": "2026-12-16",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:seikatsu-kaigo-03": {
-   "checked": "2026-12-16",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:seisansei-hyoka": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:seisansei-iinkai": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shisetsu-mimamori": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shisetsu-nyusho-01": {
-   "checked": "2026-12-14",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shisetsu-nyusho-02": {
-   "checked": "2026-12-15",
-   "note": "検討の方向性の案（〜してはどうか）を決定のように書いていたのを資料の書き方に合わせた",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shisetsu-nyusho-03": {
-   "checked": "2026-12-15",
-   "note": "検討の方向性の案（〜してはどうか）を決定のように書いていたのを資料の書き方に合わせた",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shisetsu-nyusho-04": {
-   "checked": "2026-12-15",
-   "note": "検討の方向性の案（〜してはどうか）を決定のように書いていたのを資料の書き方に合わせた",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shisetsu-nyusho-05": {
-   "checked": "2026-12-15",
-   "note": "検討の方向性の案（〜してはどうか）を決定のように書いていたのを資料の書き方に合わせた",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shisetsu-nyusho-06": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
+  },
+  "論点:shisetsu-teiin-chusankan": {
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-hoikusho-01": {
-   "checked": "2026-12-12",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-hoikusho-02": {
-   "checked": "2026-12-13",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-kyotaku-01": {
-   "checked": "2026-12-12",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-nyusho-01": {
-   "checked": "2026-12-13",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-nyusho-02": {
-   "checked": "2026-12-13",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-nyusho-03": {
-   "checked": "2026-12-13",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-nyusho-04": {
-   "checked": "2026-12-14",
-   "note": "12/14 照合で第65回の資料に合わせて書き換え（検討の方向性を「検討する」の書き方に）",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-nyusho-05": {
-   "checked": "2026-12-14",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-nyusho-06": {
-   "checked": "2026-12-14",
-   "note": "12/14 照合で第65回の資料に合わせて書き換え（検討の方向性を「検討する」の書き方に）",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-shokuji": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-tsusho-01": {
-   "checked": "2026-12-07",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-02": {
-   "checked": "2026-12-07",
-   "note": "12/07 検討の方向性を「〜してはどうか」の案として書き直し",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-tsusho-03": {
-   "checked": "2026-12-07",
-   "note": "12/07 検討の方向性を「〜してはどうか」の案として書き直し",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-tsusho-04": {
-   "checked": "2026-12-08",
-   "note": "12/08 検討の方向性を「検討してはどうか」の案の書き方に直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-tsusho-05": {
-   "checked": "2026-12-08",
-   "note": "12/08 検討の方向性を「検討してはどうか」の案の書き方に直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-tsusho-06": {
-   "checked": "2026-12-08",
-   "note": "12/08 検討の方向性を「検討してはどうか」の案の書き方に直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-tsusho-07": {
-   "checked": "2026-12-11",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-08": {
-   "checked": "2026-12-11",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-09": {
-   "checked": "2026-12-11",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-10": {
-   "checked": "2026-12-11",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-11": {
-   "checked": "2026-12-12",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-tsusho-12": {
-   "checked": "2026-12-12",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-zenpan-01": {
-   "checked": "2026-12-06",
-   "note": "12/06 第65回の資料と照合し、検討の方向性を案の書き方に直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-zenpan-02": {
-   "checked": "2026-12-06",
-   "note": "12/06 第65回の資料と照合し、検討の方向性を案の書き方に直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogaiji-zenpan-03": {
-   "checked": "2026-12-07",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shogaiji-zenpan-04": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogu-kanso": {
-   "checked": "2026-12-15",
-   "note": "12/14 第73回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogu-keikakusho": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogu-taisho": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogu-uwanose": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shogu-yakuwari": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-a-01": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-b-01": {
-   "checked": "2026-11-17",
-   "note": "11/16 第69回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-b-02": {
-   "checked": "2026-11-17",
-   "note": "11/16 第69回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-b-03": {
-   "checked": "2026-11-17",
-   "note": "11/16 第69回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-b-05": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
+  },
+  "論点:shuro-ichiji-riyou": {
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-ikou-01": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-ikou-02": {
@@ -669,185 +754,198 @@
    "result": "fixed"
   },
   "論点:shuro-oudan-01": {
-   "checked": "2026-12-02",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shuro-oudan-02": {
-   "checked": "2026-12-02",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shuro-oudan-03": {
-   "checked": "2026-12-02",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shuro-oudan-04": {
-   "checked": "2026-12-03",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:shuro-oudan-05": {
-   "checked": "2026-12-04",
-   "note": "12/04 照合で、検討の方向性の案（〜してはどうか）を決定のように書いていた文を原文に合わせて直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-06": {
-   "checked": "2026-12-04",
-   "note": "12/04 照合で、検討の方向性の案（〜してはどうか）を決定のように書いていた文を原文に合わせて直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-07": {
-   "checked": "2026-12-04",
-   "note": "12/04 照合で、検討の方向性の案（〜してはどうか）を決定のように書いていた文を原文に合わせて直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-08": {
-   "checked": "2026-12-05",
-   "note": "検討の方向性を資料の「〜してはどうか」の書き方に合わせて直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-09": {
-   "checked": "2026-12-05",
-   "note": "検討の方向性を資料の「〜してはどうか」の書き方に合わせて直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-11": {
-   "checked": "2026-11-17",
-   "note": "11/16 第69回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-12": {
-   "checked": "2026-11-17",
-   "note": "11/16 第69回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-13": {
-   "checked": "2026-11-21",
-   "note": "11/21 第70回の資料で新規作成",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-14": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-15": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-oudan-16": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-sentaku-01": {
-   "checked": "2026-12-05",
-   "note": "検討の方向性を資料の「〜してはどうか」の書き方に合わせて直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-sentaku-02": {
-   "checked": "2026-12-06",
-   "note": "12/06 第64回の資料と照合し、検討の方向性を案の書き方に直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-sentaku-03": {
-   "checked": "2026-12-06",
-   "note": "12/06 第64回の資料と照合し、検討の方向性を案の書き方に直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-sentaku-04": {
-   "checked": "2026-11-17",
-   "note": "11/16 第69回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-sentaku-05": {
-   "checked": "2026-11-17",
-   "note": "11/16 第69回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-sentaku-06": {
-   "checked": "2026-11-17",
-   "note": "11/16 第69回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-teichaku-01": {
-   "checked": "2026-12-05",
-   "note": "検討の方向性を資料の「〜してはどうか」の書き方に合わせて直した",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-teichaku-02": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:shuro-teichaku-03": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:soudan-01": {
-   "checked": "2026-12-08",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:soudan-02": {
-   "checked": "2026-12-09",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:soudan-03": {
-   "checked": "2026-12-09",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:soudan-04": {
-   "checked": "2026-12-09",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:soudan-05": {
-   "checked": "2026-12-09",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:soudan-06": {
-   "checked": "2026-12-10",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:soudan-07": {
-   "checked": "2026-12-10",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:soudan-08": {
-   "checked": "2026-12-10",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:tanki-kango": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:tanki-nyusho-01": {
-   "checked": "2026-12-16",
-   "result": "ok"
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
   },
   "論点:tanki-seishin": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:tanki-ukeire": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:tetsuzuki-futan": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:tokutei-housyu": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   },
   "論点:tokutei-kijun": {
-   "checked": "2026-12-05",
-   "note": "12/04 第72回の資料で書き換え",
+   "checked": "2026-12-18",
+   "note": "12/18 第74回の基本的な方向性で書き換え",
    "result": "fixed"
   }
  }
