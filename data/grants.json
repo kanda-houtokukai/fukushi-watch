@@ -1,27 +1,6 @@
 {
- "updatedAt": "2026-12-17T21:33:20.671Z",
+ "updatedAt": "2026-12-18T21:38:36.391Z",
  "items": [
-  {
-   "hash": "2dbffd2b88875550",
-   "source": "福岡県（子ども・青少年）",
-   "sourceKind": "",
-   "funder": "福岡県（子ども・青少年）",
-   "title": "福岡県届出保育施設給食費支援金についてのお知らせ",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/todokedehoiku-kyushokushien.html",
-   "postedAt": "2026-09-18",
-   "deadline": "2026-12-18",
-   "deadlineType": "date",
-   "deadlineRaw": "支援金の申請期限 2026-12-18",
-   "fields": [
-    "児童"
-   ],
-   "summary": "",
-   "uses": [],
-   "applicants": [],
-   "amount": "",
-   "conditions": [],
-   "via": "goryu"
-  },
   {
    "hash": "a00811aa77e4b60a",
    "source": "全国社会福祉協議会",
@@ -1031,5 +1010,5 @@
    "conditionsUrl": "https://www.jfc.or.jp/news_subsidy/%e7%ac%ac65%e5%9b%9e2027%e5%b9%b4%e5%ba%a6%e5%ad%a6%e8%a1%93%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e3%80%80%e2%89%aa%e5%85%b1%e5%90%8c%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e2%89%ab/"
   }
  ],
- "lastFetchDate": "2026-12-18"
+ "lastFetchDate": "2026-12-19"
 }

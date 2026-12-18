@@ -1,6 +1,520 @@
 {
-  "generatedAt": "2026-12-18T02:31:02.125Z",
-  "model": null,
-  "items": [],
-  "press": []
+  "generatedAt": "2026-12-18T21:19:33.900Z",
+  "model": "gemini-3.8-flash",
+  "items": [
+    {
+      "hash": "78cfe815e73b4cf0",
+      "source": "こども家庭庁",
+      "title": "中司大臣記者会見（令和8年12月18日）を掲載しました",
+      "url": "https://www.cfa.go.jp/speech/627216a2",
+      "date": "2026-12-18",
+      "category": "会見",
+      "summary": "こども家庭庁等の大臣定例記者会見の記録です。国政方針全般に関する発言が掲載されています。",
+      "importance": "低",
+      "fields": [],
+      "reason": "定例の大臣会見録であり、直ちに事業所実務へ影響する情報ではないため。"
+    },
+    {
+      "hash": "80e1b8ee5bd90207",
+      "source": "こども家庭庁",
+      "title": "こども・若者に開かれた地域の未来像を多様な立場から考える 静岡でラウンドテーブルを開催しました",
+      "url": "https://www.cfa.go.jp/press/8266fcc4-01f4-4925-bbbf-ab846a2d4f78",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "こどもや若者の地域参加や将来像を議論したラウンドテーブルの開催報告です。",
+      "importance": "低",
+      "fields": [
+        "児童"
+      ],
+      "reason": "地域イベントの実施報告であり、事業者の実務対応を要するものではないため。"
+    },
+    {
+      "hash": "b85780c47c2d0420",
+      "source": "こども家庭庁",
+      "title": "第22回人工妊娠中絶一時金認定審査部会の審査結果について掲載しました",
+      "url": "https://www.cfa.go.jp/press/5e0f3714-7335-4854-a4c7-6cd7ed96dfe8",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "旧優生保護法等に基づく中絶等一時金認定審査部会の個別審査結果の公表です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "個別の補償認定に関する結果公表であり、福祉事業者の運営実務には直接影響しないため。"
+    },
+    {
+      "hash": "a9e49efdb9387a16",
+      "source": "こども家庭庁",
+      "title": "第22回人工妊娠中絶一時金認定審査部会の議事要旨について掲載しました",
+      "url": "https://www.cfa.go.jp/councils/jinkoninshinchuzetsu-ichijikin/de869c6b",
+      "date": "2026-12-18",
+      "category": "会議等",
+      "summary": "旧優生保護法等に基づく一時金認定審査部会における議論の概要が掲載されています。",
+      "importance": "低",
+      "fields": [],
+      "reason": "個別の認定審査に係る会議録であり、事業者の日々の実務に直結しないため。"
+    },
+    {
+      "hash": "fe3c2ace63768996",
+      "source": "厚生労働省",
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77696.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "家庭用冷蔵庫の部品に関するリコール・自主回収情報です。事業所内の備品確認が必要な場合があります。",
+      "importance": "低",
+      "fields": [],
+      "reason": "一般製品のリコール情報であり、福祉事業実務との関連性が薄いため。"
+    },
+    {
+      "hash": "897c653c8474b890",
+      "source": "厚生労働省",
+      "title": "令和８年１２月１８日付大臣会見概要",
+      "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01006.html",
+      "date": "2026-12-18",
+      "category": "大臣会見等",
+      "summary": "厚生労働大臣による定例記者会見の概要記録です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "定例会見の概要であり、事業所の運営実務に直接の影響を及ぼすものではないため。"
+    },
+    {
+      "hash": "25923e268b798f4b",
+      "source": "厚生労働省",
+      "title": "検体採取の結果について（10～11月）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78111.html",
+      "date": "2026-12-18",
+      "category": "トピックス",
+      "summary": "行政が実施した食品や環境等に関する検体採取・検査結果の公表です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "行政の定期的な検査結果報告であり、事業所実務への直接的な影響はないため。"
+    },
+    {
+      "hash": "ba7289e2a5844417",
+      "source": "厚生労働省",
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78151.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "国の委託事業において発生した不正アクセスと個人情報漏えいに関する公表です。情報管理の教訓として重要です。",
+      "importance": "中",
+      "fields": [
+        "共通"
+      ],
+      "reason": "事業所自身への直接要請ではないものの、セキュリティ管理の注意喚起として把握しておくべき情報のため。"
+    },
+    {
+      "hash": "f51751fdddc446f8",
+      "source": "厚生労働省",
+      "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "介護事業所が日常利用する電子請求受付システム等への不正アクセス事案の公表です。パスワード管理や請求業務への影響確認が必要です。",
+      "importance": "高",
+      "fields": [
+        "高齢"
+      ],
+      "reason": "介護給付費の請求等に直結する基幹システムの障害・セキュリティ事案であり、事業者の状況確認が必要になりうるため。",
+      "action": "一般に、こうした通知ではパスワード管理状況の見直しや電子請求受付システムにおける影響の有無の確認が必要になります。"
+    },
+    {
+      "hash": "65c1c7005a4bb098",
+      "source": "厚生労働省",
+      "title": "保存期間の経過していない行政文書の誤廃棄について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78124.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "行政機関内部において保存期間内の公文書が誤って廃棄された事案の報告です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "行政内部の事務事故の報告であり、福祉事業者の運営実務には影響しないため。"
+    },
+    {
+      "hash": "99d46ac222407dc2",
+      "source": "厚生労働省",
+      "title": "令和８年就労条件総合調査の概況",
+      "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/index.html",
+      "date": "2026-12-18",
+      "category": "統計情報",
+      "summary": "民間企業の労働時間、休日制度、賃金制度等の実態をまとめた総合調査結果です。法人の就業規則や人事労務の見直しに活用できます。",
+      "importance": "中",
+      "fields": [
+        "共通"
+      ],
+      "reason": "事業所における処遇改善や労務管理の参考となる統計情報であるため。"
+    },
+    {
+      "hash": "1001ed6f356d998b",
+      "source": "厚生労働省",
+      "title": "第７回がんゲノム医療中核拠点病院等の指定に関する検討会（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78087.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "がんゲノム医療中核拠点病院の指定に関する専門検討会の開催案内です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "高度医療機関の指定に関する会議であり、福祉事業所実務との関連が薄いため。"
+    },
+    {
+      "hash": "7ddf709b8bb806a9",
+      "source": "厚生労働省",
+      "title": "第44回労働政策審議会労働政策基本部会を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78085.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "今後の国の雇用・労働政策の基本方針を審議する部会の開催案内です。将来の労働法制改正の動向に関わります。",
+      "importance": "中",
+      "fields": [
+        "共通"
+      ],
+      "reason": "福祉現場の雇用や労働環境に関係する将来の政策方針を把握しておく必要があるため。"
+    },
+    {
+      "hash": "b9412827fcbe63ec",
+      "source": "厚生労働省",
+      "title": "令和８年 障害者雇用状況の集計結果",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78061.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "民間企業等における障害者の雇用者数や実雇用率の最新集計結果です。就労支援事業の動向把握や自法人の法定雇用率対応に直結します。",
+      "importance": "中",
+      "fields": [
+        "障害"
+      ],
+      "reason": "就労支援系サービスの運営や事業所の障害者雇用管理に関わる重要な統計データであるため。"
+    },
+    {
+      "hash": "07cf5ff23fd030f9",
+      "source": "厚生労働省",
+      "title": "「第１４回社会保障審議会年金記録訂正分科会」を開催します（開催案内）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78042.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "公的年金の記録訂正を審査する審議会分科会の開催案内です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "公的年金の個別記録に関する審査会議であり、福祉事業所の実務には関係しないため。"
+    },
+    {
+      "hash": "007f3e8c82289cd9",
+      "source": "厚生労働省",
+      "title": "令和８年「高年齢者雇用状況等報告」の集計結果を公表します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78028.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "企業における高年齢者雇用確保措置の実施状況などの全国集計結果です。福祉法人の定年延長や高齢職員の雇用管理の参考になります。",
+      "importance": "中",
+      "fields": [
+        "共通"
+      ],
+      "reason": "福祉現場の人材確保や高齢者雇用の人事労務管理に関わる指針・統計となるため。"
+    },
+    {
+      "hash": "fb7897e3877e21fd",
+      "source": "厚生労働省",
+      "title": "第77回難病対策委員会・第８回小児慢性特定疾病対策委員会(合同開催)（ペーパーレス）の開催について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77948.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "難病および小児慢性特定疾病の対策や指定医療支援の見直しを検討する合同委員会です。医療的ケア児や難病患者支援の動向に影響します。",
+      "importance": "中",
+      "fields": [
+        "障害",
+        "児童"
+      ],
+      "reason": "将来の対象疾患拡大や福祉サービス支給要件の見直し等に影響する審議会のため。"
+    },
+    {
+      "hash": "b471df58a81671e8",
+      "source": "厚生労働省",
+      "title": "第281回社会保障審議会介護給付費分科会（Web会議）を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77815.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "介護報酬の改定や基準見直しを議論する国の中心的な分科会の開催案内です。今後の報酬体系の議論動向に直結します。",
+      "importance": "中",
+      "fields": [
+        "高齢"
+      ],
+      "reason": "次期介護報酬改定や運営基準の見直し議論を先々把握しておくべき重要会議であるため。"
+    },
+    {
+      "hash": "633be4fa1d1834bf",
+      "source": "厚生労働省",
+      "title": "令和８年度第11回「石綿に係る疾病の業務上外に関する検討会」を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77783.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "石綿（アスベスト）曝露による疾病の労災認定基準等を議論する検討会の開催案内です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "個別の労災認定基準に関する専門会議であり、福祉事業者の実務には直接影響しないため。"
+    },
+    {
+      "hash": "4c7bdc34f16bcff2",
+      "source": "厚生労働省",
+      "title": "社会保障審議会 (年金記録訂正分科会)",
+      "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_238274.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "社会保障審議会年金記録訂正分科会の開催および資料に関する案内です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "公的年金記録訂正に関する会議情報であり、福祉事業実務とは無関係であるため。"
+    },
+    {
+      "hash": "93b663110fa94fa2",
+      "source": "厚生労働省",
+      "title": "令和８年度 第４回化学物質管理に係る専門家検討会 議事録",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78179.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "職場環境における化学物質のばく露防止や自主管理に関する専門家検討会の議事録です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "化学物質を扱う特殊作業環境向けの検討会であり、一般的な福祉事業所実務への影響は低いため。"
+    },
+    {
+      "hash": "3c1bf883cce06d07",
+      "source": "厚生労働省",
+      "title": "インフルエンザに関する報道発表資料を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "全国のインフルエンザ流行状況に関する最新の報道発表資料です。施設内感染防止策の強化や面会制限の判断材料となります。",
+      "importance": "高",
+      "fields": [
+        "共通"
+      ],
+      "reason": "施設内感染症の蔓延防止のため、最新の流行状況を確認し事業所内での対応を判断する必要があるため。",
+      "action": "一般に、こうした通知では最新の流行状況を踏まえた施設内感染防止策の強化や面会制限の運用見直しの検討が必要になります。"
+    },
+    {
+      "hash": "de46324b81894721",
+      "source": "厚生労働省",
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "新型コロナウイルス感染症の感染者数や流行傾向の最新発表です。高齢者・障害者施設等での感染対策基準の再確認が求められます。",
+      "importance": "高",
+      "fields": [
+        "共通"
+      ],
+      "reason": "感染拡大に応じた事業所内の衛生管理や感染防止体制の見直し対応が必要となるため。",
+      "action": "一般に、こうした通知では高齢者や障害者の施設における感染対策基準の再確認および職員への周知徹底が必要になります。"
+    },
+    {
+      "hash": "13e64b6a3dccf311",
+      "source": "厚生労働省",
+      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
+      "date": "2026-12-18",
+      "category": "その他",
+      "summary": "インフルエンザと新型コロナの定点あたり患者報告数の最新推移です。事業所における感染症警戒レベルの判断に直接役立ちます。",
+      "importance": "高",
+      "fields": [
+        "共通"
+      ],
+      "reason": "施設内での感染予防策の引き上げや感染発生時の対応基準を判断するために確認が必要なため。",
+      "action": "一般に、こうした通知では患者報告数の推移に基づく事業所内の感染症警戒レベルの把握と対策の調整が必要になります。"
+    },
+    {
+      "hash": "562d072eadd83253",
+      "source": "厚生労働省",
+      "title": "インフルエンザの発生状況を更新しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "インフルエンザの定点報告や集団発生状況等の最新更新です。利用者の健康観察や職員の感染対策徹底を促す必要があります。",
+      "importance": "高",
+      "fields": [
+        "共通"
+      ],
+      "reason": "流行のピークや学級閉鎖・集団発生の動向に応じて、事業所内での感染防止対応が必要になるため。",
+      "action": "一般に、こうした通知では利用者の健康観察の強化や職員の手洗い・マスク着用等の感染対策徹底が必要になります。"
+    },
+    {
+      "hash": "ed780dae6105cbbb",
+      "source": "厚生労働省",
+      "title": "調査対象の皆様へ（中高年者縦断調査について）",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/judan/taishousha/tn_00.html",
+      "date": "2026-12-18",
+      "category": "統計情報",
+      "summary": "厚生労働省が中高年者を対象に健康や就業実態等を継続調査している追跡統計の協力案内です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "一般個人を対象とする追跡統計調査の案内であり、福祉事業の実務影響がないため。"
+    },
+    {
+      "hash": "f492679704826bf0",
+      "source": "厚生労働省",
+      "title": "令和８年度第２回厚生科学審議会疾病対策部会（持ち回り開催）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78086.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "指定難病や疾病対策の基本方針等について議論する厚生科学審議会の開催情報です。",
+      "importance": "中",
+      "fields": [
+        "障害",
+        "高齢"
+      ],
+      "reason": "難病や特定疾患の施策方針に関わる審議会であり、障害・高齢分野の動向把握が必要なため。"
+    },
+    {
+      "hash": "91bcf8f99b79b552",
+      "source": "厚生労働省",
+      "title": "公益事業に関する争議行為の予告公表ページについて更新されました",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/sougikoui/index.html",
+      "date": "2026-12-18",
+      "category": "政策分野",
+      "summary": "公益事業における労働争議行為の発生予告を公表するウェブページの更新情報です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "特定の労働争議予告に関する告知であり、一般的な福祉事業所の運営には影響しないため。"
+    },
+    {
+      "hash": "bf6347c430e6889c",
+      "source": "厚生労働省",
+      "title": "令和９年度薬価改定について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78127.html",
+      "date": "2026-12-18",
+      "category": "報道発表",
+      "summary": "医療機関等で使用される医療用医薬品の公定価格を見直す改定方針に関する報道発表です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "医薬品の価格改定に関する医療分野の情報であり、福祉事業運営への直接の影響は薄いため。"
+    },
+    {
+      "hash": "6a1af161bd660e88",
+      "source": "厚生労働省",
+      "title": "第２回国民年金第３号被保険者制度等に関する検討会（議事録）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78094.html",
+      "date": "2026-12-18",
+      "category": "審議会等",
+      "summary": "会社員の配偶者等を対象とする国民年金第3号被保険者制度の見直しを議論した検討会の議事録です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "公的年金制度の議論であり、福祉事業所の実務運営に直接影響しないため。"
+    },
+    {
+      "hash": "8f313217259fe133",
+      "source": "厚生労働省",
+      "title": "「第16回 医療機器基本計画改定案策定タスクフォース」を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78155.html",
+      "date": "2026-12-17",
+      "category": "審議会等",
+      "summary": "医療機器の開発や実用化推進に向けた基本計画改定案を検討する専門タスクフォースの開催案内です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "医療機器産業に関する行政検討会であり、福祉事業運営と直接の関わりがないため。"
+    },
+    {
+      "hash": "ed0b26d44b98f51a",
+      "source": "厚生労働省",
+      "title": "採用情報（期間業務職員（医薬局）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-ippangyouseijimuhojo.html",
+      "date": "2026-12-17",
+      "category": "採用情報",
+      "summary": "厚生労働省医薬局で勤務する期間業務職員の公募案内です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "省庁の採用情報であり、福祉事業者の実務に関係しないため。"
+    },
+    {
+      "hash": "dba121d85d2cc1f0",
+      "source": "厚生労働省",
+      "title": "採用情報（期間業務職員（化学物質審査専門員）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-kagakubussitusinsasenmonin.html",
+      "date": "2026-12-17",
+      "category": "採用情報",
+      "summary": "厚生労働省における化学物質審査専門員（期間業務職員）の採用情報です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "省庁の採用情報であり、福祉事業者の実務に関係しないため。"
+    },
+    {
+      "hash": "ce9f363f4895aa2b",
+      "source": "WAM NET",
+      "title": "第62回 厚生科学審議会 地域保健健康増進栄養部会（令和8年12月23日開催予定）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23198&ct=070010030&from=rss",
+      "date": "2026-12-18",
+      "category": "行政資料",
+      "summary": "地域の健康づくりや栄養管理、母子・成人等の保健施策を議論する厚生科学審議会の部会案内です。",
+      "importance": "中",
+      "fields": [
+        "高齢",
+        "児童"
+      ],
+      "reason": "地域保健や健康増進施策の審議会であり、福祉施策の方向性として把握しておくべき情報のため。"
+    },
+    {
+      "hash": "555c78501b4c3f54",
+      "source": "WAM NET",
+      "title": "第225回 社会保障審議会 医療保険部会（令和8年12月17日開催）",
+      "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23201&ct=010010050&from=rss",
+      "date": "2026-12-18",
+      "category": "行政資料",
+      "summary": "公的医療保険制度の給付と負担のあり方等を議論する社会保障審議会の開催資料です。",
+      "importance": "低",
+      "fields": [],
+      "reason": "医療保険制度に関する審議会資料であり、福祉事業所の実務への直接的な影響は薄いため。"
+    },
+    {
+      "hash": "53e022abe384e476",
+      "source": "福岡県（子ども・青少年）",
+      "title": "（活動報告）令和8年度直鞍地域未来の地域リーダー育成プログラム「ちょっくらJr.グローバルキャンプ」",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/2026tyokuan.html",
+      "date": "2026年12月18日更新",
+      "category": "",
+      "summary": "直鞍地域で実施された子ども向けリーダー育成キャンプの実施報告です。",
+      "importance": "低",
+      "fields": [
+        "児童"
+      ],
+      "reason": "地域の子ども向けイベントの活動報告であり、事業所の運営実務への影響はないため。"
+    },
+    {
+      "hash": "55643bfc6d5a1193",
+      "source": "福岡県（介護・高齢者福祉）",
+      "title": "消費生活用製品（福祉用具）の重大製品事故に係る公表について",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/fukushiyougujiko2026.html",
+      "date": "2026年12月17日更新",
+      "category": "",
+      "summary": "介護や支援の現場で使用される福祉用具で発生した重大な製品事故に関する情報公表です。",
+      "importance": "高",
+      "fields": [
+        "障害",
+        "高齢"
+      ],
+      "reason": "利用者の安全に関わる福祉用具の重大事故事例であり、同種用具の安全点検や確認が必要なため。",
+      "action": "一般に、こうした通知では自施設で該当する福祉用具を使用していないかの点検および安全確認が必要になります。"
+    }
+  ],
+  "press": [
+    {
+      "hash": "3605ba0bdc6fbd11",
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "title": "介護の外国人材、特定技能の受け入れ枠を2万人拡大 育成就労から振り替え 政府が閣議決定",
+      "url": "https://www.joint-kaigo.com/articles/51320/",
+      "date": "2026-12-18",
+      "category": "外国人材",
+      "fields": [
+        "高齢"
+      ]
+    },
+    {
+      "hash": "2e53cdd761b76018",
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "title": "障害福祉報酬改定、「質の高い事業者に資源を」 基本的な方向性まとまる",
+      "url": "https://www.joint-kaigo.com/articles/51306/",
+      "date": "2026-12-18",
+      "category": "医療・看護",
+      "fields": [
+        "障害"
+      ]
+    }
+  ]
 }
