@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T21:40:20.028Z",
+ "updatedAt": "2026-12-19T20:26:02.034Z",
  "items": [
   {
    "hash": "86d7735043e6b458",
@@ -553,6 +553,25 @@
    "expireOn": "2027-07-01"
   },
   {
+   "hash": "2bd9cb946de3e713",
+   "source": "福祉・介護研修センター 年間予定表",
+   "sourceKind": "org",
+   "via": "schedule",
+   "title": "説明力向上研修",
+   "url": "https://fuku-shakyo-kenshu.jp/schedule-r8/#link1",
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineRaw": "A:2月3日開催予定 B:2月24日開催予定",
+   "openFrom": null,
+   "fields": [
+    "共通"
+   ],
+   "kind": "テーマ別",
+   "preOpenNote": "1月~2月開催予定",
+   "preOpenSort": "2027-01",
+   "expireOn": "2027-03-31"
+  },
+  {
    "hash": "6ebeb05fc3be6f41",
    "source": "福岡県介護福祉士会",
    "sourceKind": "org",
@@ -600,25 +619,6 @@
     }
    ],
    "outlineUrl": "https://www.f-kaigo.jp/upimg/i6a7c1a5d036f1.pdf"
-  },
-  {
-   "hash": "2bd9cb946de3e713",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "説明力向上研修",
-   "url": "https://fuku-shakyo-kenshu.jp/schedule-r8/#link1",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "A:2月3日開催予定 B:2月24日開催予定",
-   "openFrom": null,
-   "fields": [
-    "共通"
-   ],
-   "kind": "テーマ別",
-   "preOpenNote": "1月~2月開催予定",
-   "preOpenSort": "2027-01",
-   "expireOn": "2027-03-31"
   },
   {
    "hash": "311c17d5aae04ff8",
@@ -979,5 +979,5 @@
    "kind": "テーマ別"
   }
  ],
- "lastFetchDate": "2026-12-19"
+ "lastFetchDate": "2026-12-20"
 }
