@@ -10,7 +10,7 @@
  ],
  "units": {
   "前提:base-b-gata-kubun-kijun": {
-   "checked": "2026-11-18",
+   "checked": "2026-12-20",
    "result": "ok"
   },
   "前提:base-b-gata-tanka-hyo": {
@@ -62,7 +62,7 @@
    "result": "ok"
   },
   "前提:base-kokko-futan-kijun": {
-   "checked": "2026-11-18",
+   "checked": "2026-12-20",
    "result": "ok"
   },
   "前提:base-oukyu-tanka-b-gata": {
@@ -158,7 +158,7 @@
    "result": "ok"
   },
   "前提:base-shogu-kaizen-r9-kadai": {
-   "checked": "2026-11-17",
+   "checked": "2026-12-20",
    "result": "ok"
   },
   "前提:base-shogu-kaizen-shokuba-kankyo": {
@@ -178,7 +178,7 @@
    "result": "ok"
   },
   "前提:base-shuro-iko-taisei-kasan": {
-   "checked": "2026-11-18",
+   "checked": "2026-12-20",
    "result": "ok"
   },
   "前提:base-shuro-shitei-guideline": {
