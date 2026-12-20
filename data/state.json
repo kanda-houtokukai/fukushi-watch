@@ -1,7 +1,7 @@
 {
   "sources": {
     "こども家庭庁": {
-      "lastCrawled": "2026-12-19T20:22:11.603Z",
+      "lastCrawled": "2026-12-20T20:36:39.135Z",
       "items": [
         {
           "hash": "78cfe815e73b4cf0",
@@ -2106,7 +2106,7 @@
       ]
     },
     "厚生労働省": {
-      "lastCrawled": "2026-12-19T20:22:12.077Z",
+      "lastCrawled": "2026-12-20T20:36:40.271Z",
       "items": [
         {
           "hash": "fe3c2ace63768996",
@@ -6437,7 +6437,7 @@
       ]
     },
     "WAM NET": {
-      "lastCrawled": "2026-12-19T20:22:13.023Z",
+      "lastCrawled": "2026-12-20T20:36:41.604Z",
       "items": [
         {
           "hash": "ce9f363f4895aa2b",
@@ -8542,7 +8542,7 @@
       ]
     },
     "福岡県（障がい福祉）": {
-      "lastCrawled": "2026-12-19T20:22:13.689Z",
+      "lastCrawled": "2026-12-20T20:36:42.590Z",
       "items": [
         {
           "hash": "b75fde4849a90ae0",
@@ -9037,7 +9037,7 @@
       ]
     },
     "福岡県（子ども・青少年）": {
-      "lastCrawled": "2026-12-19T20:22:14.011Z",
+      "lastCrawled": "2026-12-20T20:36:43.367Z",
       "items": [
         {
           "hash": "ca2979064a4ec591",
@@ -10048,14 +10048,21 @@
       ]
     },
     "介護ニュースJoint": {
-      "lastCrawled": "2026-12-19T20:22:15.156Z",
+      "lastCrawled": "2026-12-20T20:36:44.929Z",
       "items": [
+        {
+          "hash": "4d01c9e2e429ae94",
+          "title": "介護事業所のリーダーに必要な知識・スキルを1冊に凝縮 研修テキストを書籍化 介護労働安定センター",
+          "url": "https://www.joint-kaigo.com/articles/51325/",
+          "date": "2026-12-21",
+          "category": "生産性向上"
+        },
         {
           "hash": "3605ba0bdc6fbd11",
           "title": "介護の外国人材、特定技能の受け入れ枠を2万人拡大 育成就労から振り替え 政府が閣議決定",
           "url": "https://www.joint-kaigo.com/articles/51320/",
           "date": "2026-12-18",
-          "category": "外国人材"
+          "category": "政府与党"
         },
         {
           "hash": "2e53cdd761b76018",
@@ -10083,21 +10090,21 @@
           "title": "訪問介護・通所介護の基本報酬、地域の戸建てを回る事業所を重点評価 集合住宅は別立て 厚労省｜来年度改定",
           "url": "https://www.joint-kaigo.com/articles/51277/",
           "date": "2026-12-17",
-          "category": "超高齢化"
+          "category": "介護給付費分科会"
         },
         {
           "hash": "baebaa9052f34195",
           "title": "介護報酬に「物価対応加算」を創設へ 大半のサービスが対象 来年度改定 厚労省方針",
           "url": "https://www.joint-kaigo.com/articles/51269/",
           "date": "2026-12-16",
-          "category": "介護給付費分科会"
+          "category": "介護保険"
         },
         {
           "hash": "0b1823a5bb69ceaa",
           "title": "【村上久美子】認知症グループホームの「2ユニット1人夜勤」に待った 誰が入居者を支え、休憩を守るのか",
           "url": "https://www.joint-kaigo.com/articles/51257/",
           "date": "2026-12-16",
-          "category": "自治体"
+          "category": "政府与党"
         },
         {
           "hash": "3d9144c0007f2077",
@@ -11978,7 +11985,7 @@
       ]
     },
     "福岡県（介護・高齢者福祉）": {
-      "lastCrawled": "2026-12-19T20:22:14.228Z",
+      "lastCrawled": "2026-12-20T20:36:44.007Z",
       "items": [
         {
           "hash": "55643bfc6d5a1193",
@@ -12900,7 +12907,7 @@
       ]
     },
     "全国社会福祉協議会": {
-      "lastCrawled": "2026-12-19T20:22:15.766Z",
+      "lastCrawled": "2026-12-20T20:36:45.883Z",
       "items": [
         {
           "hash": "5fb38a470abf80b9",
@@ -13514,8 +13521,8 @@
       ]
     }
   },
-  "preferredModel": "gemini-3.8-flash",
-  "lastSentDate": "2026-12-20",
-  "lastRunAt": "2026-12-20T02:00:30.015Z",
-  "lastCrawlDate": "2026-12-20"
+  "preferredModel": "gemini-3.6-flash",
+  "lastSentDate": "2026-12-21",
+  "lastRunAt": "2026-12-20T20:40:17.055Z",
+  "lastCrawlDate": "2026-12-21"
 }

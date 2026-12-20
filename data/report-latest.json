@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-20T02:00:29.945Z",
-  "model": null,
+  "generatedAt": "2026-12-20T20:40:16.991Z",
+  "model": "gemini-3.6-flash",
   "items": [],
-  "press": []
+  "press": [
+    {
+      "hash": "4d01c9e2e429ae94",
+      "source": "介護ニュースJoint",
+      "kind": "press",
+      "title": "介護事業所のリーダーに必要な知識・スキルを1冊に凝縮 研修テキストを書籍化 介護労働安定センター",
+      "url": "https://www.joint-kaigo.com/articles/51325/",
+      "date": "2026-12-21",
+      "category": "生産性向上",
+      "fields": [
+        "高齢"
+      ]
+    }
+  ]
 }
