@@ -38,11 +38,11 @@
    "result": "ok"
   },
   "前提:base-jido-tsusho-shien-naiyo": {
-   "checked": "2026-11-20",
+   "checked": "2026-12-22",
    "result": "ok"
   },
   "前提:base-jinin-ketsujo-gensan-tokurei": {
-   "checked": "2026-11-20",
+   "checked": "2026-12-22",
    "result": "ok"
   },
   "前提:base-kaiteiritsu-r8": {
@@ -78,11 +78,11 @@
    "result": "ok"
   },
   "前提:base-oukyu-tanka-houday": {
-   "checked": "2026-11-20",
+   "checked": "2026-12-22",
    "result": "ok"
   },
   "前提:base-oukyu-tanka-jihatsu": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-22",
    "result": "ok"
   },
   "前提:base-r6-go-jokyo-kadai": {
@@ -256,6 +256,16 @@
   "論点:gh-05": {
    "checked": "2026-12-18",
    "note": "12/18 第74回の基本的な方向性で書き換え",
+   "result": "fixed"
+  },
+  "論点:gh-futan-jogen": {
+   "checked": "2026-12-22",
+   "note": "12/22 障害者部会第162回の資料で新規作成",
+   "result": "fixed"
+  },
+  "論点:hosoku-gendogaku": {
+   "checked": "2026-12-22",
+   "note": "12/22 障害者部会第162回の資料で新規作成",
    "result": "fixed"
   },
   "論点:houmon-douko-01": {
