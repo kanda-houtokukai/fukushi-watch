@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-21T06:52:00+09:00",
- "checkedPages": 14,
+ "checkedAt": "2026-12-22T06:54:00+09:00",
+ "checkedPages": 20,
  "checkNote": "新しい発表はありませんでした。福岡市のこども性暴力防止法のページは取得できなかったため翌日に確認します。",
  "notices": [
   {
@@ -74,6 +74,15 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-22",
+   "src": "その他",
+   "title": "照合で代替運用と食い違った記述（Q&A「認定の手数料と、かかる期間は？」）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/db5d6ff6/20261210_policies_child-safety_efforts_koseibouhou_system_06.pdf",
+   "impact": "todo",
+   "note": "「オンライン申請で1事業3万円」「審査は1〜2か月」「申請受付は12月25日から」は、12月10日時点版の代替方策（骨子）で、認定申請は当面、自治体等での事業の委託要件等に認定が必要な場合等の特別な事情がある場合に個別相談を経て受け付け、それ以外は基本的に犯罪事実確認のシステム運用開始時に開始、認定申請に係る処理期間は延長とされた内容と合いません。Q&A基礎4-2（12月18日改訂版）は12月25日からと書いたままのため、認定の章の書き換えとあわせて直す候補です。",
+   "where": "#qa"
+  },
   {
    "date": "2026-12-18",
    "src": "国",
@@ -604,15 +613,6 @@
    "impact": "done",
    "note": "9月29日にも改訂。最新は9月29日版",
    "where": "#qa"
-  },
-  {
-   "date": "2026-09-04",
-   "src": "自治体",
-   "title": "福岡県が障がい児（通所・入所）系の集団指導資料に制度の説明を掲載",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/-contents-yudanr8.html",
-   "impact": "done",
-   "note": "令和8年度の集団指導のページ",
-   "where": "#scope"
   }
  ],
  "eventsFocus": {
