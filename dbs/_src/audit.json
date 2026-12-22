@@ -76,6 +76,13 @@
    "note": "義務事業者用準備ガイドの研修の表。Q&AとGLには動画の長さの記載なし",
    "quote": "要点動画（約17分）　従事者が児童等と接する業務に従事するに当たり、理解しておくことが最低限必要とされる事項を網羅した研修",
    "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/af228016/20261112_policies_child-safety_efforts_koseibouhou_112.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "match": "分散申請は基本的にシステム運用開始後に開始",
+   "note": "12月22日時点版の代替運用の全体像②",
+   "quote": "来年４月から開始することとしていたが、基本的にシステム運用開始後に分散申請を開始。",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf"
   }
  ],
  "units": {
@@ -453,7 +460,7 @@
    "result": "ok"
   },
   "章:checklist": {
-   "checked": "2026-10-30",
+   "checked": "2026-12-23",
    "result": "ok"
   },
   "章:docs": {
@@ -516,8 +523,9 @@
    "result": "fixed"
   },
   "章:scope": {
-   "checked": "2026-10-30",
-   "result": "ok"
+   "checked": "2026-12-23",
+   "note": "12/23 代替方策（骨子）12月22日時点版で認定の申請受付と分散申請の時期を直した",
+   "result": "fixed"
   },
   "章:sectors": {
    "checked": "2026-11-02",
@@ -538,7 +546,7 @@
    "result": "ok"
   },
   "章:tools": {
-   "checked": "2026-10-30",
+   "checked": "2026-12-23",
    "result": "ok"
   },
   "素材:動画": {

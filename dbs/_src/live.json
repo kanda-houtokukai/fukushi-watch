@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-22T06:54:00+09:00",
- "checkedPages": 20,
- "checkNote": "新しい発表はありませんでした。福岡市のこども性暴力防止法のページは取得できなかったため翌日に確認します。",
+ "checkedAt": "2026-12-23T06:54:00+09:00",
+ "checkedPages": 24,
+ "checkNote": "こども家庭庁が、代替運用を前提とした施行ガイドラインと、紙運用による犯罪事実確認の申請方法を公表しました。福岡市のこども性暴力防止法のページは取得できなかったため翌日に確認します。",
  "notices": [
   {
-   "title": "システムを使わない手続の代替方策（骨子）が公表されました（12月1日）",
-   "body": "こども家庭庁は、こまもろうシステムに代わる新しいシステムの犯罪事実確認の申請機能を令和10年度初めに稼働させることを目指し、それまでは紙等による運用を念頭に検討するとしました。義務対象事業の新規従事者にはいとま特例を適用し、施行時現職者の分散申請は基本的にシステム運用開始後に始めます。申請の事務フローは遅くとも12月下旬の説明会で示す予定です。代替方策等に関する自治体・事業者向け説明会は、12月22日15時からYouTubeでライブ配信されます（事前の参加登録は不要）。法は12月25日に施行予定です。",
+   "title": "紙運用による犯罪事実確認の申請方法と、代替運用を前提としたガイドラインが公表されました（12月22日）",
+   "body": "こども家庭庁は12月22日、施行後当面の間に適用する「代替運用を前提としたこども性暴力防止法施行ガイドライン」と、紙運用による犯罪事実確認の申請方法（当面の犯罪事実確認の申請について・交付申請様式・従事者用様式）を代替方策等のページに掲載しました。12月25日以降に内定・異動が決まった新規従事者にはいとま特例が適用され、従事開始後6月以内に犯罪事実確認を行います。紙運用では、事業者は交付申請書等を、従事者は従事者用様式と戸籍（除籍）謄本等を「犯罪事実確認書交付申請センター」へ郵送します。紙運用の標準処理期間は1月中旬を目途に示す予定で、施行後直ちに紙運用で申請することは必須ではありません。12月24日までの内定者を含む施行時現職者は、システム稼働後に分散申請を行う予定です。法は12月25日に施行されます。",
    "until": "2026-12-25",
    "link": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
   }
@@ -74,6 +74,69 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-23",
+   "src": "その他",
+   "title": "対象になる事業の章「義務と認定の違い」の表を代替方策（骨子）12月22日時点版に合わせて直しました",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf",
+   "impact": "done",
+   "where": "#scope",
+   "note": "認定の申請受付を「12月25日から、審査1〜2か月」から「特別な事情がある場合の個別相談を除き、犯罪事実確認の交付申請機能がリリースされる時期（例えば令和10年4月）を目途に開始。審査は1〜2か月から延長」に、義務の現職者の「2027年4月から分散申請」を「分散申請は基本的にシステム運用開始後に開始」に直しました。"
+  },
+  {
+   "date": "2026-12-23",
+   "src": "その他",
+   "title": "照合で代替運用と食い違った記述（法人と事業所の分担「採用・異動のとき」）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf",
+   "impact": "todo",
+   "where": "#checklist",
+   "note": "「業務に就く日までに確認を終える（標準処理期間を見込んで申請する）」「人事異動のたびにシステムの権限を設定し直す」「権限を設定した人がシステムで確かめる」は、12月22日時点版の代替方策（骨子）で新規従事者に当面いとま特例を適用し、システムは当面運用しないとされた内容、代替運用を前提としたガイドラインで別紙7（権限設定表）を適用しないとされた内容と合いません。項目の組み立てを変える必要があるため書き換え候補です。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "当面の犯罪事実確認の申請について（紙運用の手続フロー・交付申請様式・従事者用様式。12月22日 代替方策等のページ）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/d129bea0/20261222_policies_child-safety_efforts_koseibouhou_system_24.pdf",
+   "impact": "todo",
+   "where": "#check",
+   "note": "新規従事者の犯罪事実確認は、書面を「犯罪事実確認書交付申請センター」（東京都港区虎ノ門）へ郵送する紙運用で施行後から申請できます。事業者は交付申請書と添付書類（雇用契約書等）、従事者は従事者用様式と戸籍（除籍）謄本等を、原則それぞれ直接郵送します（従事者が希望すれば封をしたまま事業者経由も可）。紙運用の標準処理期間は検討中で1月中旬を目途に示す予定とされ、施行後直ちに紙運用で申請することは必須ではありません。犯罪事実確認の章（システムでの申請と標準処理期間の記述）を書き換える候補です。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "代替運用を前提としたこども性暴力防止法施行ガイドライン（12月22日策定）と既存のガイドラインからの変更点",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/3a752269/20261222_policies_child-safety_efforts_koseibouhou_system_41.pdf",
+   "impact": "todo",
+   "where": "#info",
+   "note": "施行後当面の間は、1月9日策定のガイドラインに代わりこのガイドラインが適用されます。別紙は従来と同じ内容を適用し（別紙7 権限設定表は適用しない）、紙の犯罪事実確認書を扱う情報管理規程ひな型④〜⑥（別紙14〜16）と犯罪事実確認書取扱記録（別紙12・13）が加わりました。本文のガイドラインの頁番号の表記と情報管理の章を見直す候補で、「資料を読む」の作り直し候補です。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "代替方策（骨子）の12月22日時点版",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf",
+   "impact": "info",
+   "where": "#system",
+   "note": "12月10日時点版を更新した版が代替方策等のページに掲載されました。新しいシステムの犯罪事実確認の申請機能は令和10年度初めの稼働を目指し、施行時現職者の分散申請は基本的にシステム運用開始後（令和10年4月に稼働した場合は令和10年4月から令和11年8月まで）、それまではこども家庭庁がランダムに選んだ施設・従事者の確認を行う方針です。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "代替方策に関するリーフレット（対象事業者向け・認定対象事業者向け・従事者の戸籍の取得・いとま特例）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/200e2de4/20261222_policies_child-safety_efforts_koseibouhou_system_39.pdf",
+   "impact": "info",
+   "where": "#system",
+   "note": "12月25日以降に内定・異動が決まった新規従事者にはいとま特例が適用され、従事開始後6月以内に犯罪事実確認を行うこと、12月24日までの内定者を含む施行時現職者はシステム稼働後に分散申請を行う予定であること、認定申請は特別な事情がある場合に個別相談であることを、事業者・従事者向けに説明したものです。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "施行後の新規学校設置者等の事業者情報の登録等、GビズIDの取得及び犯罪事実確認の実施主体について（こ支性第194号）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/1793a109-87b3-479f-8c60-46949bd0da3a/d8fa096b/20261222_policies_child-safety_efforts_koseibouhou_matometouroku_26.pdf",
+   "impact": "info",
+   "where": "#system",
+   "note": "施行後に新しく施設・事業所を設置する事業者などは、事業者情報登録様式をまとめ登録専用アドレス（matome2026@cfa.go.jp）へ提出します。「事業者の名称」「GビズID」「法人番号」が変わったときは事業者情報変更届を提出し、学校設置者等でなくなったときは廃止を報告し、30日が経過する日までに犯罪事実確認記録等を廃棄・消去します。まとめ登録のページでは、登録内容の確認で連絡する照会窓口の電話番号が12月25日から下4桁「1179」の番号に変わると案内されています。"
+  },
   {
    "date": "2026-12-22",
    "src": "その他",
@@ -550,77 +613,10 @@
    "impact": "done",
    "note": "説明資料は全会場共通のPDF。福岡から参加できる国の説明会は、11月6日のオンライン配信だけになりました",
    "where": "#events"
-  },
-  {
-   "date": "2026-10-07",
-   "src": "国",
-   "title": "対応ルールのひな型を更新",
-   "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/hinagata",
-   "impact": "done",
-   "note": "フロー図（PPT）とあわせて掲載",
-   "where": "#docs"
-  },
-  {
-   "date": "2026-10-01",
-   "src": "国",
-   "title": "監督等指針を策定",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/d03e3f90/20261001_policies_child-safety_efforts_koseibouhou_102.pdf",
-   "impact": "done",
-   "note": "こども家庭庁と所轄庁の監督の分担",
-   "where": "#supervision"
-  },
-  {
-   "date": "2026-10-01",
-   "src": "国",
-   "title": "情報セキュリティの専門家への無料相談を開始",
-   "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/security-specialist",
-   "impact": "done",
-   "note": "従業員100人以下の民間事業者。1事業者1時間まで",
-   "where": "#info"
-  },
-  {
-   "date": "2026-09-29",
-   "src": "国",
-   "title": "Q&Aを改訂（9月29日版）",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/379c2e9b/20260929_policies_child-safety_efforts_koseibouhou_100.pdf",
-   "impact": "done",
-   "note": "この資料のQ&Aの根拠はこの版",
-   "where": "#qa"
-  },
-  {
-   "date": "2026-09-29",
-   "src": "国",
-   "title": "戸籍関係事務について（こ支性第128号）",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/d4ac9164/20260929_policies_child-safety_efforts_koseibouhou_92.pdf",
-   "impact": "done",
-   "note": "",
-   "where": "#system"
-  },
-  {
-   "date": "2026-09-24",
-   "src": "自治体",
-   "title": "福岡県が全国説明会の資料を掲載（保育所・認定こども園・児童館向けページ）",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/kodomoseibouryokubousihou.html",
-   "impact": "done",
-   "note": "報告ルール・対応ルールを県で一部編集した参考例もこのページに",
-   "where": "#docs"
-  },
-  {
-   "date": "2026-09-18",
-   "src": "国",
-   "title": "Q&Aを改訂（研修の扱いなどを追加）",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/bd3ee897/20260918_policies_child-safety_efforts_koseibouhou_90.pdf",
-   "impact": "done",
-   "note": "9月29日にも改訂。最新は9月29日版",
-   "where": "#qa"
   }
  ],
- "eventsFocus": {
-  "until": "2026-12-25",
-  "title": "12月22日15時から、国の説明会をYouTubeで視聴できます",
-  "body": "こども家庭庁が、システムを当面運用しないことに伴う代替方策等の説明会（12月22日15時から16時）をYouTubeでライブ配信します。事前の参加登録は不要で、福岡からも視聴できます。内容は代替運用の内容と、それに伴う事業者の手続等です。説明資料は当日、アーカイブ動画は年内を目途に、代替方策等のページに掲載される予定です。11月6日の東京会場のアーカイブ動画と説明資料3点（11月6日時点の内容）も説明会のページで見られます。"
- },
- "eventsLocalNote": "福岡県・福岡市・北九州市が独自に開く事業者向け説明会の告知は、12月15日の確認では見つかっていません。",
+ "eventsFocus": [],
+ "eventsLocalNote": "福岡県・福岡市・北九州市が独自に開く事業者向け説明会の告知は、12月23日の確認では見つかっていません。",
  "events": [
   {
    "start": "2026-03-16T00:00:00+09:00",
@@ -1050,7 +1046,7 @@
    "cap": "視聴人数の制限なし",
    "how": "事前の参加登録・YouTubeのアカウント登録は不要。開始時間に配信URL（https://youtube.com/live/f8cZVUe6zYo）から視聴",
    "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
-   "note": "内容は代替運用の内容と、それに伴う事業者の手続等。説明資料は説明会当日に、アーカイブ動画は年内を目途に、代替方策等のページに掲載予定（12月9日の報道発表）。",
+   "note": "内容は代替運用の内容と、それに伴う事業者の手続等。説明資料は12月22日に代替方策等のページに掲載されました。アーカイブ動画は年内を目途に同じページに掲載予定（12月9日の報道発表）。",
    "featured": true
   },
   {
