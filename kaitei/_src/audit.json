@@ -18,11 +18,11 @@
    "result": "ok"
   },
   "前提:base-chiiki-kubun-genkou-keika": {
-   "checked": "2026-11-21",
+   "checked": "2026-12-23",
    "result": "ok"
   },
   "前提:base-chiiki-kubun-r9-minaoshi": {
-   "checked": "2026-11-20",
+   "checked": "2026-12-23",
    "result": "ok"
   },
   "前提:base-daijin-sessho-r9-kento": {
@@ -50,11 +50,12 @@
    "result": "ok"
   },
   "前提:base-keiei-jittai-chosa-komoku": {
-   "checked": "2026-11-21",
+   "checked": "2026-12-23",
    "result": "ok"
   },
   "前提:base-keiei-jittai-chosa-r8": {
-   "checked": "2026-11-21",
+   "checked": "2026-12-23",
+   "note": "総務大臣の承認の注記は資料のPDF 3ページ（印字の頁2）にある",
    "result": "ok"
   },
   "前提:base-kensho-chosa-r8": {
