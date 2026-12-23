@@ -83,6 +83,13 @@
    "note": "12月22日時点版の代替運用の全体像②",
    "quote": "来年４月から開始することとしていたが、基本的にシステム運用開始後に分散申請を開始。",
    "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "match": "規程そのものの提出は求められず",
+   "note": "代替方策（骨子）12月22日時点版 別紙8(2)",
+   "quote": "情報管理規程そのものの提出は求めず、当面は、適切に情報管理を行うこと等を誓約する文書等の提出を求めることとする。具体的には、以下の誓約事項が「犯罪事実確認書交付申請書様式」に記載されているため、チェックを付して提出すること。",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf"
   }
  ],
  "units": {
@@ -406,7 +413,8 @@
    "result": "ok"
   },
   "分担:採用・異動のとき": {
-   "checked": "",
+   "checked": "2026-12-24",
+   "note": "12/24 照合。Q&A応用6-28・5-7-2・6-4・6-5・8-20、基礎6-2・6-4（12月18日改訂版）、GL p.124と一致。h8・h10・h11のシステム前提の記述は12/23の updates の todo に記録済みで、構成を含めた書き換えが要る",
    "result": "ok"
   },
   "分担:施行前": {
@@ -464,8 +472,8 @@
    "result": "ok"
   },
   "章:docs": {
-   "checked": "2026-11-02",
-   "note": "11/02 研修資料の更新日を10月28日に（従事者向け研修教材のページ）",
+   "checked": "2026-12-24",
+   "note": "12/24 研修資料の更新日を12月23日に、情報管理規程の提出を代替方策（骨子）12月22日時点版の別紙8に合わせて直した。権限設定表の行は書き換え候補（updates に todo）",
    "result": "fixed"
   },
   "章:employment": {
@@ -510,7 +518,8 @@
    "result": "ok"
   },
   "章:qa": {
-   "checked": "2026-11-02",
+   "checked": "2026-12-24",
+   "note": "12/24 照合。章の導入文のみで事実の記載なし",
    "result": "ok"
   },
   "章:safety": {
@@ -528,8 +537,9 @@
    "result": "fixed"
   },
   "章:sectors": {
-   "checked": "2026-11-02",
-   "result": "ok"
+   "checked": "2026-12-24",
+   "note": "12/24 認定の申請時期を代替方策（骨子）12月22日時点版に合わせて直した。採用の年間スケジュール・対象月の記述は書き換え候補（updates に todo）",
+   "result": "fixed"
   },
   "章:supervision": {
    "checked": "2026-12-12",

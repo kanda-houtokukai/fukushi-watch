@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-23T06:54:00+09:00",
+ "checkedAt": "2026-12-24T06:59:00+09:00",
  "checkedPages": 24,
- "checkNote": "こども家庭庁が、代替運用を前提とした施行ガイドラインと、紙運用による犯罪事実確認の申請方法を公表しました。福岡市のこども性暴力防止法のページは取得できなかったため翌日に確認します。",
+ "checkNote": "こども家庭庁が、12月22日付けの通知（代替方策による施行の留意点、いとま特例の適用、当面の情報管理措置、監督等）を代替方策等のページに掲載し、従事者向けの研修資料・演習資料を12月23日に更新しました。12月22日の説明会のアーカイブ動画も視聴できます。福岡市のこども性暴力防止法のページは取得できなかったため翌日に確認します。",
  "notices": [
   {
    "title": "紙運用による犯罪事実確認の申請方法と、代替運用を前提としたガイドラインが公表されました（12月22日）",
@@ -74,6 +74,78 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-24",
+   "src": "国",
+   "title": "代替方策等に関する自治体・事業者向け説明会（12月22日）のアーカイブ動画",
+   "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+   "impact": "done",
+   "where": "#events",
+   "note": "代替方策等のページが「開催しました」に変わり、YouTubeのライブ配信URL（https://youtube.com/live/f8cZVUe6zYo）からアーカイブ動画を視聴できると案内されています（12月24日に確認）。研修の一覧といつでも見られる動画に載せました。"
+  },
+  {
+   "date": "2026-12-23",
+   "src": "国",
+   "title": "従事者向けの研修資料（PDF）と演習資料（PPT）の更新（12月23日）",
+   "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/jujisya",
+   "impact": "done",
+   "where": "#docs",
+   "note": "研修資料は10月28日版と比べると、語句と誤字の修正（「被害にあったこどもの保護・支援の具体的対応」「細心の注意」など）が中心でした。演習資料の変更箇所はページに明示されていません。規程と書類の章の研修資料の更新日を12月23日に直しました。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "代替方策による施行を迎えるにあたっての留意点及び代替運用を前提としたガイドラインの策定について（こ支性第197号 支援局長通知）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/4745b583/20261223_policies_child-safety_efforts_koseibouhou_system_42.pdf",
+   "impact": "done",
+   "where": "#docs",
+   "note": "代替方策（骨子）12月22日時点版・代替運用ガイドライン・当面の犯罪事実確認の申請などを別添にした通知です。情報管理規程そのものの提出は求めず、交付申請書様式の誓約事項にチェックを付して提出することとされ、認定申請は特別な事情がある場合の個別相談を除き、交付申請機能の運用開始時期を目途に受付開始とされました。規程と書類の章の情報管理規程の行と、事業別の章の認定の手順を直しました。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "いとま特例の適用について（こ支性第193号 こども家庭庁長官通知）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/ba18b623/20261223_policies_child-safety_efforts_koseibouhou_system_52.pdf",
+   "impact": "info",
+   "where": "#timing",
+   "note": "システムでの運用を当面行わないこととしたことを、施行規則6条10号・25条9号の「やむを得ないと認める事情」に該当するものとし、12月25日から適用すると通知しました。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "当面の情報管理措置について（こ支性第195号 事務連絡）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/185c9021/20261223_policies_child-safety_efforts_koseibouhou_system_53.pdf",
+   "impact": "info",
+   "where": "#info",
+   "note": "紙の犯罪事実確認書は、受領したら取扱記録を作り、施錠できる場所に保管し、持ち運びはやむを得ない場合だけにし、復元できない方法で廃棄して記録するよう求めています。全体像は代替運用ガイドラインと別紙14〜16（情報管理規程ひな型④〜⑥）を参照するとされています。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "こども家庭庁が行う監督等について（12月22日 事務連絡）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/f803f69b/20261223_policies_child-safety_efforts_koseibouhou_system_57.pdf",
+   "impact": "info",
+   "where": "#supervision",
+   "note": "システムが運用できなくなったことは対象事業者の責任ではないことを踏まえ、こども家庭庁の監督等は個別の状況に応じて適切に対応するとしています。各業法に基づく所轄庁の監督については、各施設・事業の所管課から周知される予定です。"
+  },
+  {
+   "date": "2026-12-22",
+   "src": "国",
+   "title": "日本行政書士会連合会との連携協定（12月21日締結）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/95439c6e/20261223_policies_child-safety_efforts_koseibouhou_system_51.pdf",
+   "impact": "info",
+   "where": "#system",
+   "note": "こども家庭庁と日本行政書士会連合会が12月21日に連携協定を結びました。行政書士会連合会は、事業者・従事者への制度や手続の説明・研修、手続の支援、自治体等と連携した相談会・相談窓口などを行います。"
+  },
+  {
+   "date": "2026-12-24",
+   "src": "その他",
+   "title": "照合で代替運用と食い違った記述（規程と書類の章の権限設定表、事業別の章の採用の年間スケジュールと対象月）",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf",
+   "impact": "todo",
+   "where": "#sectors",
+   "note": "規程と書類の章の「権限設定表 12月中旬の権限設定まで（別紙7）」は代替運用ガイドラインで別紙7を適用しないとされた内容と、事業別の章の「採用の年間スケジュール（施行後）」の逆算例（権限設定・規程のシステム提出・アカウント作成・2月申請）と標準処理期間、対象月の区分と「対象月の情報を共有する」は、新規従事者に当面いとま特例を適用し、分散申請は基本的にシステム運用開始後とした代替方策（骨子）12月22日時点版と合いません。項目の組み立てを変える必要があるため書き換え候補です。"
+  },
   {
    "date": "2026-12-23",
    "src": "その他",
@@ -541,78 +613,6 @@
    "impact": "todo",
    "note": "犯歴閲覧権者（任意）は、事業者内に複数の施設・事業所がある場合に必要に応じて設置するとされ、想定される役職例は施設・事業所の長（施設長・園長など）です。",
    "where": "#system"
-  },
-  {
-   "date": "2026-09-02",
-   "src": "国",
-   "title": "施行ガイドライン 図表25：防止措置（法6条）も法律上の措置",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/abc50df0/20260901_policies_child-safety_efforts_koseibouhou_72.pdf",
-   "impact": "todo",
-   "note": "図表25は、児童対象性暴力等が疑われる場合等に講ずべき措置として、防止措置（法第6条）・調査（法第7条第1項）・保護及び支援（法第7条第2項）を挙げています。",
-   "where": "#safety"
-  },
-  {
-   "date": "2026-10-29",
-   "src": "国",
-   "title": "事業者向け解説資料（応用編）「被害を受けた疑いのあるこども以外の保護者とのコミュニケーション」（PDF）を更新",
-   "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/jigyousya",
-   "impact": "info",
-   "note": "弁護士・心理職、事業者向けの応用編の資料で、変更箇所はページに明示されていません。保護者対応の研修や手順づくりに使う場合は10月29日版を取得してください",
-   "where": "#incident"
-  },
-  {
-   "date": "2026-10-28",
-   "src": "国",
-   "title": "従事者向け研修資料（PDF）を再び更新",
-   "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/jujisya",
-   "impact": "info",
-   "note": "10月26日に続く更新で、変更箇所は資料に明示されていません。研修で配る前に10月28日版を取得してください",
-   "where": "#safety"
-  },
-  {
-   "date": "2026-10-26",
-   "src": "国",
-   "title": "従事者向け研修資料（PDF）を更新",
-   "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/jujisya",
-   "impact": "info",
-   "note": "変更箇所は資料に明示されていません。研修で使う前に最新版を取得してください",
-   "where": "#safety"
-  },
-  {
-   "date": "2026-10-23",
-   "src": "国",
-   "title": "義務事業者用準備ガイド Ver.1.2",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/51c45b26/20261023_policies_child-safety_efforts_koseibouhou_106.pdf",
-   "impact": "done",
-   "note": "施行時点で未実施なら法違反になる3項目（報告・対応ルール、相談体制、情報管理規程）を明示",
-   "where": "#now"
-  },
-  {
-   "date": "2026-10-23",
-   "src": "国",
-   "title": "自治体あての通知「こども性暴力防止法の施行に向けたお願い」",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/fec451cc/20261023_policies_child-safety_efforts_koseibouhou_109.pdf",
-   "impact": "info",
-   "note": "自治体に、法に基づく研修の企画と民間事業者への参加の呼びかけを依頼。県や市の研修が告知されたら研修・説明会に載せます",
-   "where": "#events"
-  },
-  {
-   "date": "2026-10-21",
-   "src": "国",
-   "title": "弁護士向け・心理職向けの解説資料",
-   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3e5497ff/20261021_policies_child-safety_efforts_koseibouhou_104.pdf",
-   "impact": "info",
-   "note": "専門職向け。心理職向けは https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/65be32e8/20261021_policies_child-safety_efforts_koseibouhou_105.pdf",
-   "where": "#sources"
-  },
-  {
-   "date": "2026-10-15",
-   "src": "研修",
-   "title": "全国説明会 福岡会場が終了",
-   "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/information-session-r8",
-   "impact": "done",
-   "note": "説明資料は全会場共通のPDF。福岡から参加できる国の説明会は、11月6日のオンライン配信だけになりました",
-   "where": "#events"
   }
  ],
  "eventsFocus": [],
@@ -1046,7 +1046,7 @@
    "cap": "視聴人数の制限なし",
    "how": "事前の参加登録・YouTubeのアカウント登録は不要。開始時間に配信URL（https://youtube.com/live/f8cZVUe6zYo）から視聴",
    "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
-   "note": "内容は代替運用の内容と、それに伴う事業者の手続等。説明資料は12月22日に代替方策等のページに掲載されました。アーカイブ動画は年内を目途に同じページに掲載予定（12月9日の報道発表）。",
+   "note": "内容は代替運用の内容と、それに伴う事業者の手続等。説明資料は12月22日に代替方策等のページに掲載されました。アーカイブ動画は配信URL（https://youtube.com/live/f8cZVUe6zYo）から視聴できます。",
    "featured": true
   },
   {
@@ -1131,6 +1131,12 @@
  "library": [
   {
    "kind": "official",
+   "title": "代替方策等に関する自治体・事業者向け説明会（12月22日）アーカイブ",
+   "note": "代替運用の内容と事業者の手続等。説明資料は代替方策等のページ",
+   "url": "https://youtube.com/live/f8cZVUe6zYo"
+  },
+  {
+   "kind": "official",
    "title": "従事者向け 標準研修動画（再生リスト・約90分）",
    "note": "法定研修は原則これを使う。英語字幕版あり",
    "url": "https://www.youtube.com/playlist?list=PLlQ7HtehdR3Lw0MnIF2kMrT-MrxcABcQr"
@@ -1144,7 +1150,7 @@
   {
    "kind": "official",
    "title": "従事者向け研修教材ページ（研修資料・演習資料・確認テスト・手引き・記録様式）",
-   "note": "研修資料は10月28日更新",
+   "note": "研修資料・演習資料は12月23日更新",
    "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/jujisya"
   },
   {
