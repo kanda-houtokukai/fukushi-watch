@@ -1,26 +1,6 @@
 {
- "updatedAt": "2026-12-22T22:25:40.974Z",
+ "updatedAt": "2026-12-23T22:09:47.459Z",
  "items": [
-  {
-   "hash": "86d7735043e6b458",
-   "source": "福祉・介護研修センター 新着",
-   "sourceKind": "org",
-   "via": "info",
-   "title": "アンガーマネジメント研修",
-   "url": "https://fuku-shakyo-kenshu.jp/info/%e3%82%a2%e3%83%b3%e3%82%ac%e3%83%bc%e3%83%9e%e3%83%8d%e3%82%b8%e3%83%a1%e3%83%b3%e3%83%88%e7%a0%94%e4%bf%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
-   "deadline": "2026-11-13",
-   "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 申込締切 2026-11-13",
-   "heldDates": [
-    "2026-12-17"
-   ],
-   "openFrom": null,
-   "fields": [
-    "共通"
-   ],
-   "kind": "テーマ別",
-   "expireOn": "2027-02-13"
-  },
   {
    "hash": "d34e28d4ca015889",
    "source": "福岡県（介護・高齢者福祉）",
@@ -214,6 +194,23 @@
    "expireOn": "2027-04-14"
   },
   {
+   "hash": "96c73eb4239a16fa",
+   "source": "福祉・介護研修センター 年間予定表",
+   "sourceKind": "org",
+   "via": "schedule",
+   "title": "説明力向上研修",
+   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/02-1-開催要綱説明力.pdf",
+   "deadline": "2027-01-23",
+   "deadlineType": "date",
+   "deadlineRaw": "一覧の申込終了日より A日程1月23日 B日程 2月 5日",
+   "openFrom": "2026-12-24",
+   "fields": [
+    "共通"
+   ],
+   "kind": "テーマ別",
+   "expireOn": "2027-04-23"
+  },
+  {
    "hash": "6a1740a8bfc1c6a2",
    "source": "福岡県介護福祉士会",
    "sourceKind": "org",
@@ -260,6 +257,23 @@
    ],
    "outlineUrl": "https://www.f-kaigo.jp/upimg/b6ae41f14638c1.pdf",
    "keepUntilHeld": true
+  },
+  {
+   "hash": "d48d1317a2253c10",
+   "source": "福祉・介護研修センター 年間予定表",
+   "sourceKind": "org",
+   "via": "schedule",
+   "title": "業務目標の設定・管理・達成研修",
+   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/02-1-開催要綱業務目標.pdf",
+   "deadline": "2027-01-28",
+   "deadlineType": "date",
+   "deadlineRaw": "一覧の申込終了日より 1月28日",
+   "openFrom": "2026-12-24",
+   "fields": [
+    "共通"
+   ],
+   "kind": "テーマ別",
+   "expireOn": "2027-04-28"
   },
   {
    "hash": "5794f7e33d79f7b8",
@@ -553,25 +567,6 @@
    "expireOn": "2027-07-01"
   },
   {
-   "hash": "2bd9cb946de3e713",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "説明力向上研修",
-   "url": "https://fuku-shakyo-kenshu.jp/schedule-r8/#link1",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "A:2月3日開催予定 B:2月24日開催予定",
-   "openFrom": null,
-   "fields": [
-    "共通"
-   ],
-   "kind": "テーマ別",
-   "preOpenNote": "1月~2月開催予定",
-   "preOpenSort": "2027-01",
-   "expireOn": "2027-03-31"
-  },
-  {
    "hash": "6ebeb05fc3be6f41",
    "source": "福岡県介護福祉士会",
    "sourceKind": "org",
@@ -813,25 +808,6 @@
    "outlineUrl": "https://www.f-kaigo.jp/upimg/z6a69888d4cdc8.pdf"
   },
   {
-   "hash": "62ed1896626b44dd",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "業務目標の設定・管理・達成研修",
-   "url": "https://fuku-shakyo-kenshu.jp/schedule-r8/#link1",
-   "deadline": null,
-   "deadlineType": "unknown",
-   "deadlineRaw": "2月10日開催予定",
-   "openFrom": null,
-   "fields": [
-    "共通"
-   ],
-   "kind": "テーマ別",
-   "preOpenNote": "2月開催予定",
-   "preOpenSort": "2027-02",
-   "expireOn": "2027-03-31"
-  },
-  {
    "hash": "640e4a97d41c3304",
    "source": "福祉・介護研修センター 年間予定表",
    "sourceKind": "org",
@@ -979,5 +955,5 @@
    "kind": "テーマ別"
   }
  ],
- "lastFetchDate": "2026-12-23"
+ "lastFetchDate": "2026-12-24"
 }

@@ -1,6 +1,70 @@
 {
- "updatedAt": "2026-12-22T22:24:01.051Z",
+ "updatedAt": "2026-12-23T22:08:15.231Z",
  "items": [
+  {
+   "hash": "32ec586ee5024205",
+   "source": "全社協 福祉の助成情報",
+   "sourceKind": "org",
+   "funder": "大和証券グループ",
+   "title": "NPO組織基盤助成 ボランティア推進プログラム（子ども関係）",
+   "url": "https://www.shakyo.or.jp/guide/sponsor/p/261224daiwaG.html",
+   "postedAt": "2026-12-24",
+   "deadline": "2027-01-06",
+   "deadlineType": "date",
+   "deadlineRaw": "2027年1月6日",
+   "summary": "子どもを取り巻く諸課題に取り組む民間非営利団体を対象に、ボランティア活動を効果的に進めるための組織基盤づくりを支援します。",
+   "fields": [
+    "児童"
+   ],
+   "uses": [
+    "人材・研修"
+   ],
+   "applicants": [
+    "社会福祉法人",
+    "NPO・公益法人"
+   ],
+   "amount": "1団体あたり100万円",
+   "conditions": [
+    {
+     "axis": "設立・活動年数",
+     "quote": "原則、活動実績:2年以上、年間予算規模:500万円以上、継続的に活動するボランティア5名以上 等"
+    },
+    {
+     "axis": "主体の付帯条件",
+     "quote": "申請方法はWeb申請によります。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "法人格を持つ子ども支援の団体(NPO法人、社会福祉法人など非営利団体)"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "ボランティアが意欲的に参画し、継続的に関わりたいと思える環境を整備するための取り組み全般"
+    }
+   ],
+   "conditionsUrl": "https://www.shakyo.or.jp/guide/sponsor/p/261224daiwaG.html"
+  },
+  {
+   "hash": "3de97c6feb6d5a13",
+   "source": "全国社会福祉協議会",
+   "sourceKind": "",
+   "funder": "全国社会福祉協議会",
+   "title": "大和証券グループ「NPO組織基盤助成 ボランティア推進プログラム」（子ども）",
+   "url": "https://www.shakyo.or.jp/guide/sponsor/p/261224daiwaG.html",
+   "postedAt": "2026-12-24",
+   "deadline": "2027-01-06",
+   "deadlineType": "date",
+   "deadlineRaw": "申請期限 2027-01-06",
+   "fields": [
+    "共通"
+   ],
+   "summary": "",
+   "uses": [],
+   "applicants": [],
+   "amount": "",
+   "conditions": [],
+   "via": "goryu"
+  },
   {
    "hash": "e1c1c8eda19a2e41",
    "source": "全社協 福祉の助成情報",
@@ -574,6 +638,68 @@
    "conditions": []
   },
   {
+   "hash": "d5111841c493ef1b",
+   "source": "全社協 福祉の助成情報",
+   "sourceKind": "org",
+   "funder": "洲崎福祉財団",
+   "title": "一般助成（障害者関係／東日本・熊本県）",
+   "url": "https://www.shakyo.or.jp/guide/sponsor/p/261224susaki.html",
+   "postedAt": "2026-12-24",
+   "deadline": "2027-02-13",
+   "deadlineType": "date",
+   "deadlineRaw": "2027年2月13日",
+   "summary": "障害児・者の自立と福祉向上のための活動や支援事業を行う、非営利団体や難病患者会等を対象とした助成です。",
+   "fields": [
+    "児童",
+    "障害"
+   ],
+   "uses": [
+    "設備・改修",
+    "機器・用具",
+    "車両"
+   ],
+   "applicants": [
+    "NPO・公益法人",
+    "任意団体"
+   ],
+   "amount": "総額5,000万円（1件あたりの上限額は対象種別により異なる）",
+   "conditions": [
+    {
+     "axis": "所在地",
+     "quote": "本店所在地が、東日本エリア(愛知県・岐阜県・福井県以東)に所在。"
+    },
+    {
+     "axis": "所在地",
+     "quote": "熊本県に所在する団体も申請可。"
+    },
+    {
+     "axis": "設立・活動年数",
+     "quote": "難病患者会については、法人格の有無や活動年数等は不問。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "障害児・者の自立と福祉向上を目的とした各種活動"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "障害児・者に対する自助・自立の支援事業"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "1営利を目的としない団体。法人格がない任意団体は、条件によります。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "上記「対象団体」1または2を満たし、かつ2026年熊本地震による直接的・間接的な被災等があった団体、地域における障害児・者の日常生活・社会生活の再建に取り組んでいる団体。"
+    },
+    {
+     "axis": "その他の対象限定",
+     "quote": "車両購入(福祉車両・一般車両)、物品購入、施設工事、その他"
+    }
+   ],
+   "conditionsUrl": "https://www.shakyo.or.jp/guide/sponsor/p/261224susaki.html"
+  },
+  {
    "hash": "df7b0b60567b9e6f",
    "source": "助成財団センター 助成金募集ニュース",
    "sourceKind": "org",
@@ -1015,5 +1141,5 @@
    "conditionsUrl": "https://www.jfc.or.jp/news_subsidy/%e7%ac%ac65%e5%9b%9e2027%e5%b9%b4%e5%ba%a6%e5%ad%a6%e8%a1%93%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e3%80%80%e2%89%aa%e5%85%b1%e5%90%8c%e7%a0%94%e7%a9%b6%e5%a5%a8%e5%8a%b1%e9%87%91%e2%89%ab/"
   }
  ],
- "lastFetchDate": "2026-12-23"
+ "lastFetchDate": "2026-12-24"
 }
