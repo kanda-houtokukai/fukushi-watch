@@ -103,19 +103,20 @@
    "result": "ok"
   },
   "前提:base-r6-kadai-04-chiikisa": {
-   "checked": "2026-11-22",
-   "result": "ok"
+   "checked": "2026-12-25",
+   "note": "12/25 第52回資料１ p.14 の引用に原文どおり読点を補う",
+   "result": "fixed"
   },
   "前提:base-r6-kadai-05-soudan-comm": {
-   "checked": "2026-11-23",
+   "checked": "2026-12-25",
    "result": "ok"
   },
   "前提:base-r6-kadai-06-jido-shitsu": {
-   "checked": "2026-11-23",
+   "checked": "2026-12-25",
    "result": "ok"
   },
   "前提:base-r6-kadai-07-kohei-koritsu": {
-   "checked": "2026-11-23",
+   "checked": "2026-12-25",
    "result": "ok"
   },
   "前提:base-r6-kadai-08-shogu-jittai": {
