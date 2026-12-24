@@ -1,94 +1,25 @@
 {
- "updatedAt": "2026-12-23T22:09:47.459Z",
+ "updatedAt": "2026-12-24T22:09:13.065Z",
  "items": [
   {
-   "hash": "d34e28d4ca015889",
-   "source": "福岡県（介護・高齢者福祉）",
-   "sourceKind": "",
-   "via": "goryu",
-   "title": "令和８年度介護支援専門員実務研修受講試験の実施結果",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/keamaneshikenkekka.html",
-   "deadline": "2026-12-24",
-   "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 提供期間 2026-12-24",
-   "openFrom": null,
-   "fields": [
-    "高齢"
-   ],
-   "kind": "資格要件",
-   "expireOn": "2027-03-24"
-  },
-  {
-   "hash": "b3abfb21a2014ae2",
-   "source": "福祉・介護研修センター 年間予定表",
+   "hash": "8601c55bc3f31a2c",
+   "source": "福祉・介護研修センター 新着",
    "sourceKind": "org",
-   "via": "schedule",
-   "title": "小規模多機能型サービス等計画作成担当者研修 2回目",
-   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/【計画作成②】開催要綱.pdf",
-   "deadline": "2026-12-24",
-   "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 市町村介護保険担当課への締切 12月24日",
-   "openFrom": "2026-12-01",
-   "fields": [
-    "高齢"
-   ],
-   "kind": "資格要件",
-   "expireOn": "2027-03-24"
-  },
-  {
-   "hash": "3e2b75a846a6a71a",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
+   "via": "info",
    "title": "接遇マナー向上研修",
    "url": "https://fuku-shakyo-kenshu.jp/info/%e6%8e%a5%e9%81%87%e3%83%9e%e3%83%8a%e3%83%bc%e5%90%91%e4%b8%8a%e7%a0%94%e4%bf%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
    "deadline": "2026-12-24",
    "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 12月24日",
-   "openFrom": "2026-11-01",
+   "deadlineRaw": "一覧の申込終了日より 申込締切 2026-12-24",
+   "heldDates": [
+    "2027-01-27"
+   ],
+   "heldNote": "A日程は受講定員に達したため、申込を締め切りました",
+   "openFrom": null,
    "fields": [
     "共通"
    ],
    "kind": "テーマ別",
-   "expireOn": "2027-03-24",
-   "heldDates": [
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "heldNote": "A日程は受講定員に達したため、申込を締め切りました"
-  },
-  {
-   "hash": "3507ed337152b26f",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "認知症対応型サービス事業管理者研修 2回目",
-   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/【管理者②】開催要綱.pdf",
-   "deadline": "2026-12-24",
-   "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 市町村介護保険担当課への締切 12月24日",
-   "openFrom": "2026-12-01",
-   "fields": [
-    "高齢"
-   ],
-   "kind": "資格要件",
-   "expireOn": "2027-03-24"
-  },
-  {
-   "hash": "96b81545c17707d3",
-   "source": "福祉・介護研修センター 年間予定表",
-   "sourceKind": "org",
-   "via": "schedule",
-   "title": "認知症対応型サービス事業開設者研修 2回目",
-   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/【開設者②】開催要綱.pdf",
-   "deadline": "2026-12-24",
-   "deadlineType": "date",
-   "deadlineRaw": "一覧の申込終了日より 市町村介護保険担当課への締切 12月24日",
-   "openFrom": "2026-12-01",
-   "fields": [
-    "高齢"
-   ],
-   "kind": "資格要件",
    "expireOn": "2027-03-24"
   },
   {
@@ -97,7 +28,7 @@
    "sourceKind": "org",
    "via": "schedule",
    "title": "ファシリテーション技術向上研修",
-   "url": "https://fuku-shakyo-kenshu.jp/info/%e3%83%95%e3%82%a1%e3%82%b7%e3%83%aa%e3%83%86%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e6%8a%80%e8%a1%93%e5%90%91%e4%b8%8a%e7%a0%94%e4%bf%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/11/開催要綱（ファシリ）.pdf",
    "deadline": "2027-01-06",
    "deadlineType": "date",
    "deadlineRaw": "一覧の申込終了日より 1月6日",
@@ -199,7 +130,7 @@
    "sourceKind": "org",
    "via": "schedule",
    "title": "説明力向上研修",
-   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/02-1-開催要綱説明力.pdf",
+   "url": "https://fuku-shakyo-kenshu.jp/info/%e8%aa%ac%e6%98%8e%e5%8a%9b%e5%90%91%e4%b8%8a%e7%a0%94%e4%bf%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
    "deadline": "2027-01-23",
    "deadlineType": "date",
    "deadlineRaw": "一覧の申込終了日より A日程1月23日 B日程 2月 5日",
@@ -208,7 +139,10 @@
     "共通"
    ],
    "kind": "テーマ別",
-   "expireOn": "2027-04-23"
+   "expireOn": "2027-04-23",
+   "heldDates": [
+    "2027-02-24"
+   ]
   },
   {
    "hash": "6a1740a8bfc1c6a2",
@@ -264,7 +198,7 @@
    "sourceKind": "org",
    "via": "schedule",
    "title": "業務目標の設定・管理・達成研修",
-   "url": "https://fuku-shakyo-kenshu.jp/wp-content/uploads/2026/12/02-1-開催要綱業務目標.pdf",
+   "url": "https://fuku-shakyo-kenshu.jp/info/%e6%a5%ad%e5%8b%99%e7%9b%ae%e6%a8%99%e3%81%ae%e8%a8%ad%e5%ae%9a%e3%83%bb%e7%ae%a1%e7%90%86%e3%83%bb%e9%81%94%e6%88%90%e7%a0%94%e4%bf%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
    "deadline": "2027-01-28",
    "deadlineType": "date",
    "deadlineRaw": "一覧の申込終了日より 1月28日",
@@ -273,7 +207,10 @@
     "共通"
    ],
    "kind": "テーマ別",
-   "expireOn": "2027-04-28"
+   "expireOn": "2027-04-28",
+   "heldDates": [
+    "2027-02-10"
+   ]
   },
   {
    "hash": "5794f7e33d79f7b8",
@@ -955,5 +892,5 @@
    "kind": "テーマ別"
   }
  ],
- "lastFetchDate": "2026-12-24"
+ "lastFetchDate": "2026-12-25"
 }
