@@ -1,67 +1,7 @@
 {
- "updatedAt": "2026-12-24T22:07:04.256Z",
- "lastFetchDate": "2026-12-25",
+ "updatedAt": "2026-12-25T22:01:54.922Z",
+ "lastFetchDate": "2026-12-26",
  "items": [
-  {
-   "hash": "dd54f2f918240ec1",
-   "day": "2026-09-15",
-   "source": "福岡県（子ども・青少年）",
-   "title": "こども性暴力防止法について",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/kodomoseibouryokubousihou.html",
-   "deadline": "2026-12-25",
-   "label": "施行日",
-   "quote": "義務対象事業者(保育所、認定こども園、児童館)の皆様へ こども性暴力防止法の施行(令和8年(2026年)12月25日)までに、以下の事項の対応が必ず必要となります。"
-  },
-  {
-   "hash": "0a1582cde609ada4",
-   "day": "2026-09-19",
-   "source": "福岡県（子ども・青少年）",
-   "title": "こども性暴力防止法について（保育所、認定こども園、児童館）の皆様へ",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/kodomoseibouryokubousihou.html",
-   "deadline": "2026-12-25",
-   "label": "施行日",
-   "quote": "こども性暴力防止法の施行(令和8年(2026年)12月25日)までに、以下の事項の対応が必ず必要となります。"
-  },
-  {
-   "hash": "32c58b03c10202fc",
-   "day": "2026-11-10",
-   "source": "こども家庭庁",
-   "title": "こども性暴力防止法施行準備検討会（第14回）の会議資料を掲載しました",
-   "url": "https://www.cfa.go.jp/councils/koseibo-jumbi/232a9d87",
-   "deadline": "2026-12-25",
-   "label": "制度の適用開始日",
-   "quote": "【参考資料1】 こども性暴力防止法施行(12月25日)に向けた義務事業者用準備ガイド Ver.1.2(PDF/6.4MB)"
-  },
-  {
-   "hash": "096f412849f993db",
-   "day": "2026-11-17",
-   "source": "福岡県（子ども・青少年）",
-   "title": "こども性暴力防止法について",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/kodomoseibouryokuboushihou.html",
-   "deadline": "2026-12-25",
-   "label": "法律の施行日（対応期日）",
-   "quote": "法律の施行(令和8年(2026年)12月25日)までに対応すべき事項がありますので、以下の資料をご参照、ご活用の上、早期のご対応をお願いします。"
-  },
-  {
-   "hash": "8eb10db6348b5565",
-   "day": "2026-12-04",
-   "source": "福岡県（子ども・青少年）",
-   "title": "こども性暴力防止法について（保育所、認定こども園、児童館の皆様へ）",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/kodomoseibouryokubousihou.html",
-   "deadline": "2026-12-25",
-   "label": "施行日",
-   "quote": "こども性暴力防止法の施行(令和8年(2026年)12月25日)までに、以下の事項の対応が必ず必要となります。"
-  },
-  {
-   "hash": "cbe1c9d24f0b5f18",
-   "day": "2026-12-25",
-   "source": "厚生労働省",
-   "title": "第282回社会保障審議会介護給付費分科会（Web会議）を開催します",
-   "url": "https://www.mhlw.go.jp/stf/newpage_78247.html",
-   "deadline": "2026-12-25",
-   "label": "申込期限",
-   "quote": "として、12月25日(金)10時までにお申し込みいただくようお願い申し上げます。"
-  },
   {
    "hash": "60a4860d32f4bcbb",
    "day": "2026-11-14",
@@ -131,6 +71,16 @@
    "deadline": "2027-01-06",
    "label": "申請期限",
    "quote": "申請期限、 方法 2027年1月6日(水曜)正午 申請方法はWeb申請によります。"
+  },
+  {
+   "hash": "2c3c9fcec7f1e95e",
+   "day": "2026-12-26",
+   "source": "厚生労働省",
+   "title": "第45回労働政策審議会労働政策基本部会を開催します",
+   "url": "https://www.mhlw.go.jp/stf/newpage_78262.html",
+   "deadline": "2027-01-06",
+   "label": "傍聴申込締切",
+   "quote": "締め切りは1月6日(水)18時00分必着です。"
   },
   {
    "hash": "ab072a9f7f8d97be",
