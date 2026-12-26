@@ -1,7 +1,7 @@
 {
   "sources": {
     "こども家庭庁": {
-      "lastCrawled": "2026-12-25T21:59:38.550Z",
+      "lastCrawled": "2026-12-26T20:59:18.131Z",
       "items": [
         {
           "hash": "84e804d4ba3334d7",
@@ -2106,7 +2106,7 @@
       ]
     },
     "厚生労働省": {
-      "lastCrawled": "2026-12-25T21:59:38.859Z",
+      "lastCrawled": "2026-12-26T20:59:18.560Z",
       "items": [
         {
           "hash": "e3670dde31986805",
@@ -6745,7 +6745,7 @@
       ]
     },
     "WAM NET": {
-      "lastCrawled": "2026-12-25T21:59:39.920Z",
+      "lastCrawled": "2026-12-26T20:59:19.553Z",
       "items": [
         {
           "hash": "d06c981022546c56",
@@ -8850,7 +8850,7 @@
       ]
     },
     "福岡県（障がい福祉）": {
-      "lastCrawled": "2026-12-25T21:59:40.835Z",
+      "lastCrawled": "2026-12-26T20:59:20.623Z",
       "items": [
         {
           "hash": "b75fde4849a90ae0",
@@ -9345,7 +9345,7 @@
       ]
     },
     "福岡県（子ども・青少年）": {
-      "lastCrawled": "2026-12-25T21:59:41.098Z",
+      "lastCrawled": "2026-12-26T20:59:20.963Z",
       "items": [
         {
           "hash": "57674ef3904c8e41",
@@ -10398,8 +10398,22 @@
       ]
     },
     "介護ニュースJoint": {
-      "lastCrawled": "2026-12-25T21:59:42.469Z",
+      "lastCrawled": "2026-12-26T20:59:22.115Z",
       "items": [
+        {
+          "hash": "85a563fd03ab42b9",
+          "title": "介護保険の財源、審議会で公費割合の議論を求める声相次ぐ 抜本見直しを訴える委員も",
+          "url": "https://www.joint-kaigo.com/articles/51578/",
+          "date": "2026-12-26",
+          "category": "政府与党"
+        },
+        {
+          "hash": "7a07e56985605024",
+          "title": "居宅介護支援、処遇改善加算を基本報酬に丸ごと取り込み 2区分に再編 未算定のままなら減算に 来年度改定",
+          "url": "https://www.joint-kaigo.com/articles/51568/",
+          "date": "2026-12-26",
+          "category": "介護保険"
+        },
         {
           "hash": "cb0c73050637d364",
           "title": "介護職員数、215万人台を回復 前年比2.6万人増 厚労省",
@@ -10412,7 +10426,7 @@
           "title": "介護保険の負担の見直し、審議会が意見書を決定 高齢者の保険料段階を細分化 2割負担の対象も拡大",
           "url": "https://www.joint-kaigo.com/articles/51543/",
           "date": "2026-12-25",
-          "category": "政府与党"
+          "category": "自治体"
         },
         {
           "hash": "67ee9f6491f8572d",
@@ -10426,7 +10440,7 @@
           "title": "介護職と全産業の賃金差、最大で月7500円縮小へ なお7万円超の開き 来年度 厚労省見込み",
           "url": "https://www.joint-kaigo.com/articles/51525/",
           "date": "2026-12-25",
-          "category": "介護保険"
+          "category": "福祉用具"
         },
         {
           "hash": "81ec425de723e127",
@@ -10440,7 +10454,7 @@
           "title": "【石山麗子】2割負担の対象拡大、決着の先に残る課題 応能負担はどうあるべきか",
           "url": "https://www.joint-kaigo.com/articles/51505/",
           "date": "2026-12-24",
-          "category": "介護保険"
+          "category": "超高齢化"
         },
         {
           "hash": "9de9e2225c3d23c1",
@@ -12485,25 +12499,11 @@
           "url": "https://www.joint-kaigo.com/articles/48026/",
           "date": "2026-08-08",
           "category": "超高齢化"
-        },
-        {
-          "hash": "feb126d5f8d67699",
-          "title": "デイサービスの事業所数、4年連続減 通常規模・大規模も減少続く＝厚労省統計",
-          "url": "https://www.joint-kaigo.com/articles/48013/",
-          "date": "2026-08-06",
-          "category": "超高齢化"
-        },
-        {
-          "hash": "8f626d976fcc4208",
-          "title": "登録施設介護支援の報酬、審議会で居宅の踏襲を求める声相次ぐ 同一建物減算は意見分かれる＝介護給付費分科会",
-          "url": "https://www.joint-kaigo.com/articles/48003/",
-          "date": "2026-08-06",
-          "category": "福祉用具"
         }
       ]
     },
     "福岡県（介護・高齢者福祉）": {
-      "lastCrawled": "2026-12-25T21:59:41.354Z",
+      "lastCrawled": "2026-12-26T20:59:21.288Z",
       "items": [
         {
           "hash": "55643bfc6d5a1193",
@@ -13460,7 +13460,7 @@
       ]
     },
     "全国社会福祉協議会": {
-      "lastCrawled": "2026-12-25T21:59:43.173Z",
+      "lastCrawled": "2026-12-26T20:59:22.788Z",
       "items": [
         {
           "hash": "ce514de6590d1c6b",
@@ -14089,7 +14089,7 @@
     }
   },
   "preferredModel": "gemini-3.5-flash-lite",
-  "lastSentDate": "2026-12-26",
-  "lastRunAt": "2026-12-26T03:09:20.149Z",
-  "lastCrawlDate": "2026-12-26"
+  "lastSentDate": "2026-12-27",
+  "lastRunAt": "2026-12-26T20:59:24.210Z",
+  "lastCrawlDate": "2026-12-27"
 }
