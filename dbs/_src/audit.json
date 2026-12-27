@@ -451,13 +451,11 @@
    "result": "ok"
   },
   "判定:incident": {
-   "checked": "2026-11-25",
-   "note": "11/25 照合",
+   "checked": "2026-12-28",
    "result": "ok"
   },
   "判定:persons": {
-   "checked": "2026-11-25",
-   "note": "11/25 照合",
+   "checked": "2026-12-28",
    "result": "ok"
   },
   "判定:scope": {
@@ -466,9 +464,9 @@
    "result": "ok"
   },
   "判定:timing": {
-   "checked": "2026-11-25",
-   "note": "11/25 照合。r_idou のシステム上のマニュアルの一文は照合係2人が不合格としたため書き換え候補（updates に todo）",
-   "result": "ok"
+   "checked": "2026-12-28",
+   "note": "12/28 施行時現職者の分散申請の記述を代替方策（骨子）12月22日時点版に合わせて直した",
+   "result": "fixed"
   },
   "期限:milestones": {
    "checked": "2026-11-27",
