@@ -1,25 +1,6 @@
 {
-  "generatedAt": "2026-12-26T20:59:22.791Z",
+  "generatedAt": "2026-12-27T02:40:43.848Z",
   "newItems": [],
-  "newPress": [
-    {
-      "source": "介護ニュースJoint",
-      "kind": "press",
-      "hash": "85a563fd03ab42b9",
-      "title": "介護保険の財源、審議会で公費割合の議論を求める声相次ぐ 抜本見直しを訴える委員も",
-      "url": "https://www.joint-kaigo.com/articles/51578/",
-      "date": "2026-12-26",
-      "category": "政府与党"
-    },
-    {
-      "source": "介護ニュースJoint",
-      "kind": "press",
-      "hash": "7a07e56985605024",
-      "title": "居宅介護支援、処遇改善加算を基本報酬に丸ごと取り込み 2区分に再編 未算定のままなら減算に 来年度改定",
-      "url": "https://www.joint-kaigo.com/articles/51568/",
-      "date": "2026-12-26",
-      "category": "介護保険"
-    }
-  ],
+  "newPress": [],
   "crawlErrors": []
 }
