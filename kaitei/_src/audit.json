@@ -6,6 +6,13 @@
    "note": "p.32のグラフの横軸の年度名は文字の層に無く画像で確かめた。第51回資料1 p.9の横軸は「令和８年度概算要求」22,607億円（+5.6%）",
    "quote": "（グラフの横軸）令和８年度予算案 23,293億円（+8.8%）",
    "url": "https://www.mhlw.go.jp/content/12401000/001638232.pdf"
+  },
+  {
+   "date": "2026-12-29",
+   "match": "令和９年６月等施行",
+   "note": "施行日（報酬の施行時期）。4ページ",
+   "quote": "（１）障害福祉報酬改定（２年度平均改定率＋3.01％、令和９年度＋1.82％、令和 10 年度＋4.20％）（注）令和９年６月等施行",
+   "url": "https://www.mhlw.go.jp/content/12306000/001785839.pdf"
   }
  ],
  "units": {
@@ -87,7 +94,7 @@
    "result": "ok"
   },
   "前提:base-r6-go-jokyo-kadai": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-29",
    "result": "ok"
   },
   "前提:base-r6-kadai-01-shisetsu": {
@@ -192,22 +199,22 @@
    "result": "ok"
   },
   "前提:base-shushisa-r6-service": {
-   "checked": "2026-11-27",
+   "checked": "2026-12-29",
    "result": "ok"
   },
   "日程:timeline": {
-   "checked": "2026-11-27",
-   "note": "サービスごとの論点の説明に第69回・第71回の就労系を追記",
+   "checked": "2026-12-29",
+   "note": "改定後の報酬の適用を、12/23の予算大臣折衝を踏まえた資料の「令和９年６月等施行」に直した",
    "result": "fixed"
   },
   "論点:bukka-taiou": {
-   "checked": "2026-12-18",
-   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "checked": "2026-12-29",
+   "note": "12/29 12月23日の予算大臣折衝を踏まえた資料で書き換え",
    "result": "fixed"
   },
   "論点:chiiki-kubun-r9": {
-   "checked": "2026-12-18",
-   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "checked": "2026-12-29",
+   "note": "12/29 12月23日の予算大臣折衝を踏まえた資料で書き換え",
    "result": "fixed"
   },
   "論点:chiiki-seikatsu-01": {
@@ -346,8 +353,8 @@
    "result": "fixed"
   },
   "論点:kijun-hiyo": {
-   "checked": "2026-12-18",
-   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "checked": "2026-12-29",
+   "note": "12/29 12月23日の予算大臣折衝を踏まえた資料で書き換え",
    "result": "fixed"
   },
   "論点:kobetsu-keikaku-koufu": {
@@ -716,8 +723,8 @@
    "result": "fixed"
   },
   "論点:shogu-uwanose": {
-   "checked": "2026-12-18",
-   "note": "12/18 第74回の基本的な方向性で書き換え",
+   "checked": "2026-12-29",
+   "note": "12/29 12月23日の予算大臣折衝を踏まえた資料で書き換え",
    "result": "fixed"
   },
   "論点:shogu-yakuwari": {
@@ -761,9 +768,8 @@
    "result": "fixed"
   },
   "論点:shuro-ikou-02": {
-   "checked": "2026-11-27",
-   "note": "11/26 第71回の資料で書き換え",
-   "result": "fixed"
+   "checked": "2026-12-29",
+   "result": "ok"
   },
   "論点:shuro-oudan-01": {
    "checked": "2026-12-18",
