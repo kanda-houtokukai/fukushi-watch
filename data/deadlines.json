@@ -1,27 +1,7 @@
 {
- "updatedAt": "2026-12-27T21:29:40.640Z",
- "lastFetchDate": "2026-12-28",
+ "updatedAt": "2026-12-29T01:12:23.978Z",
+ "lastFetchDate": "2026-12-29",
  "items": [
-  {
-   "hash": "60a4860d32f4bcbb",
-   "day": "2026-11-14",
-   "source": "福岡県（子ども・青少年）",
-   "title": "物価高対応福岡県子育て応援金を支給します！",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/fukuoka-kosodate-ouenkin.html",
-   "deadline": "2026-12-28",
-   "label": "申請期限",
-   "quote": "福岡県子育て応援金特設サイトで対象者による申請が必要 ​ <福岡県子育て応援金特設サイト> 【申請期限】令和8年12月28日(消印有効)"
-  },
-  {
-   "hash": "d4fa0b16e988673b",
-   "day": "2026-12-16",
-   "source": "福岡県（子ども・青少年）",
-   "title": "物価高対応福岡県子育て応援金を支給します！",
-   "url": "https://www.pref.fukuoka.lg.jp/contents/fukuoka-kosodate-ouenkin.html",
-   "deadline": "2026-12-28",
-   "label": "福岡県子育て応援金の申請期限（転入者等対",
-   "quote": "<福岡県子育て応援金特設サイト> 【申請期限】令和8年12月28日(消印有効) ※上記期限を過ぎた場合は一切受け付けできません。"
-  },
   {
    "hash": "b8be6a9a47b39f2d",
    "day": "2026-10-27",
@@ -151,6 +131,16 @@
    "deadline": "2027-01-14",
    "label": "参加申込締切",
    "quote": "7 参加申込締切 2027年1月14日(木)正午まで 8 内容 〇学習項目"
+  },
+  {
+   "hash": "dd1b080ffe4551ee",
+   "day": "2026-12-29",
+   "source": "福岡県（介護・高齢者福祉）",
+   "title": "外国人介護職員介護技能等向上研修",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/gaikokujinkaigo-kenshu.html",
+   "deadline": "2027-01-14",
+   "label": "参加申込締切",
+   "quote": "7 参加申込締切 2027年1月14日(木)正午まで"
   },
   {
    "hash": "f49517150842550d",

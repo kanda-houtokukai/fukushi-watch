@@ -12961,6 +12961,493 @@
     "低": 0
    },
    "items": []
+  },
+  "2026-12-29": {
+   "counts": {
+    "高": 2,
+    "中": 11,
+    "低": 10
+   },
+   "items": [
+    {
+     "hash": "a1f66d7a6381fa79",
+     "source": "こども家庭庁",
+     "title": "第5回ひとり親家庭支援ワーキンググループの議事録を掲載しました",
+     "url": "https://www.cfa.go.jp/councils/shingikai/hinkon_hitorioya/db5ea08f",
+     "date": "2026-12-28",
+     "category": "会議等",
+     "summary": "ひとり親家庭支援に関するワーキンググループの議事録です。今後の児童福祉施策の方向性を把握するために確認します。",
+     "importance": "中",
+     "fields": [
+      "児童"
+     ],
+     "reason": "今後の福祉施策の動向把握に繋がるため"
+    },
+    {
+     "hash": "5493771c50531f8c",
+     "source": "こども家庭庁",
+     "title": "一般競争入札：保育業務施設管理プラットフォームの運用・保守等業務（令和9年度～令和11年度）一式を掲載しました",
+     "url": "https://www.cfa.go.jp/procurement/service",
+     "date": "2026-12-28",
+     "category": "調達情報",
+     "summary": "保育業務施設管理プラットフォームの運用・保守等業務に関する一般競争入札の案内です。行政の調達情報であり事業者向けの実務ではありません。",
+     "importance": "低",
+     "fields": [],
+     "reason": "行政の調達情報であり実務上の直接的影響が薄いため"
+    },
+    {
+     "hash": "8c0f337c343a4172",
+     "source": "こども家庭庁",
+     "title": "意見招請：こどもの虐待防止推進及びヤングケアラー普及啓発業務一式を掲載しました",
+     "url": "https://www.cfa.go.jp/procurement",
+     "date": "2026-12-28",
+     "category": "調達情報",
+     "summary": "こどもの虐待防止推進及びヤングケアラー普及啓発業務に関する意見招請です。行政による事業委託の調達情報です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "行政の調達・意見招請であり事業者への直接の業務影響がないため"
+    },
+    {
+     "hash": "2625f1cdccb6098d",
+     "source": "厚生労働省",
+     "title": "第９回 医療扶助・健康管理支援等に関する検討会 議事録",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78407.html",
+     "date": "2026-12-28",
+     "category": "審議会等",
+     "summary": "医療扶助および健康管理支援に関する検討会の議事録です。医療と福祉の連携に関する動向を把握できます。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "医療と福祉の連携に関する議論の経過を把握しておくべき情報のため",
+     "related": [
+      {
+       "day": "2026-11-11",
+       "title": "第８回 医療扶助・健康管理支援等に関する検討会 議事録",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77344.html"
+      }
+     ]
+    },
+    {
+     "hash": "bcaae517e28a2f22",
+     "source": "厚生労働省",
+     "title": "労働基準関係法令違反に係る公表事案",
+     "url": "https://www.mhlw.go.jp/kinkyu/151106.html",
+     "date": "2026-12-28",
+     "category": "政策分野",
+     "summary": "労働基準関係法令違反に係る公表事案に関する情報です。労務管理の適正化に向けた全国的なコンプライアンス事案を確認できます。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "労務管理上の法令遵守の啓発として事業者が意識すべき情報のため",
+     "related": [
+      {
+       "day": "2026-12-01",
+       "title": "労働基準関係法令違反に係る公表事案",
+       "url": "https://www.mhlw.go.jp/kinkyu/151106.html"
+      }
+     ]
+    },
+    {
+     "hash": "c128bbe2b6ca0c07",
+     "source": "厚生労働省",
+     "title": "医療費の地域差分析",
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html",
+     "date": "2026-12-28",
+     "category": "統計情報",
+     "summary": "医療費の地域差に関する統計情報です。医療動向を示す資料であり福祉事業所の直接運営に与える影響は限定的です。",
+     "importance": "低",
+     "fields": [],
+     "reason": "一般的な医療統計であり福祉事業運営への直接的影響が薄いため"
+    },
+    {
+     "hash": "a4b7ee5d6faf99d2",
+     "source": "厚生労働省",
+     "title": "食品中の放射性物質の検査結果について（１５２７報）",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78252.html",
+     "date": "2026-12-28",
+     "category": "報道発表",
+     "summary": "食品中の放射性物質の検査結果に関する報道発表です。福祉施設における給食管理等に直接関わる特段の新規通知ではありません。",
+     "importance": "低",
+     "fields": [],
+     "reason": "一般向けの食品検査結果であり福祉実務への影響がないため",
+     "related": [
+      {
+       "day": "2026-12-23",
+       "title": "食品中の放射性物質の検査結果について（１５２６報）",
+       "url": "https://www.mhlw.go.jp/stf/newpage_78232.html"
+      },
+      {
+       "day": "2026-12-15",
+       "title": "食品中の放射性物質の検査結果について（１５２５報）",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77917.html"
+      },
+      {
+       "day": "2026-12-08",
+       "title": "食品中の放射性物質の検査結果について（１５２４報）",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77762.html"
+      }
+     ]
+    },
+    {
+     "hash": "5fe2503a59194c92",
+     "source": "厚生労働省",
+     "title": "第４８回がん検診のあり方に関する検討会（議事要旨）",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78424.html",
+     "date": "2026-12-28",
+     "category": "審議会等",
+     "summary": "がん検診のあり方に関する検討会の議事要旨です。医療政策に関する内容であり福祉事業運営に直接は影響しません。",
+     "importance": "低",
+     "fields": [],
+     "reason": "医療保険分野の検討会であり福祉実務への直接的影響がないため"
+    },
+    {
+     "hash": "12989ab2a13928bc",
+     "source": "厚生労働省",
+     "title": "薬剤師免許の申請手続き等について",
+     "url": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html",
+     "date": "2026-12-28",
+     "category": "政策分野",
+     "summary": "薬剤師免許の申請手続きに関する案内です。医療資格の許認可手続きであり福祉事業所の実務には直接影響しません。",
+     "importance": "低",
+     "fields": [],
+     "reason": "資格申請の一般手続きであり福祉事業運営に関係しないため",
+     "related": [
+      {
+       "day": "2026-11-21",
+       "title": "薬剤師免許の申請手続き等について",
+       "url": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html"
+      }
+     ]
+    },
+    {
+     "hash": "fd738a36bfc10bd5",
+     "source": "厚生労働省",
+     "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+     "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html",
+     "date": "2026-12-28",
+     "category": "採用情報",
+     "summary": "省庁の期間業務職員の募集情報です。行政機関の採用案内であり福祉事業者には関係ありません。",
+     "importance": "低",
+     "fields": [],
+     "reason": "省庁の採用情報のため",
+     "related": [
+      {
+       "day": "2026-12-10",
+       "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+       "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
+      },
+      {
+       "day": "2026-11-13",
+       "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+       "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
+      }
+     ]
+    },
+    {
+     "hash": "9938c9dcc3a7d7dc",
+     "source": "厚生労働省",
+     "title": "採用情報（期間業務職員（職業安定局） )募集情報",
+     "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-syokugyouanteikyoku.html",
+     "date": "2026-12-28",
+     "category": "採用情報",
+     "summary": "省庁の期間業務職員の募集情報です。行政機関の採用案内であり福祉事業者には関係ありません。",
+     "importance": "低",
+     "fields": [],
+     "reason": "省庁の採用情報のため"
+    },
+    {
+     "hash": "12fadc33a0d895f0",
+     "source": "厚生労働省",
+     "title": "採用情報（非常勤職員（労働基準局）募集情報）",
+     "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-roudoukijunkyoku.html",
+     "date": "2026-12-28",
+     "category": "採用情報",
+     "summary": "省庁の非常勤職員の募集情報です。行政機関の採用案内であり福祉事業者には関係ありません。",
+     "importance": "低",
+     "fields": [],
+     "reason": "省庁の採用情報のため"
+    },
+    {
+     "hash": "617c04aa14c1dc22",
+     "source": "厚生労働省",
+     "title": "採用情報（期間業務職員（保険局）募集情報）",
+     "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-hokenkyoku02.html",
+     "date": "2026-12-28",
+     "category": "採用情報",
+     "summary": "省庁の期間業務職員の募集情報です。行政機関の採用案内であり福祉事業者には関係ありません。",
+     "importance": "低",
+     "fields": [],
+     "reason": "省庁の採用情報のため"
+    },
+    {
+     "hash": "72e524aa6e2b54d5",
+     "source": "厚生労働省",
+     "title": "第37回 健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループ資料について",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78410.html",
+     "date": "2026-12-25",
+     "category": "審議会等",
+     "summary": "健康・医療・介護情報利活用検討会のワーキンググループ資料です。ICT化や医療介護連携の将来方針を把握するために確認します。",
+     "importance": "中",
+     "fields": [
+      "高齢",
+      "障害"
+     ],
+     "reason": "医療介護情報の連携やICT化の今後の動向に関わるため",
+     "related": [
+      {
+       "day": "2026-12-09",
+       "title": "第36回 健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループ資料について",
+       "url": "https://www.mhlw.go.jp/stf/newpage_77678.html"
+      }
+     ]
+    },
+    {
+     "hash": "9a26375c803bedc4",
+     "source": "WAM NET",
+     "title": "第25回 全世代型社会保障構築会議（令和8年12月25日開催）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23235&ct=100100140&from=rss",
+     "date": "2026-12-28",
+     "category": "行政資料",
+     "summary": "全世代型社会保障構築会議の開催情報です。社会保障制度全般の改革方針や将来展望を把握できます。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "福祉・社会保障制度全体の大きな方針に関わるため",
+     "related": [
+      {
+       "day": "2026-12-25",
+       "title": "第24回 全世代型社会保障構築会議（令和8年12月23日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23221&ct=100100140&from=rss"
+      },
+      {
+       "day": "2026-11-24",
+       "title": "第23回 全世代型社会保障構築会議（令和8年11月20日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23077&ct=100100140&from=rss"
+      },
+      {
+       "day": "2026-11-07",
+       "title": "第22回 全世代型社会保障構築会議（令和8年11月5日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23016&ct=100100140&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "24c7d7378fdfc3d0",
+     "source": "WAM NET",
+     "title": "インフルエンザ最新情報（令和8年12月25日更新）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23240&ct=030100310&from=rss",
+     "date": "2026-12-28",
+     "category": "行政資料",
+     "summary": "インフルエンザの最新感染状況に関する行政資料です。福祉施設における感染症対策や注意喚起の参考になります。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "感染症の流行状況把握や施設内対策の参考になるため",
+     "related": [
+      {
+       "day": "2026-12-14",
+       "title": "インフルエンザ最新情報（令和8年12月11日更新）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23173&ct=030100310&from=rss"
+      },
+      {
+       "day": "2026-12-08",
+       "title": "インフルエンザ最新情報（令和8年12月4日更新）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23136&ct=030100310&from=rss"
+      },
+      {
+       "day": "2026-11-10",
+       "title": "インフルエンザ最新情報（令和8年11月6日更新）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23030&ct=030100310&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "4c75ba3aba4841b1",
+     "source": "WAM NET",
+     "title": "第77回厚生科学審議会疾病対策部会 難病対策委員会・第8回社会保障審議会小児慢性特定疾病対策部会小児慢性特定疾病対策委員会（合同開催）（令和8年12月25日開催）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23239&ct=010020250&from=rss",
+     "date": "2026-12-28",
+     "category": "行政資料",
+     "summary": "難病対策委員会および小児慢性特定疾病対策委員会の合同開催資料です。障害児・者支援に関わる制度改正の動向を把握できます。",
+     "importance": "中",
+     "fields": [
+      "障害",
+      "児童"
+     ],
+     "reason": "難病および小児慢性特定疾病の支援施策に関わるため"
+    },
+    {
+     "hash": "d7b6c5ad8471d84a",
+     "source": "WAM NET",
+     "title": "第282回 社会保障審議会 介護給付費分科会（令和8年12月25日開催）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23238&ct=010010020&from=rss",
+     "date": "2026-12-28",
+     "category": "行政資料",
+     "summary": "社会保障審議会介護給付費分科会の開催資料です。介護報酬改定や運営基準に関する議論の状況を把握できます。",
+     "importance": "中",
+     "fields": [
+      "高齢"
+     ],
+     "reason": "介護報酬や制度改正に向けた議論の動向把握に不可欠なため",
+     "related": [
+      {
+       "day": "2026-12-23",
+       "title": "第281回 社会保障審議会 介護給付費分科会（令和8年12月21日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23212&ct=010010020&from=rss"
+      },
+      {
+       "day": "2026-12-17",
+       "title": "第280回 社会保障審議会 介護給付費分科会（令和8年12月16日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23184&ct=010010020&from=rss"
+      },
+      {
+       "day": "2026-12-10",
+       "title": "第279回 社会保障審議会 介護給付費分科会（令和8年12月10日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23147&ct=010010020&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "96bfae5a8ae2c59b",
+     "source": "WAM NET",
+     "title": "第14回 全世代型社会保障構築本部（令和8年12月25日開催）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23237&ct=100100155&from=rss",
+     "date": "2026-12-28",
+     "category": "行政資料",
+     "summary": "全世代型社会保障構築本部の開催資料です。政府の社会保障改革の全体方針や重要施策を確認できます。",
+     "importance": "中",
+     "fields": [
+      "共通"
+     ],
+     "reason": "社会保障政策全体の方向性に影響するため",
+     "related": [
+      {
+       "day": "2026-11-07",
+       "title": "第13回 全世代型社会保障構築本部（令和8年11月5日開催）",
+       "url": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23019&ct=100100155&from=rss"
+      }
+     ]
+    },
+    {
+     "hash": "3ca2d6c48a8cd67a",
+     "source": "WAM NET",
+     "title": "介護保険最新情報Vol.1565（PDF：3.1MB）",
+     "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1228090400596/ksvol.1565.pdf?from=rss",
+     "date": "2026-12-28",
+     "category": "行政資料",
+     "summary": "介護保険最新情報です。介護事業所の運営基準や報酬に関する重要な国からの通知であり、実務対応が必要です。",
+     "importance": "高",
+     "fields": [
+      "高齢"
+     ],
+     "reason": "介護保険の運営基準や解釈に関する重要通知であり事業所対応が必要なため",
+     "action": "一般に、こうした通知では運営基準や報酬に関する変更点の確認と、現場における実務手順の見直しの対応が必要になります。"
+    },
+    {
+     "hash": "b92c1ec827c879ec",
+     "source": "福岡県（障がい福祉）",
+     "title": "【者】 障がい福祉サービス事業所指定申請書類及び関係通知等",
+     "url": "https://www.pref.fukuoka.lg.jp/contents/syougai-shitei.html",
+     "date": "2026年12月28日更新",
+     "category": "",
+     "summary": "障害福祉サービス事業所の指定申請書類および関係通知等です。新規指定や変更申請における必須の行政手続き情報です。",
+     "importance": "高",
+     "fields": [
+      "障害"
+     ],
+     "reason": "事業所の指定申請や許認可に関する実務的な重要情報のため",
+     "action": "一般に、こうした通知では指定申請や変更申請における最新様式の確認と、必要書類の不備なき準備の対応が必要になります。"
+    },
+    {
+     "hash": "1b20502c1dff9c8b",
+     "source": "福岡県（子ども・青少年）",
+     "title": "物価高対応福岡県子育て応援金を支給します！",
+     "url": "https://www.pref.fukuoka.lg.jp/contents/fukuoka-kosodate-ouenkin.html",
+     "date": "2026年12月29日更新",
+     "category": "",
+     "summary": "物価高騰に対応する福岡県の子育て応援金の支給案内です。子育て世帯等に向けた自治体の経済支援策です。",
+     "importance": "中",
+     "fields": [
+      "児童",
+      "保育"
+     ],
+     "reason": "子育て家庭への支援施策として事業所としても把握しておくべき情報のため",
+     "related": [
+      {
+       "day": "2026-12-16",
+       "title": "物価高対応福岡県子育て応援金を支給します！",
+       "url": "https://www.pref.fukuoka.lg.jp/contents/fukuoka-kosodate-ouenkin.html"
+      },
+      {
+       "day": "2026-11-14",
+       "title": "物価高対応福岡県子育て応援金を支給します！",
+       "url": "https://www.pref.fukuoka.lg.jp/contents/fukuoka-kosodate-ouenkin.html"
+      }
+     ]
+    },
+    {
+     "hash": "dd1b080ffe4551ee",
+     "source": "福岡県（介護・高齢者福祉）",
+     "title": "外国人介護職員介護技能等向上研修",
+     "url": "https://www.pref.fukuoka.lg.jp/contents/gaikokujinkaigo-kenshu.html",
+     "date": "2026年12月29日更新",
+     "category": "",
+     "summary": "外国人介護職員の介護技能等向上研修の案内です。介護人材の育成や外国人スタッフのスキルアップに関連する研修情報です。",
+     "importance": "中",
+     "fields": [
+      "高齢",
+      "障害"
+     ],
+     "reason": "介護人材の育成や外国人職員の受入れ実務に直結するため",
+     "related": [
+      {
+       "day": "2026-11-18",
+       "title": "外国人介護職員介護技能等向上研修",
+       "url": "https://www.pref.fukuoka.lg.jp/contents/gaikokujinkaigo-kenshu.html"
+      },
+      {
+       "day": "2026-11-06",
+       "title": "外国人介護職員介護技能等向上研修",
+       "url": "https://www.pref.fukuoka.lg.jp/contents/gaikokujinkaigo-kenshu.html"
+      },
+      {
+       "day": "2026-11-05",
+       "title": "外国人介護職員介護技能等向上研修",
+       "url": "https://www.pref.fukuoka.lg.jp/contents/gaikokujinkaigo-kenshu.html"
+      }
+     ]
+    }
+   ],
+   "press": [
+    {
+     "hash": "a88f01b7cc2de3cd",
+     "source": "介護ニュースJoint",
+     "kind": "press",
+     "title": "家事支援の利用で減税 最大で年10万円 保険外サービスで介護離職を防止へ 2028年から",
+     "url": "https://www.joint-kaigo.com/articles/51597/",
+     "date": "2026-12-28",
+     "category": "政府与党",
+     "fields": [
+      "高齢"
+     ]
+    },
+    {
+     "hash": "f51eb0ea7a77b0f1",
+     "source": "介護ニュースJoint",
+     "kind": "press",
+     "title": "【インタビュー】過去最大の介護報酬改定、「それでも足りない」 淑徳大・結城教授があえて「不可」を付ける理由",
+     "url": "https://www.joint-kaigo.com/articles/51595/",
+     "date": "2026-12-28",
+     "category": "政府与党",
+     "fields": [
+      "高齢"
+     ]
+    }
+   ]
   }
  }
 }
