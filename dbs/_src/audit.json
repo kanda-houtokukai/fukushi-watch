@@ -97,6 +97,13 @@
    "note": "12月22日時点版(2)②。17か月の例は別紙5対応①",
    "quote": "来年４月から開始することとしていたが、基本的にシステム運用開始後に分散申請を開始。",
    "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "match": "遅くともその日のうちに",
+   "note": "GL本文は「報告方法（直ちに報告するなど）」までで、その日のうちには報告ルールひな型（7月27日更新）にある",
+   "quote": "従事者によるこどもへの性暴力や不適切な行為の疑いを把握した場合、可能な限り早急に、遅くともその日のうちに、2.の報告先に報告を行う。",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/56b4b7f1-04de-4f1d-bc14-34b69ea22ab0/3ab64ca6/20260727_policies_child-safety_efforts_koseibouhou_hinagata_17.docx"
   }
  ],
  "units": {
@@ -501,11 +508,13 @@
    "result": "ok"
   },
   "章:inappropriate": {
-   "checked": "2026-11-29",
+   "checked": "2027-01-01",
+   "note": "01/01 照合。GL図表2・3、p.20・23-24の例（お膝の上じゃなくて、隣に座ろうね 等）、報告ルールひな型（同じ文言で記載）と一致",
    "result": "ok"
   },
   "章:incident": {
-   "checked": "2026-11-29",
+   "checked": "2027-01-01",
+   "note": "01/01 照合。GL図表29・64・66、児童福祉法33条の10第3号・33条の12（不利益取扱いの禁止）、障害者虐待防止法16条1項・4項と一致",
    "result": "ok"
   },
   "章:info": {
@@ -538,7 +547,8 @@
    "result": "ok"
   },
   "章:safety": {
-   "checked": "2026-11-29",
+   "checked": "2027-01-01",
+   "note": "01/01 照合。法5条・7条・8条、規則8〜11条、GL図表26・27・110・114と一致。報告の時期は報告ルールひな型と一致",
    "result": "ok"
   },
   "章:schedule": {
@@ -567,7 +577,8 @@
    "result": "ok"
   },
   "章:timing": {
-   "checked": "2026-11-29",
+   "checked": "2027-01-01",
+   "note": "01/01 照合。期限（2029年12月24日・5年ごとの年度末）と法令・GLの記述は一致。施行時現職者の分散申請（2027年4月から対象月）と、いとま特例の一対一の措置が代替方策（骨子）12月22日時点版と食い違う点は、図と表の組み立てを変える必要があるため updates に todo",
    "result": "ok"
   },
   "章:tools": {
