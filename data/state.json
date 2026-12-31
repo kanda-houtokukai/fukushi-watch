@@ -1,7 +1,7 @@
 {
   "sources": {
     "こども家庭庁": {
-      "lastCrawled": "2026-12-30T22:50:01.469Z",
+      "lastCrawled": "2026-12-31T22:43:24.985Z",
       "items": [
         {
           "hash": "a1f66d7a6381fa79",
@@ -2106,7 +2106,7 @@
       ]
     },
     "厚生労働省": {
-      "lastCrawled": "2026-12-30T22:50:01.931Z",
+      "lastCrawled": "2026-12-31T22:43:25.270Z",
       "items": [
         {
           "hash": "2625f1cdccb6098d",
@@ -6612,7 +6612,7 @@
       ]
     },
     "WAM NET": {
-      "lastCrawled": "2026-12-30T22:50:03.075Z",
+      "lastCrawled": "2026-12-31T22:43:26.324Z",
       "items": [
         {
           "hash": "9a26375c803bedc4",
@@ -8717,8 +8717,15 @@
       ]
     },
     "福岡県（障がい福祉）": {
-      "lastCrawled": "2026-12-30T22:50:04.448Z",
+      "lastCrawled": "2026-12-31T22:43:27.209Z",
       "items": [
+        {
+          "hash": "b6cfdc251032d740",
+          "title": "指定自立支援医療機関名簿（精神通院医療）",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
+          "date": "2027年1月1日更新",
+          "category": ""
+        },
         {
           "hash": "b92c1ec827c879ec",
           "title": "【者】 障がい福祉サービス事業所指定申請書類及び関係通知等",
@@ -8744,13 +8751,6 @@
           "hash": "198c9777154d1eee",
           "title": "サービス管理責任者・児童発達支援管理責任者について",
           "url": "https://www.pref.fukuoka.lg.jp/contents/sabijikan-youken.html",
-          "date": "2026年12月15日更新",
-          "category": ""
-        },
-        {
-          "hash": "8d6641f834df1c0c",
-          "title": "【令和８年度】 相談支援従事者研修／サービス管理責任者・児童発達支援管理責任者研修の開催について",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/soudansabijikankensyu.html",
           "date": "2026年12月15日更新",
           "category": ""
         },
@@ -8790,17 +8790,17 @@
           "category": ""
         },
         {
-          "hash": "e491a453d8e281da",
+          "hash": "b6cfdc251032d740",
           "title": "指定自立支援医療機関名簿（精神通院医療）",
           "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
-          "date": "2026年12月1日更新",
+          "date": "2027年1月1日更新",
           "category": ""
         },
         {
-          "hash": "360c5c0b3eb2f9d4",
+          "hash": "d160a1e451d23165",
           "title": "指定自立支援医療機関名簿（育成医療・更生医療）",
           "url": "https://www.pref.fukuoka.lg.jp/contents/jiritsu-r4-4.html",
-          "date": "2026年10月1日更新",
+          "date": "2027年1月1日更新",
           "category": ""
         },
         {
@@ -8885,6 +8885,27 @@
           "title": "IT業務を発注して障がいのある方の自立を支える力に！",
           "url": "https://www.pref.fukuoka.lg.jp/contents/it-kyodozyuchu.html",
           "date": "2026年3月5日更新",
+          "category": ""
+        },
+        {
+          "hash": "8d6641f834df1c0c",
+          "title": "【令和８年度】 相談支援従事者研修／サービス管理責任者・児童発達支援管理責任者研修の開催について",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/soudansabijikankensyu.html",
+          "date": "2026年12月15日更新",
+          "category": ""
+        },
+        {
+          "hash": "e491a453d8e281da",
+          "title": "指定自立支援医療機関名簿（精神通院医療）",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
+          "date": "2026年12月1日更新",
+          "category": ""
+        },
+        {
+          "hash": "360c5c0b3eb2f9d4",
+          "title": "指定自立支援医療機関名簿（育成医療・更生医療）",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/jiritsu-r4-4.html",
+          "date": "2026年10月1日更新",
           "category": ""
         },
         {
@@ -9226,7 +9247,7 @@
       ]
     },
     "福岡県（子ども・青少年）": {
-      "lastCrawled": "2026-12-30T22:50:04.737Z",
+      "lastCrawled": "2026-12-31T22:43:27.341Z",
       "items": [
         {
           "hash": "57674ef3904c8e41",
@@ -10286,7 +10307,7 @@
       ]
     },
     "介護ニュースJoint": {
-      "lastCrawled": "2026-12-30T22:50:06.018Z",
+      "lastCrawled": "2026-12-31T22:43:28.652Z",
       "items": [
         {
           "hash": "a88f01b7cc2de3cd",
@@ -12391,8 +12412,15 @@
       ]
     },
     "福岡県（介護・高齢者福祉）": {
-      "lastCrawled": "2026-12-30T22:50:04.940Z",
+      "lastCrawled": "2026-12-31T22:43:27.472Z",
       "items": [
+        {
+          "hash": "7ba69fe3d2654db9",
+          "title": "特別養護老人ホーム(指定介護老人福祉施設）の一覧",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/tokuyou.html",
+          "date": "2027年1月1日更新",
+          "category": ""
+        },
         {
           "hash": "55643bfc6d5a1193",
           "title": "消費生活用製品（福祉用具）の重大製品事故に係る公表について",
@@ -12412,13 +12440,6 @@
           "title": "社会福祉法人等による利用者負担額軽減措置事業",
           "url": "https://www.pref.fukuoka.lg.jp/contents/syahuku-keigen.html",
           "date": "2026年11月18日更新",
-          "category": ""
-        },
-        {
-          "hash": "7977ecfb8934b1f6",
-          "title": "特別養護老人ホーム(指定介護老人福祉施設）の一覧",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/tokuyou.html",
-          "date": "2026年11月1日更新",
           "category": ""
         },
         {
@@ -12534,6 +12555,13 @@
           "category": ""
         },
         {
+          "hash": "6aca44fb75736d70",
+          "title": "介護保険指定更新事業所（令和９年１月更新）リスト",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/kousin.html",
+          "date": "2027年1月1日更新",
+          "category": ""
+        },
+        {
           "hash": "657880880b5538b0",
           "title": "「介護職員の働きやすい職場環境づくり内閣総理大臣及び厚生労働大臣表彰」について",
           "url": "https://www.pref.fukuoka.lg.jp/contents/kaigo-hyousyou.html",
@@ -12544,13 +12572,6 @@
           "hash": "b5762f7c8cc195f5",
           "title": "福祉用具専門相談員指定講習事業者について",
           "url": "https://www.pref.fukuoka.lg.jp/contents/fukusiyougusoudanninkousyu.html",
-          "date": "2026年12月1日更新",
-          "category": ""
-        },
-        {
-          "hash": "1f08bb03315adf73",
-          "title": "介護保険指定更新事業所（令和８年１２月更新）リスト",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/kousin.html",
           "date": "2026年12月1日更新",
           "category": ""
         },
@@ -12671,6 +12692,20 @@
           "title": "介護支援専門員実務研修実習（事業所向け）",
           "url": "https://www.pref.fukuoka.lg.jp/contents/kaigoshien-jitsumukensyuu.html",
           "date": "2026年12月9日更新",
+          "category": ""
+        },
+        {
+          "hash": "7977ecfb8934b1f6",
+          "title": "特別養護老人ホーム(指定介護老人福祉施設）の一覧",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/tokuyou.html",
+          "date": "2026年11月1日更新",
+          "category": ""
+        },
+        {
+          "hash": "1f08bb03315adf73",
+          "title": "介護保険指定更新事業所（令和８年１２月更新）リスト",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/kousin.html",
+          "date": "2026年12月1日更新",
           "category": ""
         },
         {
@@ -13355,7 +13390,7 @@
       ]
     },
     "全国社会福祉協議会": {
-      "lastCrawled": "2026-12-30T22:50:06.752Z",
+      "lastCrawled": "2026-12-31T22:43:29.455Z",
       "items": [
         {
           "hash": "ce514de6590d1c6b",
@@ -13984,7 +14019,7 @@
     }
   },
   "preferredModel": "gemini-3.5-flash-lite",
-  "lastSentDate": "2026-12-31",
-  "lastRunAt": "2026-12-31T03:44:52.172Z",
-  "lastCrawlDate": "2026-12-31"
+  "lastSentDate": "2027-01-01",
+  "lastRunAt": "2026-12-31T22:43:34.178Z",
+  "lastCrawlDate": "2027-01-01"
 }

@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-31T03:44:52.121Z",
-  "model": null,
-  "items": [],
+  "generatedAt": "2026-12-31T22:43:34.103Z",
+  "model": "gemini-3.5-flash-lite",
+  "items": [
+    {
+      "hash": "b6cfdc251032d740",
+      "source": "福岡県（障がい福祉）",
+      "title": "指定自立支援医療機関名簿（精神通院医療）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
+      "date": "2027年1月1日更新",
+      "category": "",
+      "summary": "精神通院医療に係る指定自立支援医療機関の最新の名簿が更新されました。障害福祉サービス事業者等において、対象機関の確認や利用者の支援に活用されます。",
+      "importance": "中",
+      "fields": [
+        "障害"
+      ],
+      "reason": "指定医療機関の確認資料であり、事業運営上の変更はないが実務で参照するため。"
+    },
+    {
+      "hash": "b6cfdc251032d740",
+      "source": "福岡県（障がい福祉）",
+      "title": "指定自立支援医療機関名簿（精神通院医療）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
+      "date": "2027年1月1日更新",
+      "category": "",
+      "summary": "精神通院医療に係る指定自立支援医療機関の最新の名簿が更新されました。関係機関のリスト把握や利用者の医療給付に関する参照用となります。",
+      "importance": "中",
+      "fields": [
+        "障害"
+      ],
+      "reason": "指定医療機関の確認資料であり、実務で必要に応じて参照するため。"
+    },
+    {
+      "hash": "d160a1e451d23165",
+      "source": "福岡県（障がい福祉）",
+      "title": "指定自立支援医療機関名簿（育成医療・更生医療）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/jiritsu-r4-4.html",
+      "date": "2027年1月1日更新",
+      "category": "",
+      "summary": "育成医療および更生医療に係る指定自立支援医療機関の名簿が更新されました。身体障害者や難病患者等の自立支援医療に関する指定状況を確認できます。",
+      "importance": "中",
+      "fields": [
+        "障害"
+      ],
+      "reason": "自立支援医療の指定機関リストであり、相談支援等の実務で参照するため。"
+    },
+    {
+      "hash": "7ba69fe3d2654db9",
+      "source": "福岡県（介護・高齢者福祉）",
+      "title": "特別養護老人ホーム(指定介護老人福祉施設）の一覧",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/tokuyou.html",
+      "date": "2027年1月1日更新",
+      "category": "",
+      "summary": "地域の特別養護老人ホーム（指定介護老人福祉施設）の一覧情報が更新されました。高齢者福祉分野の施設数や所在地などの基礎情報を確認できます。",
+      "importance": "中",
+      "fields": [
+        "高齢"
+      ],
+      "reason": "管内の施設一覧の更新であり、地域資源の把握など定常的な業務で参照するため。"
+    },
+    {
+      "hash": "6aca44fb75736d70",
+      "source": "福岡県（介護・高齢者福祉）",
+      "title": "介護保険指定更新事業所（令和９年１月更新）リスト",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/kousin.html",
+      "date": "2027年1月1日更新",
+      "category": "",
+      "summary": "介護保険指定更新を迎える事業所のリストが公表されました。対象事業所における指定更新手続きの確認やスケジュール管理に用いられます。",
+      "importance": "高",
+      "fields": [
+        "高齢"
+      ],
+      "reason": "指定更新に関する期限や対象事業所の確認が必要となるため。",
+      "action": "一般に、こうした通知では自事業所が対象に含まれているかの確認や、指定更新手続きに向けたスケジュール管理の対応が必要になります。"
+    }
+  ],
   "press": []
 }
