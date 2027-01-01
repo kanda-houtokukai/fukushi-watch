@@ -1,52 +1,6 @@
 {
-  "generatedAt": "2026-12-31T22:43:29.459Z",
-  "newItems": [
-    {
-      "source": "福岡県（障がい福祉）",
-      "kind": "gov",
-      "hash": "b6cfdc251032d740",
-      "title": "指定自立支援医療機関名簿（精神通院医療）",
-      "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
-      "date": "2027年1月1日更新",
-      "category": ""
-    },
-    {
-      "source": "福岡県（障がい福祉）",
-      "kind": "gov",
-      "hash": "b6cfdc251032d740",
-      "title": "指定自立支援医療機関名簿（精神通院医療）",
-      "url": "https://www.pref.fukuoka.lg.jp/contents/seishintuuin2704.html",
-      "date": "2027年1月1日更新",
-      "category": ""
-    },
-    {
-      "source": "福岡県（障がい福祉）",
-      "kind": "gov",
-      "hash": "d160a1e451d23165",
-      "title": "指定自立支援医療機関名簿（育成医療・更生医療）",
-      "url": "https://www.pref.fukuoka.lg.jp/contents/jiritsu-r4-4.html",
-      "date": "2027年1月1日更新",
-      "category": ""
-    },
-    {
-      "source": "福岡県（介護・高齢者福祉）",
-      "kind": "gov",
-      "hash": "7ba69fe3d2654db9",
-      "title": "特別養護老人ホーム(指定介護老人福祉施設）の一覧",
-      "url": "https://www.pref.fukuoka.lg.jp/contents/tokuyou.html",
-      "date": "2027年1月1日更新",
-      "category": ""
-    },
-    {
-      "source": "福岡県（介護・高齢者福祉）",
-      "kind": "gov",
-      "hash": "6aca44fb75736d70",
-      "title": "介護保険指定更新事業所（令和９年１月更新）リスト",
-      "url": "https://www.pref.fukuoka.lg.jp/contents/kousin.html",
-      "date": "2027年1月1日更新",
-      "category": ""
-    }
-  ],
+  "generatedAt": "2027-01-01T03:51:30.204Z",
+  "newItems": [],
   "newPress": [],
   "crawlErrors": []
 }
