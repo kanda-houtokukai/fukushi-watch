@@ -1,7 +1,7 @@
 {
   "sources": {
     "こども家庭庁": {
-      "lastCrawled": "2026-12-31T22:43:24.985Z",
+      "lastCrawled": "2027-01-01T22:48:54.337Z",
       "items": [
         {
           "hash": "a1f66d7a6381fa79",
@@ -2106,7 +2106,7 @@
       ]
     },
     "厚生労働省": {
-      "lastCrawled": "2026-12-31T22:43:25.270Z",
+      "lastCrawled": "2027-01-01T22:48:55.510Z",
       "items": [
         {
           "hash": "2625f1cdccb6098d",
@@ -6612,7 +6612,7 @@
       ]
     },
     "WAM NET": {
-      "lastCrawled": "2026-12-31T22:43:26.324Z",
+      "lastCrawled": "2027-01-01T22:48:56.692Z",
       "items": [
         {
           "hash": "9a26375c803bedc4",
@@ -8717,8 +8717,15 @@
       ]
     },
     "福岡県（障がい福祉）": {
-      "lastCrawled": "2026-12-31T22:43:27.209Z",
+      "lastCrawled": "2027-01-01T22:48:58.188Z",
       "items": [
+        {
+          "hash": "79ce4c9a4dd0aded",
+          "title": "身体障害者福祉法第１５条指定医師名簿（北九州市・福岡市・久留米市を除く）",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/shiteiishimeibo.html",
+          "date": "2027年1月1日更新",
+          "category": ""
+        },
         {
           "hash": "b6cfdc251032d740",
           "title": "指定自立支援医療機関名簿（精神通院医療）",
@@ -8745,13 +8752,6 @@
           "title": "「障害者虐待の防止、障害者の養護者に対する支援等に関する法律」に基づき、福岡県内の障がい者虐待の状況について公表します",
           "url": "https://www.pref.fukuoka.lg.jp/contents/gyakutaijyokyo.html",
           "date": "2026年12月16日更新",
-          "category": ""
-        },
-        {
-          "hash": "198c9777154d1eee",
-          "title": "サービス管理責任者・児童発達支援管理責任者について",
-          "url": "https://www.pref.fukuoka.lg.jp/contents/sabijikan-youken.html",
-          "date": "2026年12月15日更新",
           "category": ""
         },
         {
@@ -8885,6 +8885,13 @@
           "title": "IT業務を発注して障がいのある方の自立を支える力に！",
           "url": "https://www.pref.fukuoka.lg.jp/contents/it-kyodozyuchu.html",
           "date": "2026年3月5日更新",
+          "category": ""
+        },
+        {
+          "hash": "198c9777154d1eee",
+          "title": "サービス管理責任者・児童発達支援管理責任者について",
+          "url": "https://www.pref.fukuoka.lg.jp/contents/sabijikan-youken.html",
+          "date": "2026年12月15日更新",
           "category": ""
         },
         {
@@ -9247,7 +9254,7 @@
       ]
     },
     "福岡県（子ども・青少年）": {
-      "lastCrawled": "2026-12-31T22:43:27.341Z",
+      "lastCrawled": "2027-01-01T22:48:58.560Z",
       "items": [
         {
           "hash": "57674ef3904c8e41",
@@ -10307,7 +10314,7 @@
       ]
     },
     "介護ニュースJoint": {
-      "lastCrawled": "2026-12-31T22:43:28.652Z",
+      "lastCrawled": "2027-01-01T22:49:00.744Z",
       "items": [
         {
           "hash": "a88f01b7cc2de3cd",
@@ -12412,7 +12419,7 @@
       ]
     },
     "福岡県（介護・高齢者福祉）": {
-      "lastCrawled": "2026-12-31T22:43:27.472Z",
+      "lastCrawled": "2027-01-01T22:48:58.902Z",
       "items": [
         {
           "hash": "7ba69fe3d2654db9",
@@ -13390,7 +13397,7 @@
       ]
     },
     "全国社会福祉協議会": {
-      "lastCrawled": "2026-12-31T22:43:29.455Z",
+      "lastCrawled": "2027-01-01T22:49:01.617Z",
       "items": [
         {
           "hash": "ce514de6590d1c6b",
@@ -14019,7 +14026,7 @@
     }
   },
   "preferredModel": "gemini-3.5-flash-lite",
-  "lastSentDate": "2027-01-01",
-  "lastRunAt": "2027-01-01T03:51:30.299Z",
-  "lastCrawlDate": "2027-01-01"
+  "lastSentDate": "2027-01-02",
+  "lastRunAt": "2027-01-01T22:49:04.748Z",
+  "lastCrawlDate": "2027-01-02"
 }

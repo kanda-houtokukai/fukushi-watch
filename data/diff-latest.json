@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2027-01-01T03:51:30.204Z",
-  "newItems": [],
+  "generatedAt": "2027-01-01T22:49:01.619Z",
+  "newItems": [
+    {
+      "source": "福岡県（障がい福祉）",
+      "kind": "gov",
+      "hash": "79ce4c9a4dd0aded",
+      "title": "身体障害者福祉法第１５条指定医師名簿（北九州市・福岡市・久留米市を除く）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/shiteiishimeibo.html",
+      "date": "2027年1月1日更新",
+      "category": ""
+    }
+  ],
   "newPress": [],
   "crawlErrors": []
 }

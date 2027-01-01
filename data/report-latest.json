@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2027-01-01T03:51:30.243Z",
-  "model": null,
-  "items": [],
+  "generatedAt": "2027-01-01T22:49:04.693Z",
+  "model": "gemini-3.5-flash-lite",
+  "items": [
+    {
+      "hash": "79ce4c9a4dd0aded",
+      "source": "福岡県（障がい福祉）",
+      "title": "身体障害者福祉法第１５条指定医師名簿（北九州市・福岡市・久留米市を除く）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/shiteiishimeibo.html",
+      "date": "2027年1月1日更新",
+      "category": "",
+      "summary": "身体障害者手帳の交付に必要な診断書を作成できる指定医師の名簿です。障害福祉サービスにおける利用者支援や手続きの際に確認が必要となる場合があります。",
+      "importance": "中",
+      "fields": [
+        "障害"
+      ],
+      "reason": "利用者支援や行政手続きに直接関わる実務情報であり、指定医の確認に用いるため。"
+    }
+  ],
   "press": []
 }
